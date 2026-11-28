@@ -532,7 +532,10 @@
     "/bangunan/biaya-bangun-rumah-per-meter-di-tambun-selatan-bekasi/",
     "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-baru-depok/",
     "/bangunan/biaya-bangun-rumah-per-meter-di-tanjung-barat-jakarta/",
-    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-abang-jakarta/"
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-abang-jakarta/",
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tapos-depok/",
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tegal-alur-jakarta/",
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tirtajaya-depok/"
   ],
   "failed": {
     "/baja-ringan/harga-pasang-atap-baja-ringan-di-anyar-serang/": 2,
@@ -1067,10 +1070,16 @@
     "/bangunan/biaya-bangun-rumah-per-meter-di-tambora-jakarta/": 2,
     "/bangunan/biaya-bangun-rumah-per-meter-di-tambun-utara-bekasi/": 2,
     "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-abang-jakarta/": 1,
-    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-baru-bogor/": 1,
-    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-sareal-bogor/": 1,
-    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-tinggi-jakarta/": 1,
-    "/bangunan/biaya-bangun-rumah-per-meter-di-tanara-serang/": 1,
-    "/bangunan/biaya-bangun-rumah-per-meter-di-tangki-jakarta/": 1
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-baru-bogor/": 2,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-sareal-bogor/": 2,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanah-tinggi-jakarta/": 2,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanara-serang/": 2,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tangki-jakarta/": 2,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanjung-duren-jakarta/": 1,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tanjung-priok-jakarta/": 1,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-tebet-jakarta/": 1,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-telagasari-karawang/": 1,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-telukjambe-barat-karawang/": 1,
+    "/bangunan/biaya-bangun-rumah-per-meter-di-telukjambe-timur-karawang/": 1
   }
 }
