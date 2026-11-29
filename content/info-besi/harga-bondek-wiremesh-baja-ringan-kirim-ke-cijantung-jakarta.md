@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Cijantung Jakarta"
 date: "2024-08-27"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-besi"
 type: "product"

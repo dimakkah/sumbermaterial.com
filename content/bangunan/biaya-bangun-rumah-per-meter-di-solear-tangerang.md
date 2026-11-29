@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Solear Tangerang"
 date: "2022-12-20"
-lastmod: "2026-11-24"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Pegadungan Jakarta"
 date: "2024-07-12"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bengkel"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako 2 Lubang Gratis Ongkir Ke Marunda Jakarta"
 date: "2024-06-22"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bata"
 type: "product"

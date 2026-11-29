@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Pangkalan Karawang"
 date: "2024-02-28"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "jasa"
 type: "service"

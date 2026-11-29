@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako Truss Gratis Ongkir Ke Darangdan Purwakarta"
 date: "2024-06-19"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bata"
 type: "product"

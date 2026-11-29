@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Brangkal Free Ongkir Ke Mangga Besar Jakarta"
 date: "2024-08-14"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-urugan"
 type: "product"

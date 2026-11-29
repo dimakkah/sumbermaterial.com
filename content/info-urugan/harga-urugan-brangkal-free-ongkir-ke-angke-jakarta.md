@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Brangkal Free Ongkir Ke Angke Jakarta"
 date: "2024-07-13"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-urugan"
 type: "product"

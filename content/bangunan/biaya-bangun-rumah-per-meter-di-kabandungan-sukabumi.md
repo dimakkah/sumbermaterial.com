@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Kabandungan Sukabumi"
 date: "2022-12-24"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

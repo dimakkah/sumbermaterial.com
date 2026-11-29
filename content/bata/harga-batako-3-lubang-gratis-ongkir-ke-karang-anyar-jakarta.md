@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako 3 Lubang Gratis Ongkir Ke Karang Anyar Jakarta"
 date: "2024-08-10"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bata"
 type: "product"

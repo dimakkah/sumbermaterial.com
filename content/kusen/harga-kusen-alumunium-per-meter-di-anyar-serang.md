@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Anyar Serang"
 date: "2024-06-29"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "kusen"
 type: "service"

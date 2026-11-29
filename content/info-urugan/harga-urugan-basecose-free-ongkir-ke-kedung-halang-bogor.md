@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Kedung Halang Bogor"
 date: "2024-08-27"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-urugan"
 type: "product"

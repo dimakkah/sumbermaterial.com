@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Tanah Merah Free Ongkir Ke Tegalwaru Purwakarta"
 date: "2024-08-01"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-urugan"
 type: "product"

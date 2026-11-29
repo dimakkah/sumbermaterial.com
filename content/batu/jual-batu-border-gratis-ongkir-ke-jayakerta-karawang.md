@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Border Gratis Ongkir Ke Jayakerta Karawang"
 date: "2022-12-15"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "batu"
 type: "product"

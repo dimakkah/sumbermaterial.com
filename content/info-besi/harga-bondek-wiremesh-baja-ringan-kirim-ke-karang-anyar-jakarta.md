@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Karang Anyar Jakarta"
 date: "2024-09-23"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-besi"
 type: "product"

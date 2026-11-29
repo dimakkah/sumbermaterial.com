@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako 2 Lubang Gratis Ongkir Ke Harjasari Bogor"
 date: "2024-09-03"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bata"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Tanah Abang Jakarta"
 date: "2024-02-11"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

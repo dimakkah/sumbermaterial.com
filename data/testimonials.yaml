@@ -1,9 +1,9 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Samsul
+    name: Agus
     message: >-
-      Material dari sumbermaterial.com sangat membantu untuk proyek saya.
-      Pengiriman tepat waktu, dan kualitasnya terbaik.
+      Material dari sumbermaterial.com sangat bermanfaat untuk proyek saya.
+      Layanan tepat waktu, dan kualitasnya sesuai harapan.
     response: >-
       Kami sangat menghargai ulasan Anda. Terima kasih telah mempercayakan
       kebutuhan material proyek Anda kepada kami!
@@ -11,42 +11,45 @@ testimonials:
   - avatar: /images/admin/avatar2.png
     name: Ratna
     message: >-
-      Saya puas dengan layanan sumbermaterial.com yang efisien. Material yang
-      saya beli berkualitas tinggi untuk proyek saya.
+      sumbermaterial.com sangat bermanfaat dalam pembangunan ruko saya. Layanan
+      mereka ramah, dan material yang disediakan sesuai dengan kebutuhan proyek.
     response: >-
       Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
       dengan material dan layanan kami.
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Budi
+    name: Samsul
     message: >-
-      Saya membeli material untuk proyek gedung saya, dan layanannya sangat
-      baik. Pengirimannya cepat.
-    response: Senang dapat melayani proyek Anda. Terima kasih atas kepercayaannya!
+      Saya membeli material untuk proyek gedung saya, dan layanannya memuaskan.
+      Pengirimannya cepat.
+    response: >-
+      Terima kasih! Kami berkomitmen untuk memberikan layanan terbaik bagi
+      setiap proyek, termasuk kantor Anda.
     rating: 4
   - avatar: /images/admin/avatar4.png
-    name: Eko
+    name: Fajar
     message: >-
-      Material dari sumbermaterial.com berkualitas, dan layanannya cepat. Sangat
-      mendukung proyek saya.
+      Saya sangat puas dengan layanan pembelian material dari
+      sumbermaterial.com. Prosesnya efisien dan mempercepat dalam pengerjaan
+      proyek saya.
     response: >-
       Senang mendengar Anda puas dengan hasilnya. Terima kasih atas
       kepercayaannya dalam menggunakan layanan kami.
     rating: 4
   - avatar: /images/admin/avatar5.png
-    name: Lia
+    name: Dewi
     message: >-
-      Pelayanan sumbermaterial.com sangat memudahkan untuk proyek gedung saya.
-      Solusi yang diberikan efektif dan materialnya terbaik.
+      Pelayanan sumbermaterial.com sangat memudahkan untuk proyek bangunan saya.
+      Solusi yang diberikan memuaskan dan materialnya terbaik.
     response: >-
       Kami menghargai ulasan Anda. Terima kasih telah memilih sumbermaterial.com
       untuk proyek Anda!
     rating: 5
   - avatar: /images/admin/avatar6.png
-    name: Fajar
+    name: Agus
     message: >-
-      sumbermaterial.com memberikan layanan profesional untuk proyek saya.
-      Material yang disediakan berkualitas, dan layanannya profesional.
+      Saya membeli material untuk renovasi rumah, dan hasilnya luar biasa.
+      Layanan yang diberikan sumbermaterial.com aman.
     response: >-
       Kami senang mendengar bahwa Anda puas dengan layanan kami. Terima kasih
       atas ulasannya!

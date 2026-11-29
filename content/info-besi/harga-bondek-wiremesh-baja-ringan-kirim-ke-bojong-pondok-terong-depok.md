@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Bojong Pondok Terong Depok"
 date: "2024-09-14"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "info-besi"
 type: "product"

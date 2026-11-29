@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Tirtajaya Depok"
 date: "2024-03-29"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

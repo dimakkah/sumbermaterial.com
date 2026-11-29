@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Wijaya Kusuma Jakarta"
 date: "2024-07-12"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "wf"
 type: "product"

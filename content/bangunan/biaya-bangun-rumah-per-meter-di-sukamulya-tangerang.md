@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Sukamulya Tangerang"
 date: "2024-02-20"
-lastmod: "2026-11-25"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

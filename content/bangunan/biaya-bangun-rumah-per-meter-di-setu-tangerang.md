@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Setu Tangerang"
 date: "2024-05-21"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

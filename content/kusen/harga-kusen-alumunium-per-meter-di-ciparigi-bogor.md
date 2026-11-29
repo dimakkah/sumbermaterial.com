@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Ciparigi Bogor"
 date: "2024-07-26"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "kusen"
 type: "service"

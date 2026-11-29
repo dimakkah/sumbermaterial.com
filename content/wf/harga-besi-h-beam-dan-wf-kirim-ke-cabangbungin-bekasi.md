@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Cabangbungin Bekasi"
 date: "2024-06-19"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "wf"
 type: "product"

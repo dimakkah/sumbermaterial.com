@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Bekasi Selatan"
 date: "2022-07-17"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "kanopi"
 type: "service"

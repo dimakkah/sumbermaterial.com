@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Pengasinan Depok"
 date: "2022-12-12"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "kusen"
 type: "service"

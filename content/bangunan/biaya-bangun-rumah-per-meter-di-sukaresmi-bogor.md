@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Sukaresmi Bogor"
 date: "2024-05-16"
-lastmod: "2026-11-25"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

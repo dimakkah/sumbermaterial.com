@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Kecamatan Tanah Sareal Bogor"
 date: "2022-12-25"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bengkel"
 type: "service"

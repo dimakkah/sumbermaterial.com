@@ -1,7 +1,7 @@
 ---
 title: "Harga Beton Ready Mix Per m3 Kirim Ke Malaka Sari Jakarta"
 date: "2024-10-03"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "readymix"
 type: "product"

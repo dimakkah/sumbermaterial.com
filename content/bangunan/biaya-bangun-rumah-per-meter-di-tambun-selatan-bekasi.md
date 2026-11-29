@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Tambun Selatan Bekasi"
 date: "2024-09-29"
-lastmod: "2026-11-27"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

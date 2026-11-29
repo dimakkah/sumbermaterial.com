@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Pisangan Timur Jakarta"
 date: "2022-12-04"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bengkel"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Slipi Jakarta"
 date: "2024-10-03"
-lastmod: "2026-11-24"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"

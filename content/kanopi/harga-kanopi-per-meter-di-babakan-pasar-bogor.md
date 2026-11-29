@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Babakan Pasar Bogor"
 date: "2022-08-05"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "kanopi"
 type: "service"

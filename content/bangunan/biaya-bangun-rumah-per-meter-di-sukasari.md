@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Sukasari"
 date: "2024-08-19"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: 
   - "bangunan"
 type: "service"
