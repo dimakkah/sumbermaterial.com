@@ -3141,5 +3141,19 @@
     "matchedTitle": "Mencari Toko Kusen Aluminium Terdekat? Ini Pertimbangannya",
     "taggedAt": "2026-11-28T14:49:04.899Z",
     "algoVersion": 2
+  },
+  "berapa harga batako sekarang": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-batako-sekarang.md",
+    "matchedTitle": "Harga Batako Sekarang untuk Rumah Tinggal dan Ruko",
+    "taggedAt": "2026-11-29T14:49:51.335Z",
+    "algoVersion": 2
+  },
+  "besi 1 batang harga": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-besi-1-batang.md",
+    "matchedTitle": "Cara Membandingkan Harga Besi 1 Batang dari Beberapa Penjual",
+    "taggedAt": "2026-11-29T14:49:51.341Z",
+    "algoVersion": 2
   }
 }
