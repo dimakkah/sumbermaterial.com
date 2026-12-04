@@ -3197,5 +3197,26 @@
     "matchedTitle": "Harga Tanah per Bata, Cara Menghitung dan Memesannya",
     "taggedAt": "2026-12-03T05:58:37.269Z",
     "algoVersion": 2
+  },
+  "harga batako lantai per biji": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-batako-lantai.md",
+    "matchedTitle": "Apa Saja yang Menentukan Harga Batako Lantai?",
+    "taggedAt": "2026-12-04T06:39:00.891Z",
+    "algoVersion": 2
+  },
+  "harga pasir 1 truk": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-pasir-1-truk-di-cirebon.md",
+    "matchedTitle": "Hal yang Memengaruhi Harga Pasir 1 Truk di Cirebon di Lapangan",
+    "taggedAt": "2026-12-04T06:39:00.929Z",
+    "algoVersion": 2
+  },
+  "pasir putih untuk bangunan": {
+    "reason": "similar to existing article",
+    "matchedFile": "jual-pasir-putih-terdekat.md",
+    "matchedTitle": "Jual Pasir Putih Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-04T06:39:00.950Z",
+    "algoVersion": 2
   }
 }
