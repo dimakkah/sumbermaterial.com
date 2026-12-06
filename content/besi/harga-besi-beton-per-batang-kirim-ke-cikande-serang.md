@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Cikande Serang"
 date: "2024-10-02"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "besi"
 type: "product"

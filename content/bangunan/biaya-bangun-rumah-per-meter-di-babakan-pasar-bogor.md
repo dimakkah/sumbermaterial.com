@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Babakan Pasar Bogor"
 date: "2024-09-15"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bangunan"
 type: "service"

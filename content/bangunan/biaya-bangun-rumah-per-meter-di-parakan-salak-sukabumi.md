@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Parakan Salak Sukabumi"
 date: "2022-12-10"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bangunan"
 type: "service"

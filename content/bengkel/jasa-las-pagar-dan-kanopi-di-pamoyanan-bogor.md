@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Pamoyanan Bogor"
 date: "2024-04-17"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bengkel"
 type: "service"

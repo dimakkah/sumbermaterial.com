@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K400 Per m3 Di Curug Tangerang"
 date: "2024-07-03"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "readymix"
 type: "product"

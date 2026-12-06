@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Petukangan Jakarta"
 date: "2024-08-10"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "info-urugan"
 type: "product"

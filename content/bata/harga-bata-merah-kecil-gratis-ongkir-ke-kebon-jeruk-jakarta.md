@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Kecil Gratis Ongkir Ke Kebon Jeruk Jakarta"
 date: "2024-08-18"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bata"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Oven Gratis Ongkir Ke Pinangsia Jakarta"
 date: "2024-10-10"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bata"
 type: "product"

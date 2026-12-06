@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Oven Gratis Ongkir Ke Jatisampurna Bekasi"
 date: "2024-09-18"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bata"
 type: "product"

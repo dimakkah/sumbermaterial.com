@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Sukalarang Sukabumi"
 date: "2022-11-26"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bengkel"
 type: "service"

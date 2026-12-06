@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Baktijaya Depok"
 date: "2024-06-28"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "besi"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Kedaung Depok"
 date: "2022-12-07"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bengkel"
 type: "service"

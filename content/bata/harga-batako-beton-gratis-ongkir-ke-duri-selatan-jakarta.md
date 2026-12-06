@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako Beton Gratis Ongkir Ke Duri Selatan Jakarta"
 date: "2024-10-12"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bata"
 type: "product"

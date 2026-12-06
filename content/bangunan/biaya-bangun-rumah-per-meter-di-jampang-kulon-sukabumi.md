@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Jampang Kulon Sukabumi"
 date: "2024-05-02"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bangunan"
 type: "service"

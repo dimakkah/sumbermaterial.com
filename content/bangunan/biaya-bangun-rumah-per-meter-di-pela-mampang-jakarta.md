@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Pela Mampang Jakarta"
 date: "2024-03-29"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bangunan"
 type: "service"

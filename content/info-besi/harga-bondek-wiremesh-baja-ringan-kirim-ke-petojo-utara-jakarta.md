@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Petojo Utara Jakarta"
 date: "2024-06-08"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "info-besi"
 type: "product"

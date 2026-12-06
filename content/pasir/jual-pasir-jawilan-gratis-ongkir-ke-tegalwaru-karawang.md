@@ -1,7 +1,7 @@
 ---
 title: "Jual Pasir Jawilan Gratis Ongkir Ke Tegalwaru Karawang"
 date: "2024-05-31"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "pasir"
 type: "product"

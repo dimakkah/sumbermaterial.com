@@ -1,7 +1,7 @@
 ---
 title: "Harga Beton Ready Mix Per m3 Kirim Ke Cibitung Bekasi"
 date: "2024-08-30"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "readymix"
 type: "product"

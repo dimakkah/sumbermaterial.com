@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Panaragan Bogor"
 date: "2024-07-24"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "besi"
 type: "product"

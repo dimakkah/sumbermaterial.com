@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Bojongmanik Rangkasbitung"
 date: "2024-07-12"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "wf"
 type: "product"

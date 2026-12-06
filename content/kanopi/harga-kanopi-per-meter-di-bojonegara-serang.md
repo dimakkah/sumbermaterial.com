@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Bojonegara Serang"
 date: "2022-04-22"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "kanopi"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Babelan Bekasi"
 date: "2024-04-07"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bengkel"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pengaspalan Jalan Hotmix Di Bekasi Utara"
 date: "2022-11-27"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "hotmix"
 description: "Jasa Pengaspalan Jalan Hotmix Di Bekasi Utara. Kami merupakan jasa yang bergerak dalam kategori pembuatan jalan hotmix juga lapangan aspal, parkiran, lantai..."

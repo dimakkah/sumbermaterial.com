@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Sirtu Free Ongkir Ke Tarumajaya Bekasi"
 date: "2022-12-22"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "info-urugan"
 type: "product"

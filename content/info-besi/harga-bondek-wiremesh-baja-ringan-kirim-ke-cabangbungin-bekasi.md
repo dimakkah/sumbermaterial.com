@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Cabangbungin Bekasi"
 date: "2024-07-13"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "info-besi"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Bubulak Bogor"
 date: "2024-06-21"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "wf"
 type: "product"

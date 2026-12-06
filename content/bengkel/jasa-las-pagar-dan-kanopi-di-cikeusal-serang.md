@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Cikeusal Serang"
 date: "2024-08-07"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "bengkel"
 type: "service"

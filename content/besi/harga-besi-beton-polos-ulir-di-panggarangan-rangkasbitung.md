@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Polos & Ulir Di Panggarangan Rangkasbitung"
 date: "2024-08-29"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "besi"
 type: "product"

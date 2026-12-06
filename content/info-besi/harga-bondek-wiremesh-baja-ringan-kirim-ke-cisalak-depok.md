@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Cisalak Depok"
 date: "2024-09-15"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "info-besi"
 type: "product"

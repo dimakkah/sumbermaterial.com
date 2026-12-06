@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Split 2/3 Free Ongkir Ke Rawalumbu Bekasi"
 date: "2024-07-31"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "batu"
 type: "product"

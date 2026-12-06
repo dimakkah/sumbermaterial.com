@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Telukjambe Barat Karawang"
 date: "2022-02-28"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "kanopi"
 type: "service"

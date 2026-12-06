@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K350 Per m3 Di Karangbahagia Bekasi"
 date: "2024-06-19"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "readymix"
 type: "product"

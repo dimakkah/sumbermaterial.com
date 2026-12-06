@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Tempuran Karawang"
 date: "2024-10-01"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "jasa"
 type: "service"

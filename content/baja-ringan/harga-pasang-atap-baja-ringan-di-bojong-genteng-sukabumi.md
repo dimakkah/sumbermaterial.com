@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Bojong Genteng Sukabumi"
 date: "2022-06-26"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 categories: 
   - "baja-ringan"
 type: "service"

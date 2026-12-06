@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Sukatani Bekasi"
 date: "2022-06-08"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "pagar"
 type: "service"

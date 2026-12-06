@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Tegal Gundil Bogor"
 date: "2024-07-13"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "wf"
 type: "product"

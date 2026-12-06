@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Tegal Gundil Bogor"
 date: "2022-12-09"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "kusen"
 type: "service"

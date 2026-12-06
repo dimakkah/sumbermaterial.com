@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Gunung Batu Bogor"
 date: "2024-05-18"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "pagar"
 type: "service"

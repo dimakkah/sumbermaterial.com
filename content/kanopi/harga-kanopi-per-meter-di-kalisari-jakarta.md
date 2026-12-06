@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Kalisari Jakarta"
 date: "2024-03-22"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "kanopi"
 type: "service"
