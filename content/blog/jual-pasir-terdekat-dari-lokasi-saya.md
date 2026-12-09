@@ -1,6 +1,7 @@
 ---
 title: "Jual Pasir Terdekat dari Lokasi Saya? Cek Dulu Hal Ini"
 date: "2026-12-02"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -110,6 +111,12 @@ Jangan khawatir! Kami selalu berusaha memberikan pelayanan terbaik. Jika terjadi
 ### Apakah Bisa Memesan Pasir di Luar Jam Kerja?
 
 Tentu saja! Anda bisa memesan pasir kapan saja melalui tombol **WhatsApp** di bawah. Tim Kami akan merespon secepat mungkin di jam kerja.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 - **Reputasi:** Cari supplier yang memiliki reputasi baik dan terpercaya. Anda bisa mencari tahu melalui ulasan online atau bertanya kepada rekanan yang sudah pernah menggunakan jasanya.
 - **Kualitas:** Pastikan supplier menyediakan pasir berkualitas sesuai dengan kebutuhan proyek Anda. Jangan ragu untuk meminta contoh pasir sebelum melakukan pemesanan.

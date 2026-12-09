@@ -86,4 +86,10 @@ Pasir urug umumnya memiliki butiran yang lebih kasar dan banyak mengandung lumpu
 
 Kualitas bata merah dapat dilihat dari beberapa hal. Perhatikan warna bata; warna merah yang seragam umumnya menunjukkan pembakaran yang baik. Coba pecahkan bata; jika mudah pecah, kualitasnya kurang baik. Bata yang berkualitas umumnya memiliki tekstur yang padat dan bunyi nyaring saat dipukul.
 
+## Daftar Harga Bangunan
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Bangunan" >}}
+
 Kalau masih ada yang mau ditanyakan, jangan ragu menghubungi Kami lewat tombol **WhatsApp** atau **Telepon** pada halaman ini.

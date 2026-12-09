@@ -1,6 +1,7 @@
 ---
 title: "Jual Pasir Putih Terdekat? Cek Dulu Hal Ini"
 date: "2026-11-26"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -98,3 +99,9 @@ Jangan khawatir! Segera hubungi Kami. Kami akan segera mengganti pasir tersebut 
 ### Apakah Pasir Putih Bisa Menyebabkan Debu Berterbangan?
 
 Memang bisa, terutama saat proses pengerjaan. Pastikan pekerja menggunakan masker dan area kerja disiram air secara berkala untuk mengurangi debu.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}

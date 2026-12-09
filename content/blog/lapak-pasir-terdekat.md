@@ -1,6 +1,7 @@
 ---
 title: "Lapak Pasir Terdekat untuk Renovasi dan Bangunan Baru"
 date: "2026-11-27"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -114,5 +115,11 @@ Secara umum, keduanya sering digunakan bergantian. Namun, pasir silika memiliki 
 ### Apakah Sumber Material menyediakan layanan pengujian kualitas pasir?
 
 Kami bekerja sama dengan laboratorium terpercaya untuk pengujian kualitas pasir. Jika Anda membutuhkan layanan ini, silakan hubungi Kami untuk informasi lebih lanjut.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.

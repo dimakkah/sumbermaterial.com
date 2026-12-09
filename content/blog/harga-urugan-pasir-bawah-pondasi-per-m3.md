@@ -73,6 +73,12 @@ Ketebalan urugan pasir umumnya berkisar antara 20 cm hingga 50 cm, tergantung pa
 
 Pastikan Anda telah mengetahui luas dan kedalaman area yang akan diurug. Perhatikan aksesibilitas ke lokasi proyek untuk memastikan truk pengangkut pasir dapat masuk dengan mudah.  Dan yang terpenting, pilih penyedia material yang terpercaya untuk memastikan kualitas pasir yang sesuai standar.
 
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
+
 ## Keuntungan Memesan Urugan Pasir dari Sumber Material
 
 Mengapa memilih Sumber Material sebagai pemasok urugan pasir Anda? Pertama, Kami memberikan kemudahan pengiriman langsung ke lokasi proyek Anda di wilayah Jabodetabek dan sekitarnya. Anda tidak perlu repot mengurus angkutan sendiri, karena Kami sudah menyediakan layanan pengiriman yang handal. Kedua, Kami menjamin kualitas material yang Kami jual. Pasir yang Kami sediakan telah melewati proses seleksi yang ketat untuk memastikan kualitasnya sesuai dengan standar yang berlaku. Ketiga, Kami menawarkan harga yang kompetitif dan transparan. Anda akan mendapatkan penawaran yang jelas dan tidak ada biaya tersembunyi. Keempat, Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang sehingga memudahkan Kami untuk menjangkau proyek Anda dengan cepat.

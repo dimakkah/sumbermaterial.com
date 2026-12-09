@@ -1,6 +1,7 @@
 ---
 title: "Cek Harga Pasir Plester 1 Kubik sebelum Menyusun Anggaran"
 date: "2026-11-28"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -32,6 +33,12 @@ Kami menyediakan berbagai jenis pasir plester yang sesuai dengan standar kualita
 ![deskripsi gambar](/images/blog/harga-pasir-untuk-plester-dinding.jpg)
 
 Kami juga menyediakan layanan konsultasi gratis untuk membantu Anda memilih jenis pasir yang paling sesuai dengan jenis dinding, iklim, dan anggaran proyek Anda. Mitra, jangan ragu untuk bertanya!
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Mengapa Memilih Sumber Material untuk Kebutuhan Pasir Plester Anda?
 

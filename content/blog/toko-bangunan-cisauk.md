@@ -87,4 +87,10 @@ Kayu berkualitas baik umumnya memiliki serat yang rapat, lurus, dan tidak ada ca
 
 Sangat disarankan untuk menggunakan tambahan *waterproofing* pada area kamar mandi, bahkan jika sudah menggunakan keramik. *Waterproofing* berfungsi sebagai lapisan pelindung tambahan untuk mencegah rembesan air ke struktur bangunan di bawahnya. Pilih produk *waterproofing* yang berkualitas dan aplikasikan sesuai petunjuk.
 
+## Daftar Harga Bangunan
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Bangunan" >}}
+
 Kirim kebutuhan dan lokasi proyek Mitra Sumber Material lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami bantu siapkan penawarannya.

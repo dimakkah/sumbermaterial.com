@@ -1,6 +1,7 @@
 ---
 title: "Supplier Pasir Terdekat? Cek Dulu Hal Ini"
 date: "2026-11-11"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -94,6 +95,12 @@ Tidak masalah! Kami memiliki armada truk dengan berbagai ukuran yang bisa menjan
 ### Apakah Kami Melayani Pengiriman Pasir ke Luar Jabodetabek?
 
 Untuk pengiriman ke luar wilayah Jabodetabek, Kami sarankan Mitra Sumber Material untuk menghubungi Kami melalui tombol **Telepon** atau **WhatsApp** untuk menanyakan ketersediaan dan biaya pengiriman.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 DESCRIPTION: Supplier pasir terdekat untuk proyek Anda di Jabodetabek. Tersedia pasir pasang, urug, beton, dan silika berkualitas. Pesan mudah via WhatsApp, Kami bantu hitungkan!
 TAGS: supplier pasir terdekat, harga pasir, pasir bangunan, jual pasir, pasir urug

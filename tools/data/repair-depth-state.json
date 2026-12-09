@@ -118,5 +118,65 @@
   "lastScore": 53.5,
   "at": "2026-12-09",
   "improved": 85
+ },
+ "content/blog/baja-ringan-sukabumi.md": {
+  "tries": 1,
+  "lastScore": 53.9,
+  "at": "2026-12-09",
+  "improved": 75.3
+ },
+ "content/blog/toko-pasir-terdekat.md": {
+  "tries": 1,
+  "lastScore": 54.1,
+  "at": "2026-12-09",
+  "improved": 89.9
+ },
+ "content/blog/harga-bangunan-per-meter-di-depok.md": {
+  "tries": 1,
+  "lastScore": 54.3,
+  "at": "2026-12-09",
+  "improved": 74.2
+ },
+ "content/blog/contoh-batu-beskos.md": {
+  "tries": 1,
+  "lastScore": 54.7,
+  "at": "2026-12-09",
+  "improved": 73.9
+ },
+ "content/blog/pasir-jebrod-cianjur.md": {
+  "tries": 1,
+  "lastScore": 54.7,
+  "at": "2026-12-09",
+  "improved": 81.6
+ },
+ "content/blog/pasir-bangka-coklat.md": {
+  "tries": 1,
+  "lastScore": 54.8,
+  "at": "2026-12-09",
+  "improved": 84.8
+ },
+ "content/blog/tukang-pagar-terdekat.md": {
+  "tries": 1,
+  "lastScore": 55,
+  "at": "2026-12-09",
+  "improved": 77.4
+ },
+ "content/blog/harga-batu-gunung-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 55.6,
+  "at": "2026-12-09",
+  "improved": 74.9
+ },
+ "content/blog/jasa-kanopi-serang.md": {
+  "tries": 1,
+  "lastScore": 55.6,
+  "at": "2026-12-09",
+  "improved": 90.1
+ },
+ "content/blog/toko-material-terdekat.md": {
+  "tries": 1,
+  "lastScore": 55.9,
+  "at": "2026-12-09",
+  "improved": 93.1
  }
 }

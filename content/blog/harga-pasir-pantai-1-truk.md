@@ -1,6 +1,7 @@
 ---
 title: "Sebelum Membandingkan Harga Pasir Pantai 1 Truk, Cek Dulu Hal Ini"
 date: "2026-11-07"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -111,3 +112,6 @@ Warna yang seragam menandakan kualitas pasir yang konsisten.
 ## Biaya Tambahan yang Perlu Dipertimbangkan Saat Memesan 1 Truk Pasir Pantai
 
 Mitra Sumber Material, selain harga per truk, ada beberapa biaya tambahan yang mungkin timbul. Biaya ini perlu Anda pertimbangkan agar tidak ada kejutan di kemudian hari. Misalnya, biaya bongkar muat jika lokasi proyek Anda sulit dijangkau oleh truk. Atau, biaya penumpukan jika Anda membutuhkan waktu lebih lama untuk menggunakan pasir yang sudah dikirim. Kami di Sumber Material selalu memberikan informasi yang transparan mengenai semua biaya yang mungkin timbul.
+
+{{< table-tables table="Pasir" >}}
+

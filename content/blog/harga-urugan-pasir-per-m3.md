@@ -1,6 +1,7 @@
 ---
 title: "Cara Membandingkan Harga Urugan Pasir per m3 dari Beberapa Penjual"
 date: "2026-11-02"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -121,5 +122,11 @@ Kami siap melayani pesanan dalam jumlah besar. Silakan hubungi Kami untuk mendap
 ### Apakah Saya Bisa Meminta Sampel Pasir Urug Sebelum Memesan?
 
 Tentu saja bisa. Kami dengan senang hati menyediakan sampel pasir urug agar Anda dapat memeriksa kualitasnya secara langsung sebelum melakukan pemesanan.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.

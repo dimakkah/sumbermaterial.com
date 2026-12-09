@@ -1,7 +1,7 @@
 ---
 title: "Sebelum Memutuskan Jasa Pembuatan Pagar Rumah Terdekat, Pahami Ini"
 date: "2026-10-09"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "service"
@@ -52,6 +52,12 @@ Sebagai gambaran, berikut estimasi biaya pembuatan pagar rumah per meter persegi
 | Bata/Batako     | 200.000 - 400.000                     |
 
 Harga di atas belum termasuk biaya tambahan seperti pondasi, finishing, atau pemasangan gerbang.
+
+## Daftar Harga Pagar
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pagar" >}}
 
 ## Mengapa Memilih Jasa Pembuatan Pagar Rumah dari Sumber Material?
 

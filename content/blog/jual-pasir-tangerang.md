@@ -1,7 +1,7 @@
 ---
 title: "Jual Pasir Tangerang? Cek Dulu Hal Ini"
 date: "2026-09-02"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -60,5 +60,11 @@ Selain jenis, harga, dan pemasok, ada beberapa hal lain yang perlu Anda pertimba
 - **Volume:** Hitung kebutuhan pasir secara akurat untuk menghindari kekurangan atau kelebihan.
 - **Akses Lokasi:** Pastikan truk pengangkut pasir dapat mengakses lokasi proyek Anda dengan mudah.
 - **Penyimpanan:** Siapkan area penyimpanan yang aman dan terlindungi dari hujan atau kontaminasi.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Kalau masih ada yang mau ditanyakan, jangan ragu menghubungi Kami lewat tombol **WhatsApp** atau **Telepon** pada halaman ini.

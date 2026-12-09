@@ -74,6 +74,12 @@ Pilih kayu yang kering dan bebas dari hama atau bubuk kayu. Perhatikan juga luru
 
 Perhatikan tanggal produksi semen dan pastikan belum melewati masa kadaluwarsa. Semen yang sudah lama disimpan dapat kehilangan kualitasnya. Periksa juga kemasan semen, pastikan tidak rusak atau sobek, dan simpan semen di tempat yang kering dan terlindung dari kelembaban.
 
+## Daftar Harga Bangunan
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Bangunan" >}}
+
 ## Kenapa Memilih Sumber Material Sebagai Toko Bangunan Anda di Pademangan?
 
 Mengapa memilih Kami? Pertama, Kami menawarkan konsultasi gratis sebelum Anda membeli. Tim ahli Kami siap membantu Anda memilih material yang tepat sesuai kebutuhan proyek Anda. Kedua, Kami menjamin kualitas material yang Kami jual. Kami hanya bekerja sama dengan produsen terpercaya yang sudah terbukti kualitasnya. Ketiga, Kami memberikan harga yang kompetitif dan transparan. Keempat, Kami melayani pengiriman ke seluruh wilayah Jabodetabek dan sekitarnya. Kelima, Kami berlokasi strategis di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga memudahkan Kami dalam melayani kebutuhan Anda.

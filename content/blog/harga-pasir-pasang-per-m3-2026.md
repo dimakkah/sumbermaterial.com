@@ -1,6 +1,7 @@
 ---
 title: "Harga Pasir Pasang per m3 dan Perhitungan Kebutuhan Proyek"
 date: "2026-11-26"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "service"
@@ -45,6 +46,12 @@ Selain itu, Kami juga memberikan beberapa keuntungan lain:
 - **Pengiriman Tepat Waktu:** Kami memahami pentingnya ketepatan waktu dalam proyek konstruksi, jadi Kami pastikan pengiriman dilakukan sesuai jadwal.
 - **Layanan Konsultasi:** Tim Kami siap membantu Anda memilih jenis pasir pasang yang tepat sesuai kebutuhan proyek Anda.
 - **Berlokasi Strategis:** Dengan gudang yang tersebar di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, Kami bisa menjangkau proyek Anda dengan lebih cepat.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Cara Mudah Memesan Pasir Pasang di Sumber Material
 

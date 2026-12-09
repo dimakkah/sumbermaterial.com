@@ -1,6 +1,7 @@
 ---
 title: "Pembuat Pagar Rumah Terdekat untuk Renovasi dan Bangunan Baru"
 date: "2026-11-29"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -36,6 +37,12 @@ Sumber Material bukan hanya menyediakan material, tapi juga solusi pagar rumah l
 Kami juga menyediakan jasa pemasangan pagar profesional. Tim Kami berpengalaman dalam memasang berbagai jenis pagar, baik besi, baja ringan, maupun kombinasi material. Jadi, Anda bisa tenang dan fokus pada hal lain, sementara Kami yang akan mengurus pemasangan pagarnya.
 
 ![Pemasangan Pagar Besi di Lokasi Proyek](/images/blog/jasa-buat-pagar-rumah-terdekat.jpg)
+
+## Daftar Harga Bangunan
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Bangunan" >}}
 
 ## Mengapa Memilih Sumber Material untuk Pagar Rumah Anda?
 
