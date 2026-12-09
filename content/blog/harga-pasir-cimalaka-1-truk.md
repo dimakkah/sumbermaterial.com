@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasir Cimalaka 1 Truk, Apa yang Sudah dan Belum Termasuk?"
 date: "2026-10-29"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -106,5 +106,11 @@ Jika pasir cimalaka mengandung kadar garam yang tinggi, ada potensi menyebabkan 
 ### Bisakah pasir cimalaka digunakan untuk membuat paving block sendiri?
 
 Bisa saja, tetapi perlu diperhatikan bahwa pasir cimalaka mungkin memerlukan penambahan material lain seperti semen dan abu batu untuk mendapatkan kekuatan yang optimal pada paving block.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Siap pesan atau masih mau konsultasi dulu? Tombol **WhatsApp** dan **Telepon** di bawah halaman ini langsung terhubung dengan tim Kami.

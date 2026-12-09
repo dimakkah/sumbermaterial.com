@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasir 1 Engkel di Bogor untuk Rumah Tinggal dan Ruko"
 date: "2026-09-16"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -40,6 +40,8 @@ Pertama, **lokasi sumber pasir**. Semakin jauh lokasi sumber pasir dari Bogor, o
 ## Harga Pasir 1 Engkel di Bogor: Estimasi Biaya Terbaru
 
 Untuk memberikan gambaran, berikut adalah estimasi harga pasir 1 engkel di Bogor per meter kubik (m³) pada tahun 2026:
+
+{{< table-tables table="Pasir" >}}
 
 - **Harga Rata-rata:** Rp 300.000 - Rp 450.000 per m³
 - **Harga dengan Pengiriman:** Rp 400.000 - Rp 600.000 per m³ (tergantung jarak dan volume pesanan)

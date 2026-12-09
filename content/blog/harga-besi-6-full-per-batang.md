@@ -1,6 +1,7 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Besi 6 Full per Batang"
 date: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -30,6 +31,12 @@ Kami menyediakan besi 6 full dengan berbagai pilihan panjang, mulai dari 8 meter
 Contohnya, untuk membuat pondasi rumah tipe 45, Anda mungkin membutuhkan sekitar 100 batang besi 6 full dengan panjang 8 meter. Untuk kolom dan balok, besi 6 full biasanya digunakan sebagai pengikat besi yang lebih besar. Atau, untuk lantai, besi 6 full digunakan dalam pembuatan lapisan beton. Kami siap membantu menghitung kebutuhan besi yang tepat sesuai dengan desain bangunan Mitra.
 
 ![Besi Beton 6mm](/images/blog/harga-besi-perbatang.jpg)
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 ## Kenapa Harus Pesan Besi 6 Full di Sumber Material?
 

@@ -1,6 +1,7 @@
 ---
 title: "Harga Pasir 1 Kubik di Lampung dan Faktor yang Memengaruhinya"
 date: "2026-11-04"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -35,6 +36,12 @@ Sumber Material menyediakan berbagai jenis pasir untuk memenuhi kebutuhan proyek
 Kami juga menyediakan berbagai ukuran agregat sesuai kebutuhan Anda, mulai dari ukuran kecil hingga besar. Semua material Kami dijamin kualitasnya dan memenuhi standar SNI. Harga pasir 1 kubik di Lampung bervariasi tergantung jenis dan jumlah yang Anda pesan. Untuk penawaran terbaik, yuk, kirim kebutuhan dan lokasi proyek Anda lewat WhatsApp!
 
 ![Pasir bangunan di lokasi proyek](/images/jual-pasir-lampung.jpg)
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Mengapa Memilih Sumber Material untuk Pasir di Lampung?
 

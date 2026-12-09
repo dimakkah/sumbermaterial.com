@@ -1,6 +1,7 @@
 ---
 title: "Harga Limestone per m2 untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-11-11"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -92,5 +93,11 @@ Mari kita ambil contoh. Katakanlah Anda ingin mengurug area seluas 100 m2 dengan
 ### Seringkali Ditanyakan: Limestone dan Drainase
 
 Banyak Mitra Sumber Material yang bertanya tentang kemampuan limestone dalam mendukung drainase. Apakah limestone membantu mencegah genangan air? Jawabannya, ya. Struktur berpori pada limestone memungkinkan air meresap ke dalam tanah, mengurangi risiko genangan. Namun, perlu diingat, efektivitas drainase juga tergantung pada jenis tanah di bawahnya. Jika tanah di bawahnya lempung padat, air akan sulit meresap dan genangan tetap bisa terjadi. Untuk kasus seperti ini, sebaiknya kombinasikan limestone dengan lapisan drainase tambahan seperti pasir kasar atau kerikil.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.

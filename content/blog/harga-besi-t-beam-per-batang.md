@@ -1,6 +1,7 @@
 ---
 title: "Harga Besi T Beam per Batang, Cara Menghitung dan Memesannya"
 date: "2026-11-10"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -39,6 +40,12 @@ Berikut contoh beberapa jenis besi T beam yang tersedia di Kami:
 Mutu besi T beam yang Kami sediakan bervariasi, mulai dari FY 400 MPa hingga FY 500 MPa. Pemilihan mutu besi harus disesuaikan dengan kebutuhan kekuatan struktur bangunan. Kami juga menyediakan besi T beam dengan sertifikasi SNI, jadi Anda tidak perlu khawatir soal kualitasnya.
 
 ![Contoh besi T beam berbagai ukuran](/images/wf/jual-besi-h-beam-WF-6.png)
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 ## Kenapa Memesan Besi T Beam di Sumber Material?
 

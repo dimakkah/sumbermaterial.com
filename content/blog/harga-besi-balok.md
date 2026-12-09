@@ -1,6 +1,7 @@
 ---
 title: "Harga Besi Balok dan Cara Menghitung Kebutuhan Material"
 date: "2026-11-15"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -38,6 +39,12 @@ Kami di Sumber Material menyediakan berbagai jenis besi balok untuk memenuhi keb
 Kami menyediakan besi balok dalam berbagai ukuran dan panjang standar, siap dikirim ke lokasi proyek Anda di Jabodetabek dan sekitarnya. Kami juga menawarkan layanan pemotongan besi balok sesuai dengan kebutuhan Anda, sehingga Anda tidak perlu membuang waktu dan tenaga untuk memotongnya sendiri. Bayangkan, Anda bisa langsung fokus pada pekerjaan utama proyek Anda tanpa repot memikirkan detail seperti pemotongan besi.
 
 ![Besi balok berbagai ukuran di gudang Sumber Material](/images/blog/harga-besi-balok.jpg)
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 ## Kenapa Memesan Besi Balok di Sumber Material?
 

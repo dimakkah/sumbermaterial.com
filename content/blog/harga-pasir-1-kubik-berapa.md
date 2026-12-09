@@ -1,6 +1,7 @@
 ---
 title: "Harga Pasir 1 Kubik Berapa? Begini Penjelasannya"
 date: "2026-11-24"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -94,5 +95,11 @@ Tentu saja! Kami akan berusaha mengakomodasi jadwal pengiriman yang Anda inginka
 ### Apakah Kami Menyediakan Jasa Urug Selain Penjualan Pasir?
 
 Ya, Kami juga menyediakan jasa urug dengan menggunakan pasir urug berkualitas. Tim Kami akan membantu Anda meratakan dan memadatkan tanah sesuai dengan kebutuhan proyek Anda.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Siap pesan atau masih mau konsultasi dulu? Tombol **WhatsApp** dan **Telepon** di bawah halaman ini langsung terhubung dengan tim Kami.

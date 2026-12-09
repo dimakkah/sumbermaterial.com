@@ -1,7 +1,7 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Pasir 1 Truk di Lampung"
 date: "2026-09-14"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -49,5 +49,11 @@ Nah, sekarang kita bahas bagaimana cara mendapatkan harga pasir 1 truk yang pali
 ## Sumber Material: Solusi Kebutuhan Pasir Anda di Lampung
 
 Kami di Sumber Material berkomitmen untuk menyediakan material bangunan berkualitas dengan harga yang kompetitif. Kami melayani pengiriman pasir 1 truk ke seluruh wilayah Lampung dan sekitarnya. Kami memiliki berbagai jenis pasir yang bisa Anda pilih, sesuai dengan kebutuhan proyek Anda. Anda bisa menghubungi Kami untuk mendapatkan penawaran harga terbaik dan pelayanan yang ramah.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Butuh bantuan langsung untuk kebutuhan proyek Mitra Sumber Material? Silakan klik tombol **WhatsApp** atau **Telepon** di bawah untuk ngobrol langsung dengan tim Kami.

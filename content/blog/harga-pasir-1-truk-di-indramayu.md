@@ -1,6 +1,7 @@
 ---
 title: "Hal yang Memengaruhi Harga Pasir 1 Truk di Indramayu di Lapangan"
 date: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -96,3 +97,9 @@ Banyak Mitra Sumber Material yang menanyakan beberapa hal terkait pengiriman. Be
 ## Memastikan Kualitas Pasir: Tips Sederhana di Lokasi Proyek
 
 Sebelum menggunakan pasir yang baru datang, ada baiknya Mitra Sumber Material melakukan pemeriksaan sederhana untuk memastikan kualitasnya. Periksa apakah pasir bersih dari kotoran seperti sampah, akar, atau material organik lainnya. Ambil segenggam pasir dan remas, jika terasa sangat halus dan berlendir, berarti kandungan lumpurnya terlalu tinggi. Pasir yang baik akan terasa kasar dan berbutir-butir jelas. Jika Anda ragu, jangan sungkan untuk meminta bantuan Kami melakukan pengujian lebih lanjut. Kami selalu mengutamakan kepuasan Mitra dalam setiap pengiriman.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}

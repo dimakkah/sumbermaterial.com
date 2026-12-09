@@ -1,6 +1,7 @@
 ---
 title: "Apa Saja yang Menentukan Harga Besi Tulangan per Batang?"
 date: "2026-11-12"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -39,6 +40,12 @@ Kami di Sumber Material menyediakan berbagai ukuran dan mutu besi tulangan untuk
 ![Contoh besi tulangan berbagai ukuran](/images/blog/harga-besi-perbatang.jpg)
 
 Selain besi tulangan, Kami juga menyediakan material konstruksi lainnya seperti pasir, batu, semen, batako, dan baja ringan. Dengan satu atap, Anda bisa mendapatkan semua kebutuhan proyek Anda di Sumber Material, sehingga menghemat waktu dan tenaga.
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 ## Mengapa Memilih Sumber Material untuk Kebutuhan Besi Tulangan Anda?
 

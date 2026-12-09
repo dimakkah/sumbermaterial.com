@@ -1,6 +1,7 @@
 ---
 title: "Panduan Singkat Membaca Harga Pasir 1 Kubik di Bogor"
 date: "2026-11-01"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -37,6 +38,12 @@ Kami menyediakan berbagai jenis pasir untuk memenuhi kebutuhan proyek Anda:
 Kami menyediakan pasir dalam berbagai ukuran, mulai dari satuan kubik hingga truk engkel atau dump truck sesuai kebutuhan Anda. Kami juga menyediakan jasa pengiriman langsung ke lokasi proyek Anda di wilayah Jabodetabek dan sekitarnya. Untuk mengetahui detail lebih lanjut tentang spesifikasi dan harga, Anda bisa hubungi tim Kami.
 
 ![Gambar truk pasir sedang melakukan pengiriman ke lokasi proyek](/images/blog/harga-pasir-1-engkel-di-bogor.jpg)
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Mengapa Memilih Sumber Material untuk Pasir 1 Kubik di Bogor?
 

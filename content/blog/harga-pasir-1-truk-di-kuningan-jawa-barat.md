@@ -1,7 +1,7 @@
 ---
 title: "Memahami Harga Pasir 1 Truk di Kuningan Jawa Barat sebelum Memesan"
 date: "2026-09-06"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -47,5 +47,11 @@ Memilih supplier yang terpercaya sangat penting untuk memastikan kualitas pasir 
 ## Dapatkan Penawaran Harga Pasir Terbaik dari Sumber Material
 
 Kami di Sumber Material siap membantu Anda mendapatkan harga pasir 1 truk terbaik di Kuningan Jawa Barat. Kami menyediakan berbagai jenis pasir berkualitas dengan harga yang kompetitif. Selain itu, Kami juga menyediakan layanan sewa alat berat yang dapat membantu Anda mempercepat proses pembangunan proyek Anda. Anda bisa langsung menghubungi Kami untuk mendapatkan penawaran harga yang disesuaikan dengan kebutuhan proyek Anda. Jangan ragu untuk bertanya, karena Kami selalu siap memberikan solusi terbaik untuk Anda.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Apabila ada pertanyaan lain seputar topik ini, tombol **Telepon** dan **WhatsApp** di bawah halaman ini siap Kami jawab.

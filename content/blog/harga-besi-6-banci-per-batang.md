@@ -1,7 +1,7 @@
 ---
 title: "Panduan Singkat Membaca Harga Besi 6 Banci per Batang"
 date: "2026-10-07"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -65,5 +65,11 @@ Mari kita ambil contoh perhitungan untuk membuat kolom beton ukuran 30 cm x 30 c
 Jadi, untuk satu kolom tersebut, Anda membutuhkan sekitar 72 meter besi 6 banci. Jangan lupa tambahkan sekitar 10-15% untuk sambungan dan pemotongan.
 
 Untuk proyek yang lebih kompleks, Kami sarankan untuk berkonsultasi dengan ahli konstruksi atau menggunakan software perencanaan bangunan untuk mendapatkan perhitungan yang lebih akurat.
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 Butuh bantuan langsung untuk kebutuhan proyek Mitra Sumber Material? Silakan klik tombol **WhatsApp** atau **Telepon** di bawah untuk ngobrol langsung dengan tim Kami.

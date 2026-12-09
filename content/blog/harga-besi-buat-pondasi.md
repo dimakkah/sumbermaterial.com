@@ -1,6 +1,7 @@
 ---
 title: "Mengapa Harga Besi Buat Pondasi Perlu Dicek Ulang saat Memesan?"
 date: "2026-11-18"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -30,6 +31,12 @@ Sumber Material menyediakan berbagai jenis besi beton yang siap mendukung proyek
 ![besi beton bertulang](/images/blog/harga-besi-buat-pondasi.jpg)
 
 Sebagai contoh, untuk pondasi rumah 2 lantai dengan luas 100m², Anda mungkin membutuhkan sekitar 1 ton besi beton diameter 12mm dengan mutu SNI 400. Besi ini akan memberikan kekuatan yang cukup untuk menahan beban struktur bangunan di atasnya. Tentu saja, kebutuhan ini bisa bervariasi tergantung desain pondasi dan kondisi tanah. Untuk perhitungan yang lebih akurat, Kami sarankan untuk berkonsultasi dengan ahli struktur atau langsung menghubungi Kami. Kami siap memberikan penawaran harga terbaik dan membantu Anda memperkirakan kebutuhan besi beton yang tepat.
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 ## Kenapa Membeli Besi Beton di Sumber Material?
 

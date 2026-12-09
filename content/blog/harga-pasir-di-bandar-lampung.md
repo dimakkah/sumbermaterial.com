@@ -1,6 +1,7 @@
 ---
 title: "Harga Pasir di Bandar Lampung, Apa yang Sudah dan Belum Termasuk?"
 date: "2026-11-23"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -37,6 +38,12 @@ Sumber Material menyediakan berbagai jenis pasir berkualitas untuk proyek Anda d
 ![Contoh tumpukan pasir di lokasi proyek](/images/info/jual-pasir-lampung-1.jpg)
 
 Kami tidak hanya menyediakan berbagai jenis pasir, tetapi juga memastikan kualitasnya terjamin. Pasir yang Kami jual telah melalui proses penyaringan dan pencucian untuk menghilangkan kotoran dan material organik yang dapat mengurangi kualitas bangunan Anda.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Kenapa Harus Pesan Pasir di Sumber Material? Keunggulan yang Akan Anda Rasakan
 
