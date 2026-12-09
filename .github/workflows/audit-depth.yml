@@ -1,0 +1,49 @@
+name: Audit Article Depth (manual, hanya membaca)
+
+# Dijalankan MANUAL dari tab Actions -> "Audit Article Depth" -> Run workflow.
+# Hanya MEMBACA artikel: tidak mengubah file, tidak commit, tanpa AI, tanpa secret.
+# Hasil: ringkasan di log + ringkasan di halaman run (Summary) + laporan lengkap (JSON & Markdown) sebagai artifact "audit-depth-report".
+# Data acuan (harga, wilayah layanan, pembayaran, kebijakan, jam layanan) dibaca dari hugo.toml / config.toml.
+# Detail penilaian: tools/audit-depth.js dan tools/lib/site-reference.js.
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: 'Folder yang diaudit (mis. content/blog, atau content untuk semua)'
+        type: string
+        default: 'content/blog'
+      min_score:
+        description: 'Skor di bawah angka ini dianggap "perlu diperdalam"'
+        type: string
+        default: '70'
+      show:
+        description: 'Jumlah artikel terlemah yang ditampilkan di log'
+        type: string
+        default: '30'
+
+permissions:
+  contents: read
+
+jobs:
+  audit-depth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Audit kedalaman artikel
+        run: node tools/audit-depth.js --dir="${{ github.event.inputs.dir }}" --min-score="${{ github.event.inputs.min_score }}" --show="${{ github.event.inputs.show }}" --out=reports/audit-depth.json
+
+      - name: Unggah laporan lengkap
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-depth-report
+          path: reports/
+          retention-days: 30
