@@ -1,6 +1,7 @@
 ---
 title: "Agen Pasir Terdekat untuk Renovasi dan Bangunan Baru"
 date: "2026-11-19"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -33,6 +34,12 @@ Kami menyediakan berbagai jenis pasir bangunan yang siap memenuhi kebutuhan proy
 ![Tumpukan Pasir di lokasi proyek](/images/blog/agen-pasir-terdekat.jpg)
 
 Untuk proyek yang membutuhkan volume besar, Kami juga menyediakan layanan sewa alat berat seperti truk engkel, dump truk, dan excavator untuk mempercepat proses pengiriman dan penataan material di lokasi proyek Anda.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Mengapa Memilih Sumber Material sebagai Agen Pasir Terdekat Anda?
 

@@ -1,6 +1,7 @@
 ---
 title: "Harga Batu Split 2 3 per kg untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-11-27"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -104,3 +105,9 @@ Sebagai gambaran, mari kita hitung kebutuhan batu split untuk lantai kerja area 
 2.  **Berat:** 7,5 m³ x 1,6 ton/m³ = 12 ton
 
 Jadi, Anda membutuhkan sekitar 12 ton batu split untuk proyek ini. Penting diingat bahwa angka ini adalah estimasi dan bisa bervariasi tergantung pada kerapatan penempatan dan kehilangan material saat pengerjaan. Kami di Sumber Material siap membantu Anda menghitung kebutuhan material secara akurat berdasarkan detail proyek Anda.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}

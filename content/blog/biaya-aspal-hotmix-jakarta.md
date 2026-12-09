@@ -1,6 +1,7 @@
 ---
 title: "Mengapa Biaya Aspal Hotmix Jakarta Perlu Dicek Ulang saat Memesan?"
 date: "2026-11-14"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -26,6 +27,12 @@ Mitra Sumber Material, sebelum membahas harga, penting untuk memahami bahwa biay
 Ada beberapa jenis aspal hotmix yang umum digunakan di Jakarta. Untuk proyek jalan raya atau area dengan lalu lintas padat, aspal hotmix dengan campuran batu pecah (splitmix) biasanya menjadi pilihan utama karena kuat dan tahan lama. Sementara untuk area parkir atau jalan lingkungan, aspal hotmix dengan campuran sirtu (pasir, kerikil, tanah) bisa menjadi solusi yang lebih ekonomis. Kami menyediakan berbagai jenis aspal hotmix dengan berbagai ukuran dan mutu — mulai dari AC-5, AC-10, hingga AC-14. Misalnya, untuk proyek pelebaran jalan di area perkantoran, Kami pernah menyuplai aspal AC-10 dengan ketebalan 4 cm untuk area seluas 500 meter persegi. Untuk memastikan Anda mendapatkan jenis aspal yang tepat, jangan ragu untuk konsultasi dengan tim Kami. [konsultasi gratis sekarang](https://api.whatsapp.com/send?phone=6285776786091&text=*Halo%20sumbermaterial.com*%20%3A)
 
 ![Proyek pengaspalan jalan menggunakan aspal hotmix](/images/jasa/jasa-pengaspalan-hotmix-20.png)
+
+## Daftar Harga Aspal
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Aspal" >}}
 
 ## Keuntungan Memesan Aspal Hotmix dari Sumber Material
 

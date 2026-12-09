@@ -1,6 +1,7 @@
 ---
 title: "Sebelum Membandingkan Harga Batu Kali Bulat, Cek Dulu Hal Ini"
 date: "2026-11-23"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -34,6 +35,12 @@ Nah, masing-masing jenis batu kali bulat ini memiliki kelebihan dan kekurangan t
 ![Batu Kali Bulat di Proyek Pondasi](/images/batu/batu-kali-pondasi-05.png)
 
 Kami di Sumber Material menyediakan berbagai jenis batu kali bulat dengan kualitas terjamin. Kami bisa menyediakan batu kali bulat dengan ukuran dan mutu sesuai dengan spesifikasi proyek Anda. Misalnya, untuk pondasi rumah 2 lantai, Kami rekomendasikan batu kali bulat dengan diameter 10-15 cm dan mutu yang terjamin kuat. Untuk taman, batu kali bulat berukuran 5-8 cm dengan warna yang menarik akan memberikan sentuhan alami yang indah.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 ## Keuntungan Memesan Batu Kali Bulat di Sumber Material
 

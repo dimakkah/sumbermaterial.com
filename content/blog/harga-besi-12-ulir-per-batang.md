@@ -1,6 +1,7 @@
 ---
 title: "Cek Harga Besi 12 Ulir per Batang sebelum Menyusun Anggaran"
 date: "2026-11-06"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -32,6 +33,12 @@ Kami di Sumber Material menyediakan besi 12 ulir SNI dengan berbagai grade, sesu
 Sebagai contoh, untuk membangun fondasi rumah tipe 45, Anda mungkin membutuhkan sekitar 20 batang besi 12 ulir. Untuk kolom, kebutuhan bisa bervariasi tergantung desain struktur, namun rata-rata sekitar 15 batang per kolom. Dengan besi Kami yang berkualitas, Anda bisa yakin bahwa bangunan Anda akan kokoh dan tahan lama.
 
 ![Besi 12 Ulir](/images/blog/harga-besi-1-batang.jpg)
+
+## Daftar Harga Besi
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Besi" >}}
 
 ## Kenapa Memesan Besi 12 Ulir di Sumber Material? Kemudahan dan Kepercayaan
 

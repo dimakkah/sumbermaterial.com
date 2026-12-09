@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Sungai per Kubik dan Cara Menghitung Kebutuhan Material"
 date: "2026-10-30"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -111,5 +111,11 @@ Kami akan segera mengganti batu sungai yang tidak sesuai dengan pesanan tanpa bi
 **### Apakah ada biaya tambahan untuk pengiriman ke lokasi yang sulit dijangkau?**
 
 Biaya pengiriman mungkin akan berbeda tergantung pada kondisi jalan dan akses ke lokasi proyek. Kami akan informasikan biaya pengiriman secara transparan sebelum melakukan pengiriman.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 Tidak perlu pusing mencari batu sungai berkualitas. Mitra Sumber Material bisa langsung menghubungi Kami untuk mendapatkan penawaran terbaik. Cukup kirimkan detail proyek Anda (jenis pekerjaan, luas area, perkiraan kebutuhan) dan lokasi proyek Anda lewat WhatsApp. Tim Kami akan dengan senang hati membantu menghitung kebutuhan batu sungai yang tepat dan memberikan penawaran harga yang sesuai. Kami juga bisa membantu Anda memilih jenis batu sungai yang paling cocok untuk proyek Anda. Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.

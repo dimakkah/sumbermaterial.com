@@ -1,6 +1,7 @@
 ---
 title: "Buat Pagar Terdekat untuk Renovasi dan Bangunan Baru"
 date: "2026-11-17"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -38,6 +39,12 @@ Kami menyediakan berbagai material untuk membangun pagar impian Anda:
 ![Pagar rumah minimalis dari batako](/images/blog/jasa-buat-pagar-rumah-terdekat.jpg)
 
 Selain material, Kami juga menyediakan jasa sewa alat berat seperti molen, stamper, dan excavator untuk mempercepat proses pembangunan pagar Anda.
+
+## Daftar Harga Bangunan
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Bangunan" >}}
 
 ## Mengapa Memilih Sumber Material untuk Pagar Anda?
 

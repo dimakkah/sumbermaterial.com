@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Besar untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-10-22"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -37,6 +37,12 @@ Kami menyediakan berbagai jenis batu besar untuk memenuhi kebutuhan proyek Anda.
 ![Contoh Batu Besar untuk Pondasi](/images/blog/harga-batu-besar.jpg)
 
 Kami juga menyediakan batu split, pasir, dan material konstruksi lainnya untuk melengkapi kebutuhan proyek Anda. Jangan ragu untuk bertanya kepada Kami tentang material yang paling sesuai dengan aplikasi Anda.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 ## Kenapa Memesan Batu Besar di Sumber Material?
 

@@ -1,6 +1,7 @@
 ---
 title: "Hal yang Memengaruhi Harga Batu Hitam untuk Pondasi di Lapangan"
 date: "2026-11-22"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -28,6 +29,12 @@ Kami menyediakan berbagai jenis batu hitam untuk pondasi, disesuaikan dengan keb
 ![Contoh Batu Hitam untuk Pondasi](/images/batu/batu-kali-pondasi-29.png)
 
 Selain jenisnya, Kami juga menyediakan berbagai ukuran dan mutu batu hitam. Untuk pondasi rumah 1 atau 2 lantai, batu hitam dengan ukuran 15-20 cm biasanya sudah cukup. Namun, untuk bangunan yang lebih tinggi atau lahan yang kurang stabil, Kami sarankan menggunakan batu hitam dengan ukuran yang lebih besar atau mutu yang lebih tinggi. Kami juga menyediakan jasa pemasangan batu hitam pondasi, jadi Anda tidak perlu repot mencari tukang.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 ## Keuntungan Memesan Batu Hitam di Sumber Material
 

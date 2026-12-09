@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu per Kubik, Apa yang Sudah dan Belum Termasuk?"
 date: "2026-09-15"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -68,5 +68,11 @@ Dengan harga rata-rata batu split Rp 400.000 per kubik (disclaimer: harga ini be
 Total biaya batu split = 10 m³ x Rp 400.000/m³ = Rp 4.000.000
 
 Tentu saja, estimasi ini belum termasuk biaya transportasi, upah tukang, dan biaya lain-lain.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 Tim Kami siap membantu mewujudkan proyek Mitra Sumber Material — tinggal hubungi lewat tombol **Telepon** atau **WhatsApp** yang tersedia di bawah.

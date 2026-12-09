@@ -1,6 +1,7 @@
 ---
 title: "Beli Pasir di Toko Bangunan Minimal Berapa? Jawaban untuk Pemula"
 date: "2026-11-06"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "service"
@@ -35,6 +36,12 @@ Mitra Sumber Material bisa mendapatkan berbagai jenis pasir berkualitas di sini.
 ![Pasir Urug di Proyek Konstruksi](/images/blog/toko-pasir-terdekat.jpg)
 
 Kami juga menyediakan jasa pengiriman pasir langsung ke lokasi proyek Mitra di wilayah Jabodetabek dan sekitarnya. Mau pesan satu rit atau ratusan rit? Kami siap melayani! Untuk informasi lebih lanjut mengenai jenis pasir yang tersedia dan harga terbaru, silakan langsung hubungi Kami.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 ## Kenapa Pesan Pasir di Sumber Material? Bebas Salah Beli, Pengiriman Tepat Waktu
 

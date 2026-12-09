@@ -1,7 +1,7 @@
 ---
 title: "Apa Saja yang Menentukan Harga Batu Split 1/2 Colt?"
 date: "2026-10-13"
-lastmod: "2026-10-31"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -61,5 +61,11 @@ Memilih supplier yang tepat adalah kunci untuk mendapatkan batu split berkualita
 - **Layanan Pengiriman:** Pastikan supplier menyediakan layanan pengiriman yang cepat dan tepat waktu.
 
 Mitra Sumber Material hadir untuk memenuhi kebutuhan material konstruksi Anda dengan kualitas terjamin dan harga yang kompetitif. Kami telah berpengalaman dalam melayani berbagai proyek di wilayah Jabodetabek dan sekitarnya.
+
+## Daftar Harga Batu
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Batu" >}}
 
 Untuk konsultasi lebih lanjut, tombol **Telepon** dan **WhatsApp** di bawah halaman ini bisa langsung dipakai untuk menghubungi Kami.

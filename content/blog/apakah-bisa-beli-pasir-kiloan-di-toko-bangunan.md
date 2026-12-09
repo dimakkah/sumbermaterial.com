@@ -1,6 +1,7 @@
 ---
 title: "Apakah Bisa Beli Pasir Kiloan di Toko Bangunan? Simak Jawabannya"
 date: "2026-11-25"
+lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "service"
@@ -110,5 +111,11 @@ Pasir alam biasanya memiliki butiran yang tidak seragam dan mengandung sedikit m
 ### Apakah bisa memesan pasir dengan jadwal pengiriman tertentu?
 
 Tentu saja bisa! Kami selalu berusaha memenuhi permintaan jadwal pengiriman dari pelanggan Kami. Cukup informasikan jadwal yang Anda inginkan saat melakukan pemesanan.
+
+## Daftar Harga Pasir
+
+Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
+
+{{< table-tables table="Pasir" >}}
 
 Kami berkomitmen untuk memberikan pelayanan yang terbaik kepada pelanggan Kami. Jika terjadi kekurangan volume pasir saat pengiriman, segera hubungi Kami dan Kami akan segera menyelesaikan masalah tersebut. Kami akan mengirimkan sisa pasir yang kurang secepatnya.
