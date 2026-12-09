@@ -20,7 +20,7 @@ function post(body) {
     const req = https.request({
       host: 'api.cloudflare.com', path: `/client/v4/accounts/${id}/ai/v1/chat/completions`, method: 'POST',
       headers: { Authorization: `Bearer ${TOKENS[idx] || TOKENS[0]}`, 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) },
-      timeout: 60000,
+      timeout: 120000,
     }, (res) => {
       let data = '';
       res.on('data', c => { data += c; });
