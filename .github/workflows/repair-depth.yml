@@ -91,7 +91,8 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add content/ tools/data/
+          git add content/
+          [ -d tools/data ] && git add -A tools/data/ || true   # folder ini hanya ada bila tahap B (AI) pernah mencatat percobaan
           if git diff --staged --quiet; then
             echo "ℹ️  Tidak ada yang berubah."
             echo "published=false" >> "$GITHUB_OUTPUT"

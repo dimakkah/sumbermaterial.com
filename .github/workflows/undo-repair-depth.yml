@@ -60,7 +60,8 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add -A content/ tools/data/
+          git add -A content/
+          git add -A tools/data/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "ℹ️  Tidak ada perubahan."; echo "published=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
