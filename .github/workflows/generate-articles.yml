@@ -81,6 +81,17 @@ jobs:
           # SERPER_DAILY_BUDGET: ${{ secrets.SERPER_DAILY_BUDGET }}
         run: node tools/generate-articles.js
 
+      # Audit kedalaman OTOMATIS untuk artikel yang baru dibuat (hanya yang belum di-commit).
+      #   tahap A : buang harga/klaim yang tidak cocok dengan hugo.toml + sisipkan tabel harga resmi
+      #   tahap B : bila skor < 70, AI menulis bagian tambahan (diaudit ulang; ditolak bila tidak naik skor)
+      # continue-on-error: kegagalan di sini TIDAK menghalangi artikel dipublikasikan. Detail: tools/repair-depth.js
+      - name: Audit & Deepen New Articles
+        continue-on-error: true
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node tools/repair-depth.js --apply --new --phase=all --limit=5 --min-score=70 --max-minutes=20
+
       - name: Configure Git
         run: |
           git config --local user.email "action@github.com"
@@ -90,6 +101,7 @@ jobs:
         id: commit_push
         run: |
           git add content/blog/ generated-articles.log static/images/blog/
+          [ -f tools/data/repair-depth-state.json ] && git add tools/data/repair-depth-state.json
           [ -f keywords.txt ] && git add keywords.txt
           [ -f .excluded-keywords.json ] && git add .excluded-keywords.json
           [ -f .recent-openings.json ] && git add .recent-openings.json

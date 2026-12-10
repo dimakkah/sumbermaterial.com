@@ -20,6 +20,7 @@
  *   node tools/repair-depth.js --apply                 -> tulis perubahan (tahap A + B)
  *   node tools/repair-depth.js --apply --phase=a       -> hanya tahap A (tanpa AI, tanpa secret)
  *   node tools/repair-depth.js --apply --phase=b --limit=10   -> hanya tahap B, maks. 10 artikel (terlemah dulu)
+ *   --new                                              -> hanya artikel BARU/berubah yang belum di-commit (dipakai generate-articles.yml: audit otomatis tiap artikel baru)
  *   --dir=content/blog   --min-score=70   --limit-a=200   --show=8
  *
  * Tahap B memerlukan CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN (lib/cf-chat.js).
@@ -43,11 +44,18 @@ const MAX_MINUTES = Number(arg('max-minutes', 40));              // berhenti rap
 const T0 = Date.now();
 const timeUp = () => (Date.now() - T0) / 60000 > MAX_MINUTES;
 const SHOW = Number(arg('show', 8));
+const ONLY_NEW = ARGS.includes('--new');
 const MIN_GAIN = 3;
 const MAX_TRIES = 2;
 const STATE_FILE = path.join(__dirname, 'data', 'repair-depth-state.json');
 const REF = A.REF;
 
+function newFiles() {                                 // artikel baru/berubah yang belum di-commit, di dalam DIR
+  const { execSync } = require('child_process');
+  const rel = path.relative(ROOT, DIR) || '.';
+  const out = execSync(`git ls-files --others --modified --exclude-standard -- "${rel}"`, { cwd: ROOT, encoding: 'utf8' });
+  return new Set(out.split('\n').map(x => x.trim()).filter(x => x.endsWith('.md') && !x.endsWith('_index.md')));
+}
 const TODAY = new Date().toISOString().split('T')[0];
 const wc = (s) => (String(s).match(/[\p{L}\p{N}]+/gu) || []).length;
 
@@ -207,13 +215,16 @@ async function main() {
   const fileOf = new Map(files.map(f => [path.relative(ROOT, f), f]));
   const before = new Map(auditor.results.map(r => [r.file, r]));
   console.log(`   ${files.length} artikel, skor rata-rata ${(auditor.results.reduce((a, r) => a + r.score, 0) / (files.length || 1)).toFixed(1)}`);
+  const only = ONLY_NEW ? newFiles() : null;
+  if (only) { console.log(`   Mode --new: ${only.size} artikel baru/berubah`); if (!only.size) { console.log('   Tidak ada artikel baru — selesai.'); return; } }
+  const inScope = (f) => !only || only.has(f);
   const cur = new Map(rawOf);                       // teks terkini per artikel (setelah tahap A)
   const changed = new Set();
 
   // ── Tahap A
   if (PHASE === 'a' || PHASE === 'all') {
     let nRemoved = 0, nTables = 0, nFiles = 0, shown = 0;
-    const allA = auditor.results.filter(r => r.findings.some(f => CLAIM_IDS.has(f.id) || f.id === 'tanpa-data-acuan' || f.id === 'harga-tanpa-tabel'));
+    const allA = auditor.results.filter(r => inScope(r.file) && r.findings.some(f => CLAIM_IDS.has(f.id) || f.id === 'tanpa-data-acuan' || f.id === 'harga-tanpa-tabel'));
     const cand = allA;                                              // batas LIMIT_A dihitung dari artikel yang BENAR-BENAR berubah (yang tidak berubah dilewati, tidak menghalangi giliran berikutnya)
     console.log(`\n── TAHAP A (tanpa AI): ${allA.length} artikel punya temuan harga/klaim/data acuan; diperbaiki maks. ${LIMIT_A} per jalan`);
     for (const r of cand) {
@@ -239,7 +250,7 @@ async function main() {
   const state = loadState();
   let bDone = 0, bRejected = 0, bFailed = 0;
   if (PHASE === 'b' || PHASE === 'all') {
-    const cand = [...before.keys()].map(f => ({ f, r: changed.has(f) ? auditor.auditText(f, cur.get(f)) : before.get(f) }))
+    const cand = [...before.keys()].filter(inScope).map(f => ({ f, r: changed.has(f) ? auditor.auditText(f, cur.get(f)) : before.get(f) }))
       .filter(x => x.r.score < MIN_SCORE && needsFor(x.r).length && (state[x.f]?.tries || 0) < MAX_TRIES)
       .sort((a, b) => a.r.score - b.r.score);
     console.log(`\n── TAHAP B (AI): ${cand.length} artikel di bawah skor ${MIN_SCORE} yang bisa diperdalam; diproses maks. ${LIMIT}`);
