@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Ciambar Sukabumi"
 date: "2024-04-02"
-lastmod: "2026-12-06"
+lastmod: "2026-12-10"
 categories: 
   - "baja-ringan"
 type: "service"
@@ -70,7 +70,7 @@ Perhitungan luas datar adalah (overstack + Panjang) x (lebar + overstack). Jadi,
 
 ### Memastikan Luas Miring
 
-Penentuan luas miring perhitungannya adalah: Luas miring = Luas datar / Cosinus kemiringan atap. Perhitungannya 181.44 / 0.8666 menghasilkan 209.52 m². Jadi, luas kemiringan pada rangka atap baja ringan ini adalah 209.52 meter persegi.
+Penentuan luas miring perhitungannya adalah: Luas miring = Luas datar / Cosinus kemiringan atap. Perhitungannya 181.44 / 0.8666 menghasilkan 209.52 m². Jadi, luas kemiringan pada rangka atap baja ringan ini adalah 209.52 meter persegi. Informasi untuk wilayah lain bisa dilihat pada halaman [atap baja ringan di Cidadap](/baja-ringan/harga-pasang-atap-baja-ringan-di-cidadap-sukabumi/).
 
 Dengan perhitungan ini, Anda dapat menentukan jumlah dan volume baja ringan yang dibutuhkan. Namun, jika terasa sulit, jangan ragu menghubungi kami.
 

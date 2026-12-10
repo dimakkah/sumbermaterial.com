@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Cibadak Bogor"
 date: "2022-05-26"
-lastmod: "2026-12-06"
+lastmod: "2026-12-10"
 categories: 
   - "baja-ringan"
 type: "service"
@@ -70,7 +70,7 @@ Anda dapat melakukan perhitungan sendiri jika ingin mengetahui perkiraan harga d
 
 ### Menentukan Luas Datar
 
-Luas datar = (overstack + Panjang) x (lebar + overstack) = (15 + 0,6 + 0,6) x (10 + 0,6 + 0,6) = 16.2 x 11.2 = 181.44 m²
+Luas datar = (overstack + Panjang) x (lebar + overstack) = (15 + 0,6 + 0,6) x (10 + 0,6 + 0,6) = 16.2 x 11.2 = 181.44 m² Proyek Mitra ada di daerah lain? Kami juga melayani [atap baja ringan di Cibuluh](/baja-ringan/harga-pasang-atap-baja-ringan-di-cibuluh-bogor/).
 
 ### Menentukan Luas Miring
 
