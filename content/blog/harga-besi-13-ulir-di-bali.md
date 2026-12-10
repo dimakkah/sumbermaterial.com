@@ -1,7 +1,6 @@
 ---
 title: "Harga Besi 13 Ulir di Bali Berdasarkan Jenis dan Ukurannya"
 date: "2026-11-02"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -66,6 +65,8 @@ Pesan besi 13 ulir di Sumber Material sangat mudah dan cepat. Anda bisa melakuka
 Setelah menerima pesanan Anda, tim Kami akan segera memprosesnya dan menghubungi Anda untuk konfirmasi detail pengiriman. Kami juga siap membantu menghitung kebutuhan besi 13 ulir untuk proyek Anda – cukup informasikan detail proyek Anda, dan Kami akan memberikan perhitungan yang akurat.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Perhitungan Kebutuhan Besi 13 Ulir: Contoh Kasus Proyek Rumah Minimalis
 

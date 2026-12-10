@@ -1,7 +1,6 @@
 ---
 title: "Hal yang Memengaruhi Harga Pasir 1 Truk di Indramayu di Lapangan"
 date: "2026-10-31"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -46,6 +45,8 @@ Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, seh
 Memesan pasir dari Kami sangat mudah! Anda cukup menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang tersedia di bawah halaman ini. Sampaikan jenis pasir yang Anda butuhkan, volume yang diinginkan, dan lokasi proyek Anda. Tim Kami akan segera memberikan penawaran harga terbaik dan mengatur jadwal pengiriman. Kami juga menyediakan layanan pengiriman instan untuk pesanan yang mendesak. Jangan khawatir soal estimasi biaya, Kami akan bantu menghitungnya secara rinci dan transparan. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Memperkirakan Kebutuhan Pasir: Contoh Perhitungan untuk Proyek Rumah Sederhana
 

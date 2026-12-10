@@ -1,7 +1,7 @@
 ---
 title: "Harga Sirdam per m3 dan Cara Mencocokkannya dengan Kebutuhan"
 date: "2026-09-11"
-lastmod: "2026-12-10"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -30,7 +30,7 @@ Faktor lainnya adalah **kualitas sirdam**. Sirdam dengan kualitas lebih baik, mi
 
 ## Estimasi Harga Sirdam Per M3
 
-Lalu, berapa kisaran harga sirdam per m3 saat ini? Perlu diingat bahwa angka ini hanyalah estimasi dan dapat berubah sewaktu-waktu. Harga ini sudah termasuk biaya pengiriman, tetapi belum termasuk biaya pemasangan atau penataan di lokasi proyek.
+Lalu, berapa kisaran harga sirdam per m3 saat ini? Perlu diingat bahwa angka ini hanyalah estimasi dan dapat berubah sewaktu-waktu. Secara umum, Anda bisa memperkirakan harga sirdam per m3 berkisar antara Rp 300.000 hingga Rp 500.000. Harga ini sudah termasuk biaya pengiriman, tetapi belum termasuk biaya pemasangan atau penataan di lokasi proyek.
 
 Untuk memberikan gambaran yang lebih jelas, berikut adalah contoh perhitungan sederhana:
 

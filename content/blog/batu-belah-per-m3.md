@@ -1,7 +1,6 @@
 ---
 title: "Memahami Batu Belah per m3 sebelum Memesan"
 date: "2026-11-12"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -53,6 +52,8 @@ Memesan batu belah per m3 di Sumber Material sangat mudah dan praktis. Cukup hub
 Jangan tunda lagi! Segera hubungi Kami dan dapatkan solusi terbaik untuk kebutuhan batu belah per m3 Anda. Kami siap membantu mewujudkan proyek impian Anda dengan material berkualitas dan layanan yang profesional.
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Batu Belah Per M3 untuk Proyek Anda
 

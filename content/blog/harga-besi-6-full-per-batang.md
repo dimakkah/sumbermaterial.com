@@ -1,7 +1,6 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Besi 6 Full per Batang"
 date: "2026-10-31"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -43,6 +42,8 @@ Kedua, Kami melayani wilayah Jabodetabek dan sekitarnya. Jadi, proyek Anda di ma
 Yuk, Mitra, jangan tunda lagi! Hitung kebutuhan besi 6 full proyek Anda sekarang juga dan kirimkan ke Kami lewat WhatsApp. Kami akan segera membalas dengan penawaran harga yang kompetitif dan informasi lengkap tentang stok yang tersedia. Kami juga siap memberikan konsultasi gratis untuk membantu Anda memilih jenis besi yang paling sesuai dengan kebutuhan proyek Anda. Kami pastikan proses pemesanan Anda lancar dan material sampai di lokasi proyek tepat waktu.
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.
+
+ARTIKEL_SELESAI
 
 ## Tips Akurat Menghitung Kebutuhan Besi 6 Full untuk Proyek Anda
 

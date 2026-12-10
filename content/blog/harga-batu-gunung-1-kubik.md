@@ -1,7 +1,6 @@
 ---
 title: "Kenapa Harga Batu Gunung 1 Kubik Bisa Berbeda di Tiap Penjual?"
 date: "2026-11-20"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -50,6 +49,8 @@ Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, seh
 Memesan batu gunung dari Kami sangat mudah. Anda bisa menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang tersedia di bawah halaman ini. Ceritakan kebutuhan proyek Anda secara detail, termasuk jenis batu gunung, volume yang dibutuhkan, dan lokasi pengiriman. Tim Kami akan segera memberikan penawaran harga terbaik dan mengatur jadwal pengiriman yang sesuai. Anda juga bisa mengirimkan kebutuhan dan lokasi proyek Mitra lewat WhatsApp agar Kami bantu perhitungannya.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Batu Gunung: Contoh Kasus & Rumus Praktis
 

@@ -1,7 +1,6 @@
 ---
 title: "Harga Batu Split 2 3 per kg untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-11-27"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -53,6 +52,8 @@ Atau, Anda bisa langsung mengirimkan detail proyek Anda (lokasi, jenis batu spli
 
 Kirim kebutuhan dan lokasi proyek Mitra Sumber Material lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami bantu siapkan penawarannya.
 
+ARTIKEL_SELESAI
+
 ## Kalkulasi Kebutuhan Batu Split: Contoh Praktis untuk Proyek Anda
 
 Nah, Mitra, seringkali pertanyaan yang muncul adalah: berapa banyak batu split yang sebenarnya dibutuhkan untuk proyek Anda? Jangan khawatir, Kami akan berikan contoh perhitungan sederhana yang bisa Anda jadikan acuan. Misalnya, Anda akan membuat lantai beton seluas 100 meter persegi dengan ketebalan 10 cm (0,1 meter).
@@ -86,6 +87,8 @@ Perhatikan bentuk dan tekstur batu split. Pilih yang memiliki bentuk yang tajam 
 ### Apa perbedaan antara batu split gunung dan andesit?
 
 Batu split gunung lebih umum dan harganya lebih terjangkau. Batu split andesit lebih kuat dan tahan lama, namun harganya juga lebih mahal. Pilihlah sesuai dengan kebutuhan proyek Anda.
+
+ARTIKEL_SELESAI
 
 ## Menghindari Kesalahan Umum Saat Membeli Batu Split: Lindungi Proyek Anda
 

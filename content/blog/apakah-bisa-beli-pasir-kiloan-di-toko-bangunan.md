@@ -1,7 +1,6 @@
 ---
 title: "Apakah Bisa Beli Pasir Kiloan di Toko Bangunan? Simak Jawabannya"
 date: "2026-11-25"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "service"
@@ -57,6 +56,8 @@ Memesan pasir di Sumber Material sangat mudah dan cepat. Anda bisa menghubungi K
 Dengan Sumber Material, Anda tidak perlu lagi khawatir tentang pengadaan pasir untuk proyek Anda. Kami siap membantu Anda mewujudkan proyek impian Anda dengan material bangunan berkualitas dan layanan yang prima.
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Pasir: Contoh Kasus Nyata
 

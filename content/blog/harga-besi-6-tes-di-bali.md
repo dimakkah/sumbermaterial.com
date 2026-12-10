@@ -1,7 +1,6 @@
 ---
 title: "Cara Membandingkan Harga Besi 6 Tes di Bali dari Beberapa Penjual"
 date: "2026-12-04"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -51,6 +50,8 @@ Memesan besi 6 tes dari Kami sangat mudah. Anda cukup kirim kebutuhan dan lokasi
 Kami juga menyediakan layanan sewa alat berat serta jasa urug dan jasa cor untuk melengkapi kebutuhan proyek konstruksi Anda. Jadi, selain besi 6 tes, Anda juga bisa mendapatkan solusi lengkap untuk proyek Anda hanya di satu tempat.
 
 Kirim kebutuhan dan lokasi proyek Mitra Sumber Material lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami bantu siapkan penawarannya.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Besi 6 Tes untuk Proyek Anda
 

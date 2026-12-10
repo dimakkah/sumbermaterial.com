@@ -1,7 +1,6 @@
 ---
 title: "Sebelum Membandingkan Harga Pasir Pantai 1 Truk, Cek Dulu Hal Ini"
 date: "2026-11-07"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -49,6 +48,8 @@ Kami di Sumber Material bangga menjadi mitra terpercaya bagi para kontraktor, pe
 ## Pesan Pasir Pantai Sekarang: Mudah, Cepat, dan Terpercaya!
 
 Memesan pasir pantai dari Sumber Material sangat mudah dan cepat. Anda bisa menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** di bawah halaman ini. Cukup informasikan jenis pasir pantai yang Anda butuhkan, volume yang diinginkan, dan lokasi proyek Anda. Tim Kami akan segera memproses pesanan Anda dan memberikan penawaran terbaik. Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Pasir Pantai untuk Proyek Anda: Contoh Nyata
 

@@ -1,7 +1,6 @@
 ---
 title: "Cara Membaca Harga Pasir Kasar 1 Truk agar Anggaran Tidak Meleset"
 date: "2026-11-14"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -49,6 +48,8 @@ Memesan pasir kasar 1 truk dari Kami sangatlah mudah dan praktis. Anda bisa lang
 Anda juga bisa mengirimkan detail proyek Anda (jenis pasir yang dibutuhkan, volume, lokasi pengiriman) melalui WhatsApp. Kami akan bantu menghitung estimasi biaya dan memberikan solusi terbaik untuk anggaran Anda. Kami juga siap memberikan konsultasi gratis mengenai jenis pasir yang paling sesuai dengan kebutuhan proyek Anda.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Pasir Kasar untuk Proyek Anda: Contoh Praktis
 

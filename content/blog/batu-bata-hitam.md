@@ -1,7 +1,6 @@
 ---
 title: "Cara Memilih Batu Bata Hitam yang Sesuai Kebutuhan"
 date: "2026-11-19"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -54,6 +53,8 @@ Kami bangga menjadi bagian dari kesuksesan proyek-proyek Mitra Sumber Material. 
 Memesan batu bata hitam dari Kami sangat mudah. Anda bisa menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang tersedia di bawah halaman ini. Sampaikan kebutuhan Anda, termasuk jenis batu bata hitam, jumlah, dan lokasi pengiriman. Tim Kami akan segera merespon dan memberikan penawaran terbaik.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Perhitungan Kebutuhan Batu Bata Hitam: Jangan Sampai Salah Pesan!
 

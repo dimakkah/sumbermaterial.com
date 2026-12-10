@@ -1,7 +1,6 @@
 ---
 title: "Harga Tanah per Bata, Cara Menghitung dan Memesannya"
 date: "2026-12-02"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -45,6 +44,8 @@ Kami juga bangga melayani berbagai skala proyek, mulai dari renovasi rumah tingg
 Jangan tunda kebutuhan proyek Anda, Mitra Sumber Material. Dapatkan penawaran harga terbaik untuk material bangunan dan jasa urug di wilayah Jabodetabek dan sekitarnya. Kirim kebutuhan dan lokasi proyek Anda lewat WhatsApp untuk mendapatkan penawaran harga yang disesuaikan. Atau, langsung hubungi Kami melalui tombol Telepon di bawah halaman ini untuk konsultasi lebih lanjut. Kami siap membantu mewujudkan proyek impian Anda!
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Tanah Per Bata: Contoh Kasus Nyata
 

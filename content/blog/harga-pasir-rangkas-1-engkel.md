@@ -1,7 +1,6 @@
 ---
 title: "Harga Pasir Rangkas 1 Engkel, Apa yang Sudah dan Belum Termasuk?"
 date: "2026-12-06"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -59,6 +58,8 @@ Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, seh
 Memesan pasir rangkas 1 engkel di Sumber Material sangat mudah dan cepat. Cukup hubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang tersedia di halaman ini. Atau, Anda bisa langsung tanyakan harga lewat WhatsApp untuk mendapatkan penawaran terbaik.
 
 Kirim kebutuhan dan lokasi proyek Mitra Sumber Material lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami bantu siapkan penawarannya.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Pasir Rangkas 1 Engkel untuk Proyek Anda: Contoh Praktis
 

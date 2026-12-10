@@ -1,7 +1,6 @@
 ---
 title: "Apa Saja yang Menentukan Harga Besi Tulangan per Batang?"
 date: "2026-11-12"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -57,6 +56,8 @@ Mitra, Kami memahami bahwa ada banyak penyedia material bangunan di luar sana. N
 Memesan besi tulangan dari Sumber Material sangat mudah. Anda bisa langsung menghubungi Kami melalui tombol **Telepon** atau **WhatsApp** yang tersedia di halaman ini. Sampaikan kebutuhan besi tulangan Anda (ukuran, mutu, jumlah) dan lokasi proyek Anda. Kami akan segera memberikan penawaran harga terbaik dan mengatur pengiriman ke lokasi proyek Anda. Jangan tunda lagi, segera wujudkan proyek impian Anda dengan material berkualitas dari Sumber Material!
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.
+
+ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Besi Tulangan: Contoh Kasus Sederhana
 

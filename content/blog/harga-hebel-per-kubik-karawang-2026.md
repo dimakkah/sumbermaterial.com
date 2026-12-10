@@ -1,7 +1,6 @@
 ---
 title: "Harga Hebel per Kubik Karawang Berdasarkan Jenis dan Ukurannya"
 date: "2026-11-23"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -59,6 +58,8 @@ Selain itu, Kami menawarkan harga yang transparan dan fleksibel. Anda bisa menda
 Memesan hebel di Kami sangat mudah. Cukup hubungi tim Kami melalui tombol **WhatsApp** atau **Telepon** yang tersedia di bawah halaman ini. Sampaikan kebutuhan Anda, termasuk ukuran, mutu, dan jumlah hebel yang Anda butuhkan. Kami akan dengan senang hati membantu Anda menghitung estimasi biaya dan mengatur pengiriman. Kami juga melayani konsultasi gratis untuk membantu Anda memilih jenis hebel yang paling sesuai dengan anggaran dan kebutuhan proyek Anda. Jangan ragu untuk bertanya, Kami siap membantu!
 
 Siap pesan atau masih mau konsultasi dulu? Tombol **WhatsApp** dan **Telepon** di bawah halaman ini langsung terhubung dengan tim Kami.
+
+ARTIKEL_SELESAI
 
 ## Hitung Kebutuhan Hebel Per Kubik: Contoh Kasus Proyek Rumah Minimalis
 

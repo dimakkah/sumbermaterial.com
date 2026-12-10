@@ -1,7 +1,6 @@
 ---
 title: "Harga Besi 10 per Batang dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-11-22"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -52,6 +51,8 @@ Memesan besi 10 di Sumber Material sangat mudah dan cepat. Anda bisa langsung me
 Kami juga menyediakan layanan sewa alat berat, jasa urug, dan jasa cor untuk melengkapi kebutuhan proyek Anda. Jadi, tunggu apa lagi? Jangan ragu untuk menghubungi Kami sekarang juga!
 
 Kirim kebutuhan dan lokasi proyek Mitra Sumber Material lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami bantu siapkan penawarannya.
+
+ARTIKEL_SELESAI
 
 ## Hitung Kebutuhan Besi 10: Contoh Praktis untuk Proyek Sederhana
 

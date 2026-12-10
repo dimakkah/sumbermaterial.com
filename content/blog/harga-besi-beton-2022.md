@@ -1,7 +1,6 @@
 ---
 title: "Cara Membaca Harga Besi Beton agar Anggaran Tidak Meleset"
 date: "2026-11-30"
-lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -48,6 +47,8 @@ Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, seh
 Pesan besi beton dari Sumber Material itu mudah banget! Cukup hubungi Kami melalui tombol **Telepon** atau **WhatsApp** yang ada di bawah halaman ini. Sampaikan detail proyek Anda, termasuk jenis besi beton yang dibutuhkan, diameter, mutu, dan volume yang Anda pesan. Tim Kami akan segera memproses pesanan Anda dan mengatur pengiriman ke lokasi proyek Anda.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+ARTIKEL_SELESAI
 
 ## Hitung Kebutuhan Besi Beton: Contoh Kasus Sederhana
 

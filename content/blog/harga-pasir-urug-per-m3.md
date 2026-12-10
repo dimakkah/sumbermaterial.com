@@ -1,7 +1,7 @@
 ---
 title: "Cara Membaca Harga Pasir Urug per m3 agar Anggaran Tidak Meleset"
 date: "2026-10-02"
-lastmod: "2026-12-10"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -37,7 +37,7 @@ Selain jenis pasir, beberapa faktor lain juga berperan dalam menentukan harga pa
 - **Kondisi Pasar:** Fluktuasi harga bahan bakar, biaya operasional, dan permintaan pasar juga dapat memengaruhi harga pasir urug per m3.
 - **Kualitas Pasir:** Pasir dengan kualitas yang lebih baik (misalnya pasir urug putih dengan kandungan lumpur minimal) biasanya memiliki harga yang lebih tinggi.
 
-Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga pasir urug per m3 di wilayah Jabodetabek pada tahun 2026 berkisar antara Rp 180.000 hingga Rp 350.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Tips Memilih Pasir Urug Berkualitas Tinggi
 
