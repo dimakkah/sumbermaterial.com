@@ -1,7 +1,7 @@
 {
  "version": 2,
  "libVersion": 5,
- "updatedAt": "2026-10-22T15:01:12.982Z",
+ "updatedAt": "2026-12-10T00:52:25.110Z",
  "decisions": {
   "/product/jual-pasir-beton-cimalaka/": {
    "candidates": [
@@ -2026,6 +2026,810 @@
    "duplicates": [],
    "reason": "",
    "judgedAt": "2026-10-22T15:01:12.980Z"
+  },
+  "/product/harga-bata-merah-standar-dan-jumbo/": {
+   "candidates": [
+    "/blog/harga-1-kubik-bata-merah/",
+    "/blog/harga-bata-merah-1-kubik/",
+    "/blog/harga-bata-merah-per-kubik/",
+    "/blog/harga-bata-merah-perkubik/",
+    "/blog/pabrik-bata-merah-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:19.009Z"
+  },
+  "/product/jual-pasir-lampung-murah/": {
+   "candidates": [
+    "/blog/harga-pasir-1-rit-lampung/",
+    "/blog/harga-pasir-di-bandar-lampung/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:20.318Z"
+  },
+  "/product/harga-jual-pasir-ekstra-beton/": {
+   "candidates": [
+    "/blog/batu-bata-hitam/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:21.216Z"
+  },
+  "/product/harga-batu-kapur-limestone-terbaru/": {
+   "candidates": [
+    "/blog/harga-batu-kapur-per-kubik/",
+    "/blog/harga-limestone-per-m2/",
+    "/blog/harga-urugan-limestone-per-m3/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:23.396Z"
+  },
+  "/product/harga-sirtu-urug-brangkal-per-kubik/": {
+   "candidates": [
+    "/blog/harga-sirtu-per-kubik/",
+    "/blog/harga-sirtu-per-m3/",
+    "/blog/harga-sirtu-urug/",
+    "/blog/harga-brangkal-per-kubik/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:25.991Z"
+  },
+  "/blog/berapa-harga-batako-per-biji/": {
+   "candidates": [
+    "/blog/berat-batako-per-biji/",
+    "/blog/harga-batako-100-biji/",
+    "/blog/harga-batako-bijian/",
+    "/blog/harga-batako-per-biji/",
+    "/blog/harga-batako-sekarang/",
+    "/blog/harga-pasaran-batako-per-biji/",
+    "/blog/jual-batako-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/harga-batako-100-biji/",
+    "/blog/harga-batako-bijian/",
+    "/blog/harga-batako-per-biji/",
+    "/blog/harga-batako-sekarang/",
+    "/blog/harga-pasaran-batako-per-biji/"
+   ],
+   "reason": "#2: Harga batako per biji, membahas faktor harga. | #3: Harga batako bijian, membahas kesalahan perhitungan harga. | #4: Harga batako per biji, membahas faktor harga. | #5: Harga batako, membahas harga terkini. | #6: Harga batako per biji, membahas variasi harga.",
+   "judgedAt": "2026-12-10T00:50:30.152Z"
+  },
+  "/blog/harga-pasir-cimalaka-1-truk/": {
+   "candidates": [
+    "/blog/pasir-cor-cimalaka/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:31.278Z"
+  },
+  "/blog/harga-brangkal-1-truk/": {
+   "candidates": [
+    "/blog/harga-besi-beton-2022/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:32.019Z"
+  },
+  "/blog/pasir-cor-cimalaka/": {
+   "candidates": [
+    "/blog/pasir-cimalaka-sumedang/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:32.973Z"
+  },
+  "/blog/harga-pasir-1-truk-di-cirebon/": {
+   "candidates": [
+    "/blog/harga-pasir-1-dump-truck-di-cirebon/"
+   ],
+   "duplicates": [
+    "/blog/harga-pasir-1-dump-truck-di-cirebon/"
+   ],
+   "reason": "#1: “1 truk” dan “1 dump truck” setara, lokasi sama, maksud harga.",
+   "judgedAt": "2026-12-10T00:50:34.164Z"
+  },
+  "/blog/harga-hebel-7-cm-1-kubik-isi-berapa/": {
+   "candidates": [
+    "/blog/harga-hebel-7-cm/",
+    "/blog/hebel-ukuran-7-cm-1-kubik-isi-berapa/",
+    "/blog/harga-hebel-satuan-ukuran-7-cm/"
+   ],
+   "duplicates": [
+    "/blog/hebel-ukuran-7-cm-1-kubik-isi-berapa/",
+    "/blog/harga-hebel-satuan-ukuran-7-cm/"
+   ],
+   "reason": "#2: Pertanyaan & topik utama identik, hanya sudut pandang. | #3: Pertanyaan & topik utama identik, fokus harga satuan.",
+   "judgedAt": "2026-12-10T00:50:36.120Z"
+  },
+  "/blog/pabrik-bata-merah-terdekat/": {
+   "candidates": [
+    "/blog/bata-hitam-vs-bata-merah/",
+    "/blog/harga-1-kubik-bata-merah/",
+    "/blog/harga-bata-merah-1-kubik/",
+    "/blog/harga-bata-merah-cilegon/",
+    "/blog/harga-bata-merah-per-kubik/",
+    "/blog/harga-bata-merah-perkubik/",
+    "/blog/produksi-bata-merah-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/harga-1-kubik-bata-merah/",
+    "/blog/harga-bata-merah-1-kubik/",
+    "/blog/harga-bata-merah-per-kubik/",
+    "/blog/harga-bata-merah-perkubik/"
+   ],
+   "reason": "#2: Harga bata merah per kubik & kebutuhan material. | #3: Harga bata merah 1 kubik, panduan membaca harga. | #5: Harga bata merah per kubik & perhitungan proyek. | #6: Harga bata merah per kubik & perhitungan proyek.",
+   "judgedAt": "2026-12-10T00:50:42.195Z"
+  },
+  "/blog/harga-pasir-plester-1-engkel/": {
+   "candidates": [
+    "/blog/harga-pasir-untuk-plester-dinding/"
+   ],
+   "duplicates": [
+    "/blog/harga-pasir-untuk-plester-dinding/"
+   ],
+   "reason": "#1: Topik & maksud sama: harga pasir plester & anggaran.",
+   "judgedAt": "2026-12-10T00:50:43.352Z"
+  },
+  "/blog/harga-batu-hitam-untuk-pondasi/": {
+   "candidates": [
+    "/blog/batu-bata-hitam/",
+    "/blog/bata-hitam-terbuat-dari-apa/",
+    "/blog/jual-pasir-hitam-terdekat/",
+    "/blog/bata-hitam-vs-bata-merah/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:47.100Z"
+  },
+  "/blog/penjual-pasir-terdekat/": {
+   "candidates": [
+    "/blog/harga-pasir-pantai-1-truk/",
+    "/blog/jual-pasir-putih-terdekat/",
+    "/blog/jual-pasir-terdekat-dari-lokasi-saya/",
+    "/blog/supplier-pasir-terdekat/",
+    "/blog/harga-bata-merah-cilegon/",
+    "/blog/harga-batu-kali-bulat/",
+    "/blog/harga-makadam-per-truk/"
+   ],
+   "duplicates": [
+    "/blog/jual-pasir-terdekat-dari-lokasi-saya/",
+    "/blog/supplier-pasir-terdekat/"
+   ],
+   "reason": "#3: Fokus sama: mencari penjual pasir terdekat. | #4: Fokus sama: mencari supplier pasir terdekat.",
+   "judgedAt": "2026-12-10T00:50:52.094Z"
+  },
+  "/blog/pasir-batu-cianjur/": {
+   "candidates": [
+    "/blog/pasir-jebrod-cianjur/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:53.075Z"
+  },
+  "/blog/las-karbit-terdekat-dari-lokasi-saya/": {
+   "candidates": [
+    "/blog/toko-las-terdekat/",
+    "/blog/material-terdekat-dari-lokasi-saya/",
+    "/blog/toko-material-terdekat-dari-lokasi-saya/",
+    "/blog/las-besi-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/las-besi-terdekat/"
+   ],
+   "reason": "#4: Las besi/karbit terdekat, mencari penyedia di lokasi.",
+   "judgedAt": "2026-12-10T00:50:56.193Z"
+  },
+  "/blog/harga-pasir-di-bandar-lampung/": {
+   "candidates": [
+    "/blog/harga-batu-perkubik/",
+    "/blog/harga-beton-b0-per-m3/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:57.404Z"
+  },
+  "/blog/harga-besi-buat-pondasi/": {
+   "candidates": [
+    "/blog/harga-batu-gajah-per-kubik/",
+    "/blog/harga-pasir-jebrod-1-kubik/",
+    "/blog/harga-sirtu-urug/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:50:59.270Z"
+  },
+  "/blog/jual-pasir-eceran-terdekat/": {
+   "candidates": [
+    "/blog/agen-pasir-terdekat/",
+    "/blog/lapak-pasir-terdekat/",
+    "/blog/buat-pagar-terdekat/",
+    "/blog/pembuat-pagar-rumah-terdekat/",
+    "/blog/produksi-bata-merah-terdekat/",
+    "/blog/quarry-batu-split-terdekat/",
+    "/blog/tempat-kusen-aluminium-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/agen-pasir-terdekat/",
+    "/blog/lapak-pasir-terdekat/"
+   ],
+   "reason": "#1: Sinonim \"agen\" dan \"jual\" untuk produk yang sama. | #2: Sinonim \"lapak\" dan \"jual\" untuk produk yang sama.",
+   "judgedAt": "2026-12-10T00:51:03.654Z"
+  },
+  "/blog/harga-batu-kali-bulat/": {
+   "candidates": [
+    "/blog/penjual-batu-kali-terdekat/",
+    "/blog/toko-material-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:04.964Z"
+  },
+  "/blog/pembuat-pagar-rumah-terdekat/": {
+   "candidates": [
+    "/blog/buat-pagar-terdekat/",
+    "/blog/toko-besi-terdekat/",
+    "/blog/biaya-las-pagar-patah/"
+   ],
+   "duplicates": [
+    "/blog/buat-pagar-terdekat/"
+   ],
+   "reason": "#1: Judul dan keyword sangat mirip, membahas pembuatan pagar.",
+   "judgedAt": "2026-12-10T00:51:07.467Z"
+  },
+  "/blog/harga-besi-10-banci-per-batang/": {
+   "candidates": [
+    "/blog/harga-besi-batangan/",
+    "/blog/harga-batu-bangunan/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:08.791Z"
+  },
+  "/blog/perbedaan-base-course-a-dan-b/": {
+   "candidates": [
+    "/blog/urugan-base-course/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:09.544Z"
+  },
+  "/blog/toko-batako-terdekat/": {
+   "candidates": [
+    "/blog/berat-batako-per-biji/",
+    "/blog/harga-batako-bolong/",
+    "/blog/harga-batako-lantai/",
+    "/blog/harga-batako-per-kubik-isi-berapa/",
+    "/blog/harga-batako-per-seribu/",
+    "/blog/harga-batako-press/",
+    "/blog/harga-satu-batako/"
+   ],
+   "duplicates": [
+    "/blog/harga-batako-bolong/",
+    "/blog/harga-batako-lantai/",
+    "/blog/harga-batako-per-kubik-isi-berapa/",
+    "/blog/harga-batako-per-seribu/",
+    "/blog/harga-batako-press/",
+    "/blog/harga-satu-batako/"
+   ],
+   "reason": "#2: Harga batako bolong, fokus jual/harga batako. | #3: Harga batako lantai, fokus jual/harga batako. | #4: Harga batako per kubik, fokus jual/harga batako. | #5: Harga batako per seribu, fokus jual/harga batako. | #6: Harga batako press, fokus jual/harga batako. | #7: Harga satu batako, fokus jual/harga batako.",
+   "judgedAt": "2026-12-10T00:51:13.675Z"
+  },
+  "/blog/jual-pasir-putih-terdekat/": {
+   "candidates": [
+    "/blog/tanah-sirtu-putih/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:14.510Z"
+  },
+  "/blog/berapa-harga-batu/": {
+   "candidates": [
+    "/blog/kusen-aluminium-sukabumi/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:15.311Z"
+  },
+  "/blog/harga-limestone-per-m2/": {
+   "candidates": [
+    "/blog/harga-besi-rumah-per-batang/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:16.077Z"
+  },
+  "/blog/berat-batako-per-biji/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/pabrik-batako-terdekat/",
+    "/blog/ukuran-batako-per-biji/",
+    "/blog/harga-batako-lantai/"
+   ],
+   "duplicates": [
+    "/blog/ukuran-batako-per-biji/"
+   ],
+   "reason": "#3: Ukuran batako = berat batako, memilih sesuai kebutuhan.",
+   "judgedAt": "2026-12-10T00:51:18.347Z"
+  },
+  "/blog/1-batu-bata-berapa-rupiah/": {
+   "candidates": [
+    "/blog/1-bata-tanah-berapa-rupiah/"
+   ],
+   "duplicates": [
+    "/blog/1-bata-tanah-berapa-rupiah/"
+   ],
+   "reason": "#1: Bata tanah = batu bata, maksud harga satuan sama.",
+   "judgedAt": "2026-12-10T00:51:19.066Z"
+  },
+  "/blog/harga-pasir-kasar-1-truk/": {
+   "candidates": [
+    "/blog/harga-besi-beton-2022/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:19.754Z"
+  },
+  "/blog/quarry-batu-split-terdekat/": {
+   "candidates": [
+    "/blog/harga-batu-split-12-per-m3/",
+    "/blog/harga-batu-split-2-3-per-kg/",
+    "/blog/harga-split-1-kubik/",
+    "/blog/harga-split-23-per-kubik/",
+    "/blog/split-12/",
+    "/blog/toko-besi-terdekat/",
+    "/blog/ukuran-batu-split-2-3/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:23.902Z"
+  },
+  "/blog/harga-besi-10-per-batang-2023/": {
+   "candidates": [
+    "/blog/harga-besi-perbatang/",
+    "/blog/harga-batako-di-bali/",
+    "/blog/harga-batako-di-palembang/"
+   ],
+   "duplicates": [
+    "/blog/harga-besi-perbatang/"
+   ],
+   "reason": "#1: Hampir identik, hanya perbedaan detail \"10 per batang\".",
+   "judgedAt": "2026-12-10T00:51:25.770Z"
+  },
+  "/blog/harga-batako-per-seribu/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/pabrik-batako-terdekat/",
+    "/blog/harga-batako-lantai/"
+   ],
+   "duplicates": [
+    "/blog/harga-batako-lantai/"
+   ],
+   "reason": "#3: Harga batako lantai = harga batako per seribu, maksud sama.",
+   "judgedAt": "2026-12-10T00:51:27.710Z"
+  },
+  "/blog/tempat-kusen-aluminium-terdekat/": {
+   "candidates": [
+    "/blog/toko-kusen-aluminium-terdekat/",
+    "/blog/toko-besi-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/toko-kusen-aluminium-terdekat/"
+   ],
+   "reason": "#1: Sinonim \"tempat\" dan \"toko\" untuk produk yang sama.",
+   "judgedAt": "2026-12-10T00:51:29.207Z"
+  },
+  "/blog/ukuran-batako-per-biji/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/pabrik-batako-terdekat/",
+    "/blog/upah-cetak-batako-per-biji/",
+    "/blog/harga-batako-lantai/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:31.505Z"
+  },
+  "/blog/harga-besi-rumah-per-batang/": {
+   "candidates": [
+    "/blog/harga-batu-besar/",
+    "/blog/harga-batu-split-2-3-per-kg/",
+    "/blog/harga-pasir-sumedang-1-truk/",
+    "/blog/bengkel-las-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:33.741Z"
+  },
+  "/blog/1-bata-berapa-harganya/": {
+   "candidates": [
+    "/blog/apakah-hebel-bisa-beli-satuan/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:34.511Z"
+  },
+  "/blog/harga-hebel-2026/": {
+   "candidates": [
+    "/blog/apakah-hebel-bisa-beli-satuan/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:35.158Z"
+  },
+  "/blog/harga-besi-pondasi-rumah/": {
+   "candidates": [
+    "/blog/harga-besi-8-banci-per-batang/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:35.874Z"
+  },
+  "/blog/harga-batu-mangga-per-kubik/": {
+   "candidates": [
+    "/blog/harga-batu-bangunan/",
+    "/blog/harga-besi-batangan/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:37.025Z"
+  },
+  "/blog/harga-tanah-per-bata/": {
+   "candidates": [
+    "/blog/1-bata-tanah-berapa-rupiah/",
+    "/blog/cara-menghitung-tanah-dari-meter-ke-bata/",
+    "/blog/harga-1-bata-tanah/",
+    "/blog/harga-tanah-10-bata/",
+    "/blog/tanah-sirtu-putih/",
+    "/blog/tanah-urug-terdekat/",
+    "/blog/tanah-urugan-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/1-bata-tanah-berapa-rupiah/",
+    "/blog/cara-menghitung-tanah-dari-meter-ke-bata/",
+    "/blog/harga-1-bata-tanah/",
+    "/blog/harga-tanah-10-bata/"
+   ],
+   "reason": "#1: Pertanyaan harga 1 bata tanah, variasi penyampaian. | #2: Cara menghitung kebutuhan tanah berdasarkan bata. | #3: Harga 1 bata tanah, membahas komponen harga. | #4: Harga tanah per 10 bata, variasi kuantitas.",
+   "judgedAt": "2026-12-10T00:51:40.831Z"
+  },
+  "/blog/harga-batako-per-kubik-isi-berapa/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/pabrik-batako-terdekat/",
+    "/blog/harga-batako-lantai/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:42.693Z"
+  },
+  "/blog/tanah-sirtu-putih/": {
+   "candidates": [
+    "/blog/harga-sirtu-per-kubik/",
+    "/blog/harga-sirtu-per-m3/",
+    "/blog/tanah-urug-terdekat/",
+    "/blog/tanah-urugan-terdekat/",
+    "/blog/harga-sirtu-urug/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:45.670Z"
+  },
+  "/blog/harga-batu-split-2-3-per-kg/": {
+   "candidates": [
+    "/blog/nama-lain-batu-split/",
+    "/blog/ukuran-batu-split-2-3/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:46.965Z"
+  },
+  "/blog/beli-pasir-dimana/": {
+   "candidates": [
+    "/blog/jual-pasir-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/jual-pasir-terdekat/"
+   ],
+   "reason": "#1: Topik dan maksud sama: memastikan kualitas beli pasir.",
+   "judgedAt": "2026-12-10T00:51:47.718Z"
+  },
+  "/blog/pasir-halus-untuk-plester/": {
+   "candidates": [
+    "/blog/harga-pasir-plester-1-kubik/",
+    "/blog/harga-pasir-untuk-plester-dinding/"
+   ],
+   "duplicates": [
+    "/blog/harga-pasir-untuk-plester-dinding/"
+   ],
+   "reason": "#2: Harga pasir plester, informasi serupa, maksud sama.",
+   "judgedAt": "2026-12-10T00:51:48.898Z"
+  },
+  "/blog/toko-besi-terdekat/": {
+   "candidates": [
+    "/blog/produksi-bata-merah-terdekat/",
+    "/blog/toko-las-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:50.140Z"
+  },
+  "/blog/harga-pasir-pantai-1-truk/": {
+   "candidates": [
+    "/blog/toko-material-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:50.939Z"
+  },
+  "/blog/harga-satu-batako/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/pabrik-batako-terdekat/",
+    "/blog/harga-besi-satu-batang/",
+    "/blog/harga-batako-lantai/"
+   ],
+   "duplicates": [
+    "/blog/harga-batako-lantai/"
+   ],
+   "reason": "#4: Harga batako, fokus informasi harga tetap sama.",
+   "judgedAt": "2026-12-10T00:51:53.369Z"
+  },
+  "/blog/harga-batu-kapur-per-kubik/": {
+   "candidates": [
+    "/blog/venir-batu-kapur-sebut-harga/",
+    "/blog/harga-batu-buat-pondasi-rumah/"
+   ],
+   "duplicates": [
+    "/blog/harga-batu-buat-pondasi-rumah/"
+   ],
+   "reason": "#2: Harga batu (umum) dan faktornya, maksudnya sama.",
+   "judgedAt": "2026-12-10T00:51:54.733Z"
+  },
+  "/blog/harga-hebel-per-kubik-karawang-2026/": {
+   "candidates": [
+    "/blog/pabrik-hebel-karawang/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:51:55.527Z"
+  },
+  "/blog/toko-las-terdekat/": {
+   "candidates": [
+    "/blog/bengkel-las-terdekat/",
+    "/blog/biaya-las-pagar-patah/",
+    "/blog/las-besi-terdekat/",
+    "/blog/tempat-las-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/bengkel-las-terdekat/",
+    "/blog/las-besi-terdekat/",
+    "/blog/tempat-las-terdekat/"
+   ],
+   "reason": "#1: Sinonim \"toko las\" dan \"bengkel las\", maksud informasi sama. | #3: \"Las besi\" sama dengan \"toko las\", maksud informasi sama. | #4: \"Tempat las\" sama dengan \"toko las\", maksud informasi sama.",
+   "judgedAt": "2026-12-10T00:51:58.261Z"
+  },
+  "/blog/bata-hitam-vs-bata-merah/": {
+   "candidates": [
+    "/blog/bata-hitam-terbuat-dari-apa/",
+    "/blog/batu-bata-hitam/",
+    "/blog/jual-pasir-hitam-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/batu-bata-hitam/"
+   ],
+   "reason": "#2: Bata hitam, memilih sesuai kebutuhan, informasi serupa.",
+   "judgedAt": "2026-12-10T00:52:00.029Z"
+  },
+  "/blog/harga-pasir-plester-1-kubik/": {
+   "candidates": [
+    "/blog/harga-pasir-untuk-plester-dinding/"
+   ],
+   "duplicates": [
+    "/blog/harga-pasir-untuk-plester-dinding/"
+   ],
+   "reason": "#1: Topik dan maksud sama: harga pasir plester.",
+   "judgedAt": "2026-12-10T00:52:00.826Z"
+  },
+  "/blog/upah-cetak-batako-per-biji/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/pabrik-batako-terdekat/",
+    "/blog/harga-batako-lantai/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:02.932Z"
+  },
+  "/blog/bengkel-las-terdekat/": {
+   "candidates": [
+    "/blog/las-besi-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/las-besi-terdekat/"
+   ],
+   "reason": "#1: Topik dan area layanan sama, fokus pada jasa las.",
+   "judgedAt": "2026-12-10T00:52:03.850Z"
+  },
+  "/blog/pabrik-batako-terdekat/": {
+   "candidates": [
+    "/blog/harga-batako-bolong/",
+    "/blog/harga-batako-lantai/",
+    "/blog/harga-batako-press/",
+    "/blog/jual-batako-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:06.421Z"
+  },
+  "/blog/jumlah-hebel-7-cm-per-kubik/": {
+   "candidates": [
+    "/blog/harga-hebel-7-cm/",
+    "/blog/harga-hebel-satuan-ukuran-7-cm/"
+   ],
+   "duplicates": [
+    "/blog/harga-hebel-satuan-ukuran-7-cm/"
+   ],
+   "reason": "#2: Keduanya membahas harga hebel 7cm, informasi serupa.",
+   "judgedAt": "2026-12-10T00:52:07.745Z"
+  },
+  "/blog/biaya-las-pagar-patah/": {
+   "candidates": [
+    "/blog/las-besi-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:08.429Z"
+  },
+  "/blog/harga-split-1-kubik/": {
+   "candidates": [
+    "/blog/nama-lain-batu-split/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:09.069Z"
+  },
+  "/blog/batu-bata-hitam/": {
+   "candidates": [
+    "/blog/bata-hitam-terbuat-dari-apa/",
+    "/blog/jual-pasir-hitam-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:10.354Z"
+  },
+  "/blog/tukang-besi-terdekat/": {
+   "candidates": [
+    "/blog/jasa-bangun-rumah-kapuk-muara/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:11.144Z"
+  },
+  "/blog/harga-besi-beton-2022/": {
+   "candidates": [
+    "/blog/harga-pasir-urug-per-m3/",
+    "/blog/harga-urug-1-dam/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:12.379Z"
+  },
+  "/blog/tukang-cor-bangunan/": {
+   "candidates": [
+    "/blog/tukang-las-keliling-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:13.076Z"
+  },
+  "/blog/harga-batako-lantai/": {
+   "candidates": [
+    "/blog/jual-batako-terdekat/",
+    "/blog/harga-batako-bolong/",
+    "/blog/harga-batako-press/"
+   ],
+   "duplicates": [
+    "/blog/harga-batako-bolong/",
+    "/blog/harga-batako-press/"
+   ],
+   "reason": "#2: Harga batako (bolong) dan faktor penentu harga. | #3: Harga batako (press) dan faktor penentu harga.",
+   "judgedAt": "2026-12-10T00:52:15.263Z"
+  },
+  "/blog/tukang-pagar-terdekat/": {
+   "candidates": [
+    "/blog/jasa-bikin-pagar-rumah/",
+    "/blog/jasa-pembuatan-pagar-rumah-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/jasa-bikin-pagar-rumah/",
+    "/blog/jasa-pembuatan-pagar-rumah-terdekat/"
+   ],
+   "reason": "#1: Keduanya membahas jasa pembuatan/pemasangan pagar rumah. | #2: Keduanya membahas jasa pembuatan pagar rumah terdekat.",
+   "judgedAt": "2026-12-10T00:52:16.565Z"
+  },
+  "/blog/toko-material-terdekat/": {
+   "candidates": [
+    "/blog/harga-bata-merah-cilegon/",
+    "/blog/harga-makadam-per-truk/",
+    "/blog/harga-sirtu-per-m3/",
+    "/blog/toko-bangunan-cisauk/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:18.873Z"
+  },
+  "/blog/pasir-cimangkok-sukabumi/": {
+   "candidates": [
+    "/blog/sumber-baja-sukabumi/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:19.597Z"
+  },
+  "/blog/tempat-las-terdekat/": {
+   "candidates": [
+    "/blog/las-besi-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/las-besi-terdekat/"
+   ],
+   "reason": "#1: Topik sama: tempat las terdekat & cara pengiriman.",
+   "judgedAt": "2026-12-10T00:52:20.610Z"
+  },
+  "/blog/pasir-jebrod-cianjur/": {
+   "candidates": [
+    "/blog/harga-pasir-jebrod-1-kubik/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:21.230Z"
+  },
+  "/blog/tanah-urugan-terdekat/": {
+   "candidates": [
+    "/blog/tanah-urug-terdekat/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:22.043Z"
+  },
+  "/blog/jasa-bikin-pagar-rumah/": {
+   "candidates": [
+    "/blog/jasa-pembuatan-pagar-rumah-terdekat/"
+   ],
+   "duplicates": [
+    "/blog/jasa-pembuatan-pagar-rumah-terdekat/"
+   ],
+   "reason": "#1: Topik dan maksud artikel sangat mirip: jasa bikin/pembuatan pagar.",
+   "judgedAt": "2026-12-10T00:52:22.764Z"
+  },
+  "/blog/harga-besi-batangan/": {
+   "candidates": [
+    "/blog/harga-batu-bangunan/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:23.539Z"
+  },
+  "/blog/harga-batu-buat-pondasi-rumah/": {
+   "candidates": [
+    "/blog/harga-brangkal-per-kubik/"
+   ],
+   "duplicates": [],
+   "reason": "",
+   "judgedAt": "2026-12-10T00:52:24.343Z"
+  },
+  "/blog/material-terdekat-dari-lokasi-saya/": {
+   "candidates": [
+    "/blog/toko-material-terdekat-dari-lokasi-saya/"
+   ],
+   "duplicates": [
+    "/blog/toko-material-terdekat-dari-lokasi-saya/"
+   ],
+   "reason": "#1: Judul & keyword sangat mirip, membahas lokasi material.",
+   "judgedAt": "2026-12-10T00:52:25.108Z"
   }
  }
 }

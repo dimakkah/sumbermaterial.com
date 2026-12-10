@@ -448,10 +448,10 @@
     "algoVersion": 2
   },
   "harga batako per biji 2026": {
-    "reason": "similar to existing article",
-    "matchedFile": "harga-batako-per-biji.md",
-    "matchedTitle": "Harga Batako Per Biji: Segini Kisarannya di Jabodetabek",
-    "taggedAt": "2026-09-16T10:33:44.743Z",
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "berapa-harga-batako-per-biji.md",
+    "matchedTitle": "Berapa Harga Batako per Biji? Penjelasan dan Contohnya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
     "algoVersion": 2
   },
   "harga batu kali perkubik": {
@@ -3406,6 +3406,167 @@
     "matchedFile": "bata-hitam-vs-bata-merah.md",
     "matchedTitle": "Cara Memilih Bata Hitam Vs Bata Merah yang Sesuai Kebutuhan",
     "taggedAt": "2026-12-09T19:46:36.931Z",
+    "algoVersion": 2
+  },
+  "harga batako 100 biji": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "berapa-harga-batako-per-biji.md",
+    "matchedTitle": "Berapa Harga Batako per Biji? Penjelasan dan Contohnya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga batako bijian": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "berapa-harga-batako-per-biji.md",
+    "matchedTitle": "Berapa Harga Batako per Biji? Penjelasan dan Contohnya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga batako sekarang": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "berapa-harga-batako-per-biji.md",
+    "matchedTitle": "Berapa Harga Batako per Biji? Penjelasan dan Contohnya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga pasaran batako per biji": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "berapa-harga-batako-per-biji.md",
+    "matchedTitle": "Berapa Harga Batako per Biji? Penjelasan dan Contohnya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga pasir 1 dump truck di cirebon": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "harga-pasir-1-truk-di-cirebon.md",
+    "matchedTitle": "Hal yang Memengaruhi Harga Pasir 1 Truk di Cirebon di Lapangan",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga 1 kubik bata merah": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "pabrik-bata-merah-terdekat.md",
+    "matchedTitle": "Pabrik Bata Merah Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga bata merah 1 kubik": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "pabrik-bata-merah-terdekat.md",
+    "matchedTitle": "Pabrik Bata Merah Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga bata merah per kubik": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "pabrik-bata-merah-terdekat.md",
+    "matchedTitle": "Pabrik Bata Merah Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga bata merah perkubik": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "pabrik-bata-merah-terdekat.md",
+    "matchedTitle": "Pabrik Bata Merah Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "jual pasir terdekat dari lokasi saya": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "penjual-pasir-terdekat.md",
+    "matchedTitle": "Penjual Pasir Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "supplier pasir terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "penjual-pasir-terdekat.md",
+    "matchedTitle": "Penjual Pasir Terdekat? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "agen pasir terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "jual-pasir-eceran-terdekat.md",
+    "matchedTitle": "Jual Pasir Eceran Terdekat untuk Renovasi dan Bangunan Baru",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "lapak pasir terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "jual-pasir-eceran-terdekat.md",
+    "matchedTitle": "Jual Pasir Eceran Terdekat untuk Renovasi dan Bangunan Baru",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "buat pagar terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "pembuat-pagar-rumah-terdekat.md",
+    "matchedTitle": "Pembuat Pagar Rumah Terdekat untuk Renovasi dan Bangunan Baru",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga besi perbatang": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "harga-besi-10-per-batang-2023.md",
+    "matchedTitle": "Harga Besi 10 per Batang dan Hal yang Perlu Dicek sebelum Memesan",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "toko kusen aluminium terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "tempat-kusen-aluminium-terdekat.md",
+    "matchedTitle": "Tempat Kusen Aluminium Terdekat untuk Renovasi dan Bangunan Baru",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "1 bata tanah berapa rupiah": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "harga-tanah-per-bata.md",
+    "matchedTitle": "Harga Tanah per Bata, Cara Menghitung dan Memesannya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga 1 bata tanah": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "harga-tanah-per-bata.md",
+    "matchedTitle": "Harga Tanah per Bata, Cara Menghitung dan Memesannya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga tanah 10 bata": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "harga-tanah-per-bata.md",
+    "matchedTitle": "Harga Tanah per Bata, Cara Menghitung dan Memesannya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "jual pasir terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "beli-pasir-dimana.md",
+    "matchedTitle": "Cara Memastikan Stok dan Kualitas Beli Pasir Dimana",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "harga pasir untuk plester dinding": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "harga-pasir-plester-1-kubik.md",
+    "matchedTitle": "Cek Harga Pasir Plester 1 Kubik sebelum Menyusun Anggaran",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "jasa pembuatan pagar rumah terdekat": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "jasa-bikin-pagar-rumah.md",
+    "matchedTitle": "Cara Memilih Jasa Bikin Pagar Rumah agar Hasil Sesuai Rencana",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
+    "algoVersion": 2
+  },
+  "toko material terdekat dari lokasi saya": {
+    "reason": "merged duplicate (dedupe-articles.js, AI-judged)",
+    "matchedFile": "material-terdekat-dari-lokasi-saya.md",
+    "matchedTitle": "Hal yang Perlu Dipastikan pada Material Terdekat dari Lokasi Saya",
+    "taggedAt": "2026-12-10T00:52:26.336Z",
     "algoVersion": 2
   }
 }

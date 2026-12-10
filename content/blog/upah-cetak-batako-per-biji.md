@@ -37,7 +37,7 @@ Bayangkan Anda membangun dinding pembatas atau pagar rumah. Batako press dengan 
 
 Ada beberapa alasan mengapa Mitra Sumber Material sebaiknya mempercayakan kebutuhan batako dan jasa cetak kepada Kami. Pertama, Kami menyediakan material berkualitas tinggi dengan harga yang kompetitif. Kedua, Kami memiliki jaringan tukang batako yang terpercaya dan berpengalaman di wilayah Jabodetabek. Ketiga, Kami menawarkan solusi lengkap – mulai dari pengiriman material langsung ke lokasi proyek hingga jasa urug dan cor jika Anda membutuhkannya. Keempat, Kami berlokasi strategis di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman lebih cepat dan efisien.
 
-Dengan memesan dari Kami, Anda tidak perlu repot mencari tukang batako sendiri, menegosiasikan harga, dan memastikan kualitas material. Kami akan mengurus semuanya untuk Anda, sehingga Anda bisa fokus pada hal-hal lain yang lebih penting dalam proyek Anda. Kami juga bisa membantu Anda [hal yang biji di Lapangan](/blog/harga-batako-per-biji/) menghitung kebutuhan batako secara akurat dan memberikan solusi terbaik untuk anggaran Anda.
+Dengan memesan dari Kami, Anda tidak perlu repot mencari tukang batako sendiri, menegosiasikan harga, dan memastikan kualitas material. Kami akan mengurus semuanya untuk Anda, sehingga Anda bisa fokus pada hal-hal lain yang lebih penting dalam proyek Anda. Kami juga bisa membantu Anda [hal yang biji di Lapangan](/blog/berapa-harga-batako-per-biji/) menghitung kebutuhan batako secara akurat dan memberikan solusi terbaik untuk anggaran Anda.
 
 ## Pesan dengan Mudah dan Nikmati Kemudahan dari Sumber Material
 
