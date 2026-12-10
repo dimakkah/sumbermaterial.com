@@ -5,6 +5,7 @@ name: Undo Repair Depth (manual, sekali pakai)
 # file yang sudah berubah sesudahnya digabung 3 arah (perubahan lain dipertahankan); yang bentrok dilewati dan dilaporkan.
 #   mode = dry-run : pratinjau (tidak mengubah apa pun)
 #   mode = apply   : kembalikan, commit, push, deploy
+# Riwayat yang diambil hanya sejak 1 Des 2026 (cukup, dan cepat).
 # Setelah itu jalankan repair-depth.yml (phase=a, tanpa ai/tables) untuk membuang sisa "ARTIKEL_SELESAI" dan klaim harga yang salah.
 # File ini dan tools/undo-repair-depth.js boleh dihapus setelah berhasil.
 on:
@@ -28,10 +29,17 @@ jobs:
   undo-repair-depth:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository (riwayat penuh)
+      # JANGAN fetch-depth: 0 — riwayat repo ini sangat besar (public/ pernah ter-commit), mengambil semuanya bisa berjam-jam.
+      # Cukup riwayat sejak 1 Des 2026 (commit repair ada di 9 Des), diambil beberapa detik.
+      - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
+
+      - name: Ambil riwayat terbaru saja (sejak 2026-12-01)
+        run: |
+          git fetch --shallow-since=2026-12-01 origin master
+          echo "Commit tersedia: $(git rev-list --count HEAD)"
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
