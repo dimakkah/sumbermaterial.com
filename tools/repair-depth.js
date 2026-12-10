@@ -5,12 +5,13 @@
  * Edit seminimal mungkin: frontmatter (kecuali lastmod), judul, slug, gambar, shortcode, HTML, dan tabel lama TIDAK disentuh.
  *
  * TAHAP A (tanpa AI, deterministik) — berlaku untuk semua artikel yang punya temuan:
+ *   • sisa penanda keluaran AI (ARTIKEL_SELESAI / ARTIKEL_MULAI) dibuang dari badan artikel
  *   • kalimat berisi harga yang berbeda dari hugo.toml / klaim garansi, retur, pembayaran, jam layanan, wilayah yang tidak ada di
  *     data toko -> kalimat itu dibuang (paragraf yang tersisa < 12 kata ikut dibuang)
- *   • artikel berintensi harga/beli/toko yang topiknya cocok dengan kategori produk di hugo.toml tetapi belum memakai datanya ->
- *     disisipkan {{< table-tables table="Kategori" >}} (tabel harga resmi, otomatis ikut bila hugo.toml diperbarui)
+ *   • (OPSIONAL, hanya dengan --tables) tabel harga resmi {{< table-tables >}} untuk artikel yang jelas berintensi harga —
+ *     MATI secara default: penyisipan otomatis terbukti sering tidak tepat sasaran
  *
- * TAHAP B (AI Cloudflare, hanya artikel dengan skor < batas) — AI hanya menulis BAGIAN TAMBAHAN sesuai temuan audit
+ * TAHAP B (EKSPERIMEN, hanya dengan --ai; MATI secara default) — AI Cloudflare menulis BAGIAN TAMBAHAN sesuai temuan audit
  *   (bagian yang tipis diperdalam, contoh perhitungan, tanya jawab berisi, ukuran/satuan konkret), tidak menulis ulang artikel.
  *   Tambahan disaring (tanpa harga/Rp, diskon, garansi, persentase, tahun, link, heading kembar), disisipkan sebelum bagian promosi
  *   penutup, lalu artikel DIAUDIT ULANG: hanya disimpan bila skor naik minimal 3 poin dan tidak muncul temuan "high" baru.
@@ -45,6 +46,8 @@ const T0 = Date.now();
 const timeUp = () => (Date.now() - T0) / 60000 > MAX_MINUTES;
 const SHOW = Number(arg('show', 8));
 const ONLY_NEW = ARGS.includes('--new');
+const USE_AI = ARGS.includes('--ai');                    // tahap B harus diminta eksplisit
+const USE_TABLES = ARGS.includes('--tables');           // sisip tabel harga harus diminta eksplisit
 const MIN_GAIN = 3;
 const MAX_TRIES = 2;
 const STATE_FILE = path.join(__dirname, 'data', 'repair-depth-state.json');
@@ -70,6 +73,11 @@ function setLastmod(head) {
 }
 function loadState() { try { return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')); } catch { return {}; } }
 function saveState(st) { fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true }); fs.writeFileSync(STATE_FILE, JSON.stringify(st, null, 1) + '\n'); }
+
+// ─── TAHAP A: sisa penanda keluaran AI ─────────────────────────────────────────
+const MARKER_RE = /^[ \t]*ARTIKEL[_ ]?(?:MULAI|SELESAI)[ \t]*$/gim;
+const hasMarker = (raw) => /^[ \t]*ARTIKEL[_ ]?(?:MULAI|SELESAI)[ \t]*$/im.test(raw);
+function stripMarkers(body) { return body.replace(MARKER_RE, '').replace(/(\n[ \t]*){3,}/g, '\n\n').replace(/\s+$/, '') + '\n'; }
 
 // ─── TAHAP A: buang kalimat bermasalah ─────────────────────────────────────────
 const BLOCK_SKIP = /^\s*(#{1,6}\s|\{\{|<|\||!\[|```|>)/;
@@ -109,25 +117,35 @@ const PRICE_INTENT = /\b(harga|biaya|tarif|jual|beli|toko|agen|pabrik|supplier|d
 const CLOSING_H2 = /^(cara (mudah )?(memesan|pesan)|kenapa|mengapa (pesan|memilih)|keuntungan|penutup|kesimpulan|hubungi|kontak|akhir kata|kata penutup|ringkasan)/i;
 const H2_RE = /^##\s+(.+)$/gm;
 
+const CTA_PARA = /hubungi|whatsapp|telepon|klik tombol|penawaran|jangan (ragu|tunda)|segera|konsultasi|siap membantu/i;
+/**
+ * Titik sisip yang AMAN: tepat sebelum bagian penutup/promosi. Dicari (1) heading H2 penutup (mis. "Cara Mudah Memesan", "Kenapa Memilih ...")
+ * yang didahului minimal satu H2 isi, atau (2) deretan paragraf ajakan (CTA) di ujung artikel. Tidak ketemu -> null (JANGAN sisipkan,
+ * agar isi tambahan tidak pernah jatuh setelah penutup dan menghasilkan dua penutup).
+ */
 function findInsertPoint(body) {
   const h2s = [...body.matchAll(H2_RE)].map(m => ({ idx: m.index, text: m[1].replace(/\*\*/g, '').trim() }));
   const hit = h2s.findIndex((h, i) => i > 0 && CLOSING_H2.test(h.text));
   if (hit > 0) return h2s[hit].idx;
-  const trimmed = body.replace(/\s+$/, '');
-  const idx = trimmed.lastIndexOf('\n\n');
-  const last = idx === -1 ? trimmed : trimmed.slice(idx + 2);
-  if (idx !== -1 && /hubungi|whatsapp|telepon|kontak|penawaran/i.test(last) && !/^#/.test(last.trim())) return idx + 2;
-  return -1;                                   // di akhir
+  const paras = []; const re = /\n{2,}/g; let last = 0, m;
+  while ((m = re.exec(body))) { paras.push({ start: last, text: body.slice(last, m.index) }); last = m.index + m[0].length; }
+  paras.push({ start: last, text: body.slice(last) });
+  let k = paras.length - 1;
+  while (k >= 0 && !paras[k].text.trim()) k--;
+  let firstCta = -1;
+  while (k >= 0 && CTA_PARA.test(paras[k].text) && !/^#/.test(paras[k].text.trim()) && !/^\{\{/.test(paras[k].text.trim())) { firstCta = k; k--; }
+  if (firstCta > 0 && /^#{2,3}\s/m.test(body.slice(0, paras[firstCta].start))) return paras[firstCta].start;
+  return null;
 }
 function insertBlock(body, block) {
   const at = findInsertPoint(body);
-  if (at === -1) return body.replace(/\s+$/, '') + '\n\n' + block + '\n';
+  if (at === null) return null;
   return body.slice(0, at).replace(/\s+$/, '') + '\n\n' + block + '\n\n' + body.slice(at);
 }
 
 function addPriceTable(body, keyword, title) {
-  if (!REF || /\{\{<\s*table-tables/.test(body) || /<table[\s>]/i.test(body)) return null;
-  if (!PRICE_INTENT.test(keyword) && !PRICE_INTENT.test(title)) return null;
+  if (!USE_TABLES || !REF || /\{\{<\s*table-tables/.test(body) || /<table[\s>]/i.test(body)) return null;
+  if (!/^\s*(harga|biaya|tarif|jual|toko|agen|pabrik|supplier|distributor)\b/i.test(keyword)) return null;   // hanya keyword yang JELAS berintensi harga/beli
   const matches = A.matchProducts(keyword, title);
   if (!matches.length) return null;
   const cat = matches[0].category;
@@ -143,13 +161,15 @@ function addPriceTable(body, keyword, title) {
     return { body: body.slice(0, at).replace(/\s+$/, '') + '\n\n' + shortcode + '\n\n' + body.slice(at).replace(/^\s+/, ''), category: cat };
   }
   const block = `## Daftar Harga ${cat}\n\nBerikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.\n\n${shortcode}`;
-  return { body: insertBlock(body, block), category: cat };
+  const nb = insertBlock(body, block);
+  return nb ? { body: nb, category: cat } : null;
 }
 
 // ─── TAHAP B: bagian tambahan oleh AI ──────────────────────────────────────────
 const FILL_BAD_PARA = /\[\[|\]\(|https?:\/\/|IMAGE_PLACEHOLDER|\{\{|\bRp\b|\bdiskon\b|\bgaransi\b|\bpromo\b|termurah|nomor\s*1|\b(?:19|20)\d{2}\b|\d\s*%/i;
 
-function parseSections(text, existingHeadings) {
+function parseSections(text, existingHeadings, keyword) {
+  const coreToks = String(keyword || '').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.filter(t => t.length > 2 && !['harga', 'untuk', 'yang', 'dan', 'per', 'cara', 'dari', 'berapa'].includes(t)) || [];
   let t = String(text || '').replace(/^```[a-z]*\n?|```\s*$/gmi, '').replace(/\r\n/g, '\n');
   const first = t.search(/^##\s/m);
   if (first === -1) return { blocks: [], dropped: 0 };
@@ -160,10 +180,13 @@ function parseSections(text, existingHeadings) {
     const head = (blk.match(/^##\s+(.+)$/m) || [])[1];
     if (!head) continue;
     const key = head.replace(/\*\*/g, '').trim().toLowerCase().replace(/[:.?]+$/, '');
-    if (seen.has(key)) { dropped++; continue; }
-    const paras = blk.split(/\n{2,}/).filter(p => { if (/^#{2,6}\s/.test(p.trim())) return true; if (FILL_BAD_PARA.test(p)) { dropped++; return false; } return true; });
+    if (seen.has(key) || /pertanyaan|faq|tanya jawab|kesimpulan|penutup|hubungi|pesan|kenapa|mengapa (pesan|memilih)/i.test(key)) { dropped++; continue; }
+    const paras = blk.split(/\n{2,}/).filter(p => { if (/^#{2,6}\s/.test(p.trim())) return true; if (FILL_BAD_PARA.test(p) || /hubungi|whatsapp|telepon|jangan ragu|segera|konsultasi|kami (siap|menyediakan|melayani)|sumber material/i.test(p)) { dropped++; return false; } return true; });
     const body = paras.join('\n\n').trim();
     if (wc(body.replace(/^#{2,6}\s.*$/gm, '')) < 40) { dropped++; continue; }
+    const low = body.toLowerCase();
+    const hits = coreToks.filter(t => low.includes(t)).length;
+    if (coreToks.length && hits < Math.min(2, coreToks.length)) { dropped++; continue; }                // tidak nyambung dengan topik artikel
     seen.add(key); keep.push({ head: key, text: body });
   }
   return { blocks: keep, dropped };
@@ -176,7 +199,6 @@ function needsFor(r) {
   if (thin) needs.push({ id: 'tipis', text: `Perdalam topik bagian yang masih tipis (${thin.msg.replace(/^.*?:\s*/, '').replace(/\.$/, '')}) dengan menulis bagian BARU yang membahasnya lebih rinci (jangan mengulang isinya).` });
   if (ids.has('tanpa-contoh-hitungan')) needs.push({ id: 'hitung', text: 'Satu bagian "Contoh Menghitung Kebutuhan ..." berisi contoh hitungan langkah demi langkah dengan asumsi yang disebut jelas (luas/volume/ukuran contoh) dan satuan yang konkret. Pakai angka teknis yang umum dan yakin benar, tanpa harga.' });
   if (ids.has('kurang-spesifik')) needs.push({ id: 'spesifik', text: 'Sertakan ukuran, dimensi, berat, atau kebutuhan per m2/m3 yang umum (dengan kata "sekitar"/"umumnya"), hanya bila Anda yakin benar.' });
-  if (ids.has('tanpa-faq') || ids.has('faq-tipis')) needs.push({ id: 'faq', text: 'Satu bagian "## Pertanyaan Seputar ..." berisi 3-4 sub judul ### berupa pertanyaan nyata yang sering diajukan pembeli, masing-masing dijawab 2-3 kalimat yang spesifik.' });
   if (ids.has('isi-unik-sedikit') || ids.has('isi-unik-kurang') || ids.has('sedikit-subjudul')) needs.push({ id: 'isi', text: 'Tambahkan bagian pembahasan lain yang berguna bagi pembeli: jenis/ukuran dan cara memilih, kesalahan umum, perbandingan pilihan, atau persiapan sebelum memesan.' });
   return needs;
 }
@@ -197,14 +219,11 @@ Heading yang SUDAH ada (jangan diulang): ${headings.map(h => `"${h}"`).join(', '
 Yang perlu ditambahkan:
 ${needs.map((n, i) => `${i + 1}. ${n.text}`).join('\n')}
 
-JANGAN tulis: salam/pembuka/penutup/ajakan menghubungi, token [[...]], tabel, gambar, URL, nomor telepon, harga (Rp), diskon, garansi, persentase, tahun, atau klaim toko baru. Keluarkan HANYA teks Markdown bagian tambahan, mulai langsung dari baris "## ...", tanpa kata pengantar.`,
+JANGAN tulis: bagian tanya jawab/FAQ, kesimpulan/penutup, salam/pembuka, ajakan menghubungi/memesan, token [[...]], tabel, gambar, URL, nomor telepon, harga (Rp), diskon, garansi, persentase, tahun, atau klaim toko baru. Keluarkan HANYA teks Markdown bagian tambahan, mulai langsung dari baris "## ...", tanpa kata pengantar.`,
   };
 }
 
-function orderBlocks(blocks) {                       // tanya jawab di paling akhir
-  const faq = blocks.filter(b => /pertanyaan|faq|tanya jawab/.test(b.head));
-  return [...blocks.filter(b => !faq.includes(b)), ...faq];
-}
+function orderBlocks(blocks) { return blocks; }
 
 // ─── jalan ─────────────────────────────────────────────────────────────────────
 async function main() {
@@ -224,13 +243,14 @@ async function main() {
   // ── Tahap A
   if (PHASE === 'a' || PHASE === 'all') {
     let nRemoved = 0, nTables = 0, nFiles = 0, shown = 0;
-    const allA = auditor.results.filter(r => inScope(r.file) && r.findings.some(f => CLAIM_IDS.has(f.id) || f.id === 'tanpa-data-acuan' || f.id === 'harga-tanpa-tabel'));
+    const allA = auditor.results.filter(r => inScope(r.file) && (hasMarker(cur.get(r.file)) || r.findings.some(f => CLAIM_IDS.has(f.id) || (USE_TABLES && (f.id === 'tanpa-data-acuan' || f.id === 'harga-tanpa-tabel')))));
     const cand = allA;                                              // batas LIMIT_A dihitung dari artikel yang BENAR-BENAR berubah (yang tidak berubah dilewati, tidak menghalangi giliran berikutnya)
     console.log(`\n── TAHAP A (tanpa AI): ${allA.length} artikel punya temuan harga/klaim/data acuan; diperbaiki maks. ${LIMIT_A} per jalan`);
     for (const r of cand) {
       if (nFiles >= LIMIT_A) break;
       const raw = cur.get(r.file); const { head, body } = splitRaw(raw);
       let nb = body; const notes = [];
+      if (hasMarker(nb)) { nb = stripMarkers(nb); notes.push('buang penanda ARTIKEL_SELESAI/ARTIKEL_MULAI'); }
       const rm = removeBadSentences(nb, r.keyword, r.title);
       if (rm.removed.length) { nb = rm.body; nRemoved += rm.removed.length; rm.removed.forEach(x => notes.push(`buang [${x.id}] "${x.text}"`)); }
       const pt = addPriceTable(nb, r.keyword, r.title);
@@ -249,7 +269,8 @@ async function main() {
   // ── Tahap B
   const state = loadState();
   let bDone = 0, bRejected = 0, bFailed = 0;
-  if (PHASE === 'b' || PHASE === 'all') {
+  if ((PHASE === 'b' || PHASE === 'all') && !USE_AI) console.log('\n── TAHAP B (AI) dilewati: MATI secara default; aktifkan dengan --ai (eksperimen, kualitas belum terjamin).');
+  if ((PHASE === 'b' || PHASE === 'all') && USE_AI) {
     const cand = [...before.keys()].filter(inScope).map(f => ({ f, r: changed.has(f) ? auditor.auditText(f, cur.get(f)) : before.get(f) }))
       .filter(x => x.r.score < MIN_SCORE && needsFor(x.r).length && (state[x.f]?.tries || 0) < MAX_TRIES)
       .sort((a, b) => a.r.score - b.r.score);
@@ -274,11 +295,12 @@ async function main() {
       try {
         const text = await chat.chat([{ role: 'system', content: pr.system }, { role: 'user', content: pr.user }], { temperature: 0.7, max_tokens: 2400 });
         const existing = [...body.matchAll(/^#{2,3}\s+(.+)$/gm)].map(m => m[1].replace(/\*\*/g, '').trim());
-        const parsed = parseSections(text, existing);
+        const parsed = parseSections(text, existing, r.keyword);
         const added = orderBlocks(parsed.blocks).map(b => b.text).join('\n\n');
         if (!added || wc(added) < 80) { console.log(`        ✗ tidak ada tambahan yang layak (${parsed.dropped} bagian dibuang)`); bRejected++; continue; }
         const fixedAdded = MdLint.fixMarkdown(added).text.trim();
         const nb = insertBlock(body, fixedAdded);
+        if (!nb) { console.log('        ✗ tidak ada titik sisip yang aman (penutup tidak terdeteksi) — dilewati'); bRejected++; continue; }
         const out = setLastmod(head) + nb;
         const after = auditor.auditText(f, out);
         const newHigh = after.findings.filter(x => x.sev === 'high' && !r.findings.some(y => y.id === x.id && y.msg === x.msg));

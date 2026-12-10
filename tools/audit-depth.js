@@ -8,11 +8,10 @@
  *
  * Skor 0-100 (diagnostik internal, BUKAN skor Google):
  *   10  Jawaban awal        kata inti keyword muncul di paragraf pembuka; pertanyaan "berapa" dijawab dengan angka
- *   20  Isi unik            jumlah kata yang bukan boilerplate (kalimat yang juga ada di banyak artikel lain tidak dihitung)
+ *   25  Isi unik            jumlah kata yang bukan boilerplate (kalimat yang juga ada di banyak artikel lain tidak dihitung)
  *   15  Struktur & per bab  jumlah sub judul H2 dan rata-rata kata unik per bagian (bagian tipis terdeteksi)
  *   15  Spesifik            angka + satuan (mm, kg, m3, sak, ...) per 1000 kata dan ragam angka yang berbeda
  *   10  Alat bantu          tabel, daftar, contoh/rumus perhitungan
- *    5  Tanya jawab         bagian FAQ/pertanyaan yang jawabannya berisi
  *   15  Keaslian            porsi kalimat boilerplate (makin banyak makin rendah)
  *   10  Data acuan          terhubung ke hugo.toml (tabel harga / harga cocok) dan klaim tidak melenceng dari data toko
  *
@@ -205,10 +204,10 @@ function auditOne(file, raw, art, boilerFlags) {
   dims.jawaban_awal = [round(a1), 10];
 
   // 2. Isi unik (20)
-  const a2 = 20 * Math.min(1, uniqueTotal / TARGET_UNIQUE);
+  const a2 = 25 * Math.min(1, uniqueTotal / TARGET_UNIQUE);
   if (uniqueTotal < TARGET_UNIQUE * 0.6) add('high', 'isi-unik-sedikit', `Hanya ${uniqueTotal} kata unik (dari ${total} kata; acuan ${TARGET_UNIQUE}).`, `Tambahkan isi berbobot (bukan promosi) sekitar ${Math.max(0, TARGET_UNIQUE - uniqueTotal)} kata: penjelasan, contoh, pertimbangan memilih.`);
   else if (uniqueTotal < TARGET_UNIQUE) add('low', 'isi-unik-kurang', `${uniqueTotal} kata unik, sedikit di bawah acuan ${TARGET_UNIQUE}.`);
-  dims.isi_unik = [round(a2), 20];
+  dims.isi_unik = [round(a2), 25];
 
   // 3. Struktur & per bab (15)
   const h2 = secs.filter(s => s.level === 2).length;
@@ -236,22 +235,12 @@ function auditOne(file, raw, art, boilerFlags) {
   if (!calc && !calcNum) add('low', 'tanpa-contoh-hitungan', 'Tidak ada contoh perhitungan atau rumus.', 'Tambahkan satu contoh hitung kebutuhan material untuk ukuran proyek umum.');
   dims.alat_bantu = [round(Math.min(10, a5)), 10];
 
-  // 6. Tanya jawab (5)
-  const faqIdx = secs.findIndex(s => /faq|pertanyaan|tanya jawab|tanya-jawab/i.test(s.heading));
-  let a6 = 0;
-  if (faqIdx >= 0) {
-    let w = 0; for (let i = faqIdx; i < secs.length && (i === faqIdx || secs[i].level > secs[faqIdx].level); i++) w += secStats[i].unique;
-    a6 = w >= 120 ? 5 : w >= 60 ? 3 : 1;
-    if (a6 < 3) add('low', 'faq-tipis', `Bagian tanya jawab ada tetapi jawabannya tipis (${w} kata unik).`, 'Isi jawaban FAQ minimal 2-3 kalimat yang spesifik.');
-  } else add('low', 'tanpa-faq', 'Tidak ada bagian tanya jawab.', 'Tambahkan 3-4 pertanyaan nyata pembeli beserta jawaban spesifik.');
-  dims.tanya_jawab = [a6, 5];
-
-  // 7. Keaslian (15)
+  // 6. Keaslian (15)
   const a7 = 15 * (1 - Math.min(1, bRatio / 0.5));
   if (bRatio >= 0.35) add(bRatio >= 0.5 ? 'high' : 'medium', 'boilerplate', `${Math.round(bRatio * 100)}% isi adalah kalimat yang juga ada di banyak artikel lain (promosi/penutup seragam).`, 'Ringkas bagian promosi seragam; ganti dengan isi yang khusus untuk topik artikel ini.');
   dims.keaslian = [round(a7), 15];
 
-  // 8. Data acuan (10)
+  // 7. Data acuan (10)
   const matches = matchProducts(keyword, title);
   const priceIntent = /\b(harga|biaya|tarif|upah)\b/i.test(keyword);
   let a8a = 5;

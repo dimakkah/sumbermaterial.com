@@ -1,1 +1,7 @@
 node_modules/
+# Hasil build Hugo — dibuat ulang oleh deploy.yml / recycle.yml, JANGAN di-commit
+public/
+resources/
+.hugo_build.lock
+# Laporan audit lokal (audit-depth.js)
+reports/

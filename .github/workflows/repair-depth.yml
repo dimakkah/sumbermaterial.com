@@ -8,6 +8,8 @@ name: Repair Article Depth (manual, hasil audit)
 #   phase = all    : A lalu B
 # Bertahap: tiap run memproses sedikit artikel (limit/limit_a). Bila AI gagal 3x berturut-turut (mis. token habis) script berhenti rapi;
 #   hasil yang sudah jadi tetap di-commit dan sisanya dikerjakan pada run berikutnya (artikel yang sudah naik skornya tidak diulang).
+# CATATAN: tahap B (AI) dan penyisipan tabel harga MATI secara default setelah hasil run 9 Des 2026 kurang baik
+#   (tabel tidak tepat sasaran, FAQ berulang, tambahan tidak nyambung / jatuh setelah penutup). Untuk membatalkannya: undo-repair-depth.yml.
 # Saran: jalankan phase=a (apply) dulu, cek hasilnya, lalu phase=b dengan limit kecil (10-20) secara berkala.
 # Detail: tools/repair-depth.js, tools/audit-depth.js, tools/lib/site-reference.js. Tahap B memakai secret Cloudflare (sama dengan revise-articles).
 on:
@@ -19,10 +21,18 @@ on:
         options: [dry-run, apply]
         default: dry-run
       phase:
-        description: 'a = tanpa AI | b = AI (tambahan bagian) | all = keduanya'
+        description: 'a = tanpa AI (aman: buang harga/klaim tak cocok + sisa ARTIKEL_SELESAI) | b/all = juga eksperimen AI (perlu ai=true)'
         type: choice
         options: [a, b, all]
         default: a
+      ai:
+        description: 'EKSPERIMEN: izinkan tahap B (AI menulis bagian tambahan). Hasil run 9 Des 2026 kurang baik — biarkan false.'
+        type: boolean
+        default: false
+      tables:
+        description: 'EKSPERIMEN: sisipkan tabel harga otomatis (sering tidak tepat sasaran) — biarkan false.'
+        type: boolean
+        default: false
       limit:
         description: '(tahap B) Maks. artikel diperdalam AI per run (kecil dulu, mis. 10)'
         type: string
@@ -73,7 +83,7 @@ jobs:
         run: |
           FLAG=""
           if [ "${{ github.event.inputs.mode }}" = "apply" ]; then FLAG="--apply"; fi
-          node tools/repair-depth.js $FLAG --phase="${{ github.event.inputs.phase }}" --limit="${{ github.event.inputs.limit }}" --limit-a="${{ github.event.inputs.limit_a }}" --min-score="${{ github.event.inputs.min_score }}" --dir="${{ github.event.inputs.dir }}" --show=15
+          node tools/repair-depth.js $FLAG --phase="${{ github.event.inputs.phase }}" ${{ github.event.inputs.ai == 'true' && '--ai' || '' }} ${{ github.event.inputs.tables == 'true' && '--tables' || '' }} --limit="${{ github.event.inputs.limit }}" --limit-a="${{ github.event.inputs.limit_a }}" --min-score="${{ github.event.inputs.min_score }}" --dir="${{ github.event.inputs.dir }}" --show=15
 
       - name: Commit and Push
         id: commit_push

@@ -1,0 +1,78 @@
+name: Undo Repair Depth (manual, sekali pakai)
+
+# Membatalkan perubahan repair-depth.js dari run 9 Des 2026 yang merusak artikel (tabel harga tidak tepat, FAQ berulang,
+# tambahan tidak nyambung, penutup ganda). Berbasis riwayat git: file dikembalikan PERSIS ke isi sebelum repair;
+# file yang sudah berubah sesudahnya digabung 3 arah (perubahan lain dipertahankan); yang bentrok dilewati dan dilaporkan.
+#   mode = dry-run : pratinjau (tidak mengubah apa pun)
+#   mode = apply   : kembalikan, commit, push, deploy
+# Setelah itu jalankan repair-depth.yml (phase=a, tanpa ai/tables) untuk membuang sisa "ARTIKEL_SELESAI" dan klaim harga yang salah.
+# File ini dan tools/undo-repair-depth.js boleh dihapus setelah berhasil.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run = pratinjau | apply = kembalikan + commit + deploy'
+        type: choice
+        options: [dry-run, apply]
+        default: dry-run
+
+concurrency:
+  group: dataweb-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  undo-repair-depth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository (riwayat penuh)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Batalkan (${{ github.event.inputs.mode }})
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "apply" ]; then
+            node tools/undo-repair-depth.js --apply
+          else
+            node tools/undo-repair-depth.js
+          fi
+
+      - name: Commit and Push
+        id: commit_push
+        if: github.event.inputs.mode == 'apply'
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add -A content/ tools/data/
+          if git diff --staged --quiet; then
+            echo "ℹ️  Tidak ada perubahan."; echo "published=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git commit -m "Undo repair-depth changes (restore articles to pre-repair content)"
+          for i in 1 2 3 4 5; do
+            if git push origin master; then
+              echo "✅ Push berhasil (percobaan $i)."; echo "published=true" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            if [ "$i" -eq 5 ]; then echo "❌ Push gagal 5x — cek manual." >&2; exit 1; fi
+            sleep $(( (RANDOM % 10) + 5 ))
+            git fetch origin master
+            git stash push -u -m "pre-rebase-autostash" || true
+            git rebase origin/master
+            git stash drop || true
+          done
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Trigger Deploy
+        if: steps.commit_push.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref master

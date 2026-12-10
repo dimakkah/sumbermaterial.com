@@ -82,15 +82,12 @@ jobs:
         run: node tools/generate-articles.js
 
       # Audit kedalaman OTOMATIS untuk artikel yang baru dibuat (hanya yang belum di-commit).
-      #   tahap A : buang harga/klaim yang tidak cocok dengan hugo.toml + sisipkan tabel harga resmi
-      #   tahap B : bila skor < 70, AI menulis bagian tambahan (diaudit ulang; ditolak bila tidak naik skor)
+      #   hanya tahap A (tanpa AI): buang kalimat berisi harga/klaim yang tidak cocok dengan hugo.toml + sisa penanda ARTIKEL_SELESAI.
+      #   Tidak menyisipkan tabel dan tidak menambah teks AI (hasilnya terbukti kurang baik).
       # continue-on-error: kegagalan di sini TIDAK menghalangi artikel dipublikasikan. Detail: tools/repair-depth.js
       - name: Audit & Deepen New Articles
         continue-on-error: true
-        env:
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: node tools/repair-depth.js --apply --new --phase=all --limit=5 --min-score=70 --max-minutes=20
+        run: node tools/repair-depth.js --apply --new --phase=a
 
       - name: Configure Git
         run: |
