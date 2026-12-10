@@ -1,6 +1,7 @@
 ---
 title: "Cek Harga Batu Gunung 1 Ret sebelum Menyusun Anggaran"
 date: "2026-11-19"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -51,8 +52,6 @@ Selain itu, Kami memahami betul kebutuhan mendesak dalam proyek konstruksi. Anda
 Memesan batu gunung 1 ret dari Kami sangat mudah! Cukup hubungi Kami melalui tombol **WhatsApp** atau **Telepon** di bawah. Kirim kebutuhan dan lokasi proyek Anda, dan Kami akan bantu hitungkan volume material yang dibutuhkan serta estimasi biaya pengiriman. Anda juga bisa langsung menanyakan ketersediaan stok dan mendapatkan penawaran spesial untuk proyek besar.
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.
-
-ARTIKEL_SELESAI
 
 ## Hitung Kebutuhan Batu Gunung 1 Ret untuk Proyek Anda: Contoh Praktis
 

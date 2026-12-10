@@ -1,6 +1,7 @@
 ---
 title: "Harga Batako per Kubik Isi Berapa? Ini Dasar yang Perlu Dipahami"
 date: "2026-11-06"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -51,8 +52,6 @@ Memesan batako di Sumber Material sangat mudah! Anda bisa menghubungi Kami melal
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
 
-ARTIKEL_SELESAI
-
 ## Kalkulasi Kebutuhan Batako: Contoh Praktis
 
 Menghitung kebutuhan batako dengan tepat sangat penting untuk menghindari kekurangan atau kelebihan material. Mari kita ambil contoh sederhana. Anggap Anda akan membangun dinding dengan ukuran panjang 8 meter dan tinggi 3 meter. Dinding tersebut membutuhkan 1 lapis batako. Ukuran batako standar adalah 40x20x10 cm.
@@ -88,8 +87,6 @@ Batako sebaiknya disimpan di tempat yang kering dan rata, serta terlindungi dari
 ### Apakah Batako Bisa Digunakan untuk Dinding Luar?
 
 Batako bisa digunakan untuk dinding luar, tetapi sebaiknya dilapisi dengan plester atau bahan pelindung lainnya untuk meningkatkan ketahanannya terhadap cuaca.
-
-ARTIKEL_SELESAI
 
 ## Menghindari Kesalahan Umum Saat Membeli Batako
 

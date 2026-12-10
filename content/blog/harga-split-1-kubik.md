@@ -1,6 +1,7 @@
 ---
 title: "Harga Split 1 Kubik dan Cara Mencocokkannya dengan Kebutuhan"
 date: "2026-11-13"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -44,8 +45,6 @@ Kami memahami betul bahwa waktu adalah uang dalam proyek konstruksi. Dengan laya
 Memesan split dari Kami sangat mudah. Cukup hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah dan sampaikan kebutuhan dan lokasi proyek Anda. Kami akan memberikan penawaran harga terbaik dan mengatur jadwal pengiriman yang sesuai dengan kebutuhan Anda. Jangan tunda lagi! Segera hubungi Kami dan dapatkan split berkualitas untuk proyek Anda.
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.
-
-ARTIKEL_SELESAI
 
 ## Memilih Ukuran Split yang Tepat untuk Proyek Anda
 

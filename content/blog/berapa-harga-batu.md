@@ -1,6 +1,7 @@
 ---
 title: "Berapa Harga Batu? Ini Penjelasan Singkatnya"
 date: "2026-11-30"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -50,8 +51,6 @@ Selain itu, Kami juga menyediakan sewa alat berat dan jasa urug. Jadi, jika Anda
 Memesan batu bangunan dari Kami sangat mudah. Anda bisa langsung menghubungi Kami via **WhatsApp** atau **Telepon**. Cukup informasikan jenis batu yang Anda butuhkan, ukuran, volume, dan lokasi proyek Anda. Kami akan segera memberikan penawaran harga terbaik. Kami juga bisa membantu Anda mengatur jadwal pengiriman yang sesuai dengan kebutuhan Anda.
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.
-
-ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Batu: Contoh Kasus Proyek Pondasi Rumah
 

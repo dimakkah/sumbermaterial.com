@@ -1,7 +1,7 @@
 ---
 title: "Apa Saja yang Menentukan Harga Urugan Limestone per m3?"
 date: "2026-09-26"
-lastmod: "2026-10-31"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -40,7 +40,7 @@ Harga urugan limestone per m3 tidaklah baku. Ada beberapa faktor yang dapat meme
 - **Volume Pemesanan:** Umumnya, semakin besar volume pesanan, semakin murah harga per m3 yang ditawarkan. Ini karena pemasok bisa mendapatkan efisiensi biaya produksi dan transportasi.
 - **Kondisi Pasar:** Permintaan dan penawaran di pasar juga ikut memengaruhi harga. Saat permintaan tinggi dan pasokan terbatas, harga cenderung naik.
 
-Sebagai gambaran, harga urugan limestone per m3 di wilayah Jabodetabek saat ini berkisar antara Rp 150.000 – Rp 250.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Memilih Ukuran dan Jenis Limestone yang Tepat
 

@@ -1,6 +1,7 @@
 ---
 title: "Apakah Hebel Bisa Beli Satuan? Penjelasan yang Mudah Dipahami"
 date: "2026-12-08"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -53,8 +54,6 @@ Memesan hebel di Sumber Material sangat mudah dan cepat. Berikut langkah-langkah
 4.  **Pengiriman:** Kami akan mengirimkan material langsung ke lokasi proyek Anda sesuai dengan jadwal yang telah disepakati.
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.
-
-ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Hebel: Contoh Kasus Proyek Renovasi
 

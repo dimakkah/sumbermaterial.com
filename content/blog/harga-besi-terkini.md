@@ -1,6 +1,7 @@
 ---
 title: "Harga Besi Terkini Berdasarkan Jenis dan Ukurannya"
 date: "2026-12-05"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -50,8 +51,6 @@ Mitra Sumber Material, Kami tahu betul betapa pentingnya mendapatkan material ba
 Memesan besi dari Kami sangatlah mudah. Anda bisa menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang tertera di bawah halaman ini. Tim Kami akan dengan senang hati membantu Anda memilih jenis besi yang tepat, menghitung kebutuhan material, dan memberikan penawaran harga terbaik. Anda juga bisa mengirimkan kebutuhan dan lokasi proyek Anda lewat WhatsApp, dan Kami akan segera merespons. Kami siap melayani Anda dengan cepat, profesional, dan ramah.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
-
-ARTIKEL_SELESAI
 
 ## Memahami Pengaruh Ukuran dan Mutu Besi Terhadap Kekuatan Struktur
 

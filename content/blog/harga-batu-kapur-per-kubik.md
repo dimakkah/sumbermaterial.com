@@ -1,6 +1,7 @@
 ---
 title: "Harga Batu Kapur per Kubik dan Faktor yang Memengaruhinya"
 date: "2026-11-16"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -54,8 +55,6 @@ Memesan batu kapur di Kami sangat mudah dan praktis. Anda bisa melakukan pemesan
 2.  **WhatsApp Kami:** Kirim pesan via WhatsApp ke nomor yang sama. Sertakan detail proyek Anda (jenis bangunan, luas area, jenis batu kapur yang dibutuhkan, dan lokasi proyek). Kami akan segera membalas dengan penawaran harga dan estimasi waktu pengiriman.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
-
-ARTIKEL_SELESAI
 
 ## Menghitung Kebutuhan Batu Kapur Per Kubik untuk Proyek Anda
 
