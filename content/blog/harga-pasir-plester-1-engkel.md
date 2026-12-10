@@ -1,7 +1,6 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Pasir Plester 1 Engkel"
 date: "2026-12-04"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -27,12 +26,6 @@ Mitra Sumber Material, sebelum membahas harga pasir plester 1 engkel, penting un
 Pasir plester 1 engkel adalah jenis pasir yang sering dicari karena ukurannya yang sedang, tidak terlalu halus seperti pasir cor, namun juga tidak terlalu kasar seperti pasir batu. Ukuran ini ideal untuk campuran plester dinding, baik untuk bagian dalam maupun luar ruangan. Satu engkel pasir plester biasanya setara dengan 0,7 – 0,8 meter kubik, tergantung pada tingkat kepadatan. Bayangkan, Anda sedang membangun dinding bata merah dengan luas 100 meter persegi dan ketebalan plester 1,5 cm. Dengan asumsi kebutuhan pasir sekitar 50 kg per meter persegi, Anda akan membutuhkan sekitar 5 ton pasir plester 1 engkel. Kami bisa bantu menghitung kebutuhan yang lebih akurat berdasarkan detail proyek Anda.
 
 ![Contoh pasir plester 1 engkel yang sudah disaring dan siap pakai](/images/blog/harga-pasir-untuk-plester-dinding.jpg)
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Mengapa Pesan Pasir Plester 1 Engkel di Sumber Material?
 

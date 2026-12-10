@@ -1,7 +1,6 @@
 ---
 title: "Tanyakan Ini sebelum Menyetujui Harga Pasir 1 Rit Lampung"
 date: "2026-11-02"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -35,12 +34,6 @@ Kami menyediakan berbagai jenis pasir Lampung yang siap mendukung kelancaran pro
 Kami juga menyediakan pasir dalam berbagai ukuran, mulai dari 1 rit (sekitar 6-8 m3) hingga volume lebih besar sesuai kebutuhan proyek Anda. Anda bisa memperkirakan kebutuhan pasir dengan bantuan Kami.
 
 ![Truk pasir sedang mengangkut material](/images/info/jual-pasir-lampung.jpg)
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Mengapa Memilih Sumber Material untuk Pasir Lampung & Kebutuhan Proyek Lainnya?
 

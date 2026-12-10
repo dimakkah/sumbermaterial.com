@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasir Rangkas per Kubik dan Perhitungan Kebutuhan Proyek"
 date: "2026-09-22"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -26,9 +26,7 @@ Mitra, kualitas pasir rangkas yang baik juga mempengaruhi kemudahan pengerjaan. 
 
 ## Harga Pasir Rangkas Per Kubik Terbaru di Jabodetabek
 
-Sekarang, mari kita bahas harga. Harga pasir rangkas per kubik di wilayah Jabodetabek bisa bervariasi tergantung beberapa faktor. Beberapa di antaranya adalah jarak pengiriman, volume pemesanan, dan tentu saja, supplier yang Anda pilih.
-
-{{< table-tables table="Pasir" >}}
+Sekarang, mari kita bahas harga. Harga pasir rangkas per kubik di wilayah Jabodetabek bisa bervariasi tergantung beberapa faktor. Beberapa di antaranya adalah jarak pengiriman, volume pemesanan, dan tentu saja, supplier yang Anda pilih. Secara umum, per tahun 2026, Anda bisa memperkirakan harga pasir rangkas per kubik berkisar antara Rp 350.000 hingga Rp 500.000.
 
 Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 

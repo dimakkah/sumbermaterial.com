@@ -1,7 +1,7 @@
 ---
 title: "Mengapa Harga Pasir Jebrod 1 Kubik Perlu Dicek Ulang saat Memesan?"
 date: "2026-10-02"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -59,11 +59,5 @@ Sebagai *Mitra Sumber Material* yang cerdas, tentu saja Anda ingin mendapatkan h
 3.  **Perhatikan Kualitas Pasir:** Pastikan pasir yang Anda beli memiliki kualitas yang baik. Jangan hanya terpaku pada harga murah, tapi perhatikan juga kualitasnya.
 4.  **Pesan Jauh-Jauh Hari:** Jika memungkinkan, pesan pasir jauh-jauh hari untuk menghindari kenaikan harga mendadak.
 5.  **Manfaatkan Promo dan Diskon:** Cari tahu apakah ada promo atau diskon yang sedang berlangsung.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 Apabila ada pertanyaan lain seputar topik ini, tombol **Telepon** dan **WhatsApp** di bawah halaman ini siap Kami jawab.

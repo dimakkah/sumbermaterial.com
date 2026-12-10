@@ -1,7 +1,6 @@
 ---
 title: "Cara Membaca Harga Pasir Kasar 1 Truk agar Anggaran Tidak Meleset"
 date: "2026-11-14"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -33,12 +32,6 @@ Ada beberapa jenis pasir kasar yang umum digunakan dalam konstruksi, di antarany
 Ukuran pasir kasar juga bervariasi, mulai dari 2 mm hingga 5 mm. Semakin besar ukuran pasir, semakin baik drainasenya. Namun, pasir yang terlalu kasar juga bisa membuat campuran beton menjadi kurang padat. Untuk proyek bangunan rumah, pasir kasar dengan ukuran 2-3 mm biasanya sudah cukup memadai. Untuk proyek yang lebih besar dan membutuhkan kekuatan yang lebih tinggi, pasir kasar dengan ukuran 3-5 mm mungkin lebih direkomendasikan.
 
 ![Tumpukan pasir kasar di lokasi proyek](/images/blog/harga-pasir-kasar-1-truk.jpg)
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Mengapa Memilih Sumber Material untuk Pasir Kasar 1 Truk?
 

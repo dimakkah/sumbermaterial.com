@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Buat Pondasi Rumah dan Faktor yang Memengaruhinya"
 date: "2026-09-08"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -62,11 +62,5 @@ Selain harga, ada beberapa tips tambahan yang bisa Anda pertimbangkan saat memil
 - **Pilih Supplier Terpercaya:** Beli batu pondasi dari supplier yang terpercaya dan memiliki reputasi baik.
 
 Kami berharap panduan ini bisa membantu Anda dalam memilih batu buat pondasi rumah yang tepat. Jangan ragu untuk berkonsultasi dengan ahli konstruksi jika Anda memiliki pertanyaan lebih lanjut.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 Untuk konsultasi lebih lanjut, tombol **Telepon** dan **WhatsApp** di bawah halaman ini bisa langsung dipakai untuk menghubungi Kami.

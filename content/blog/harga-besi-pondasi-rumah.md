@@ -1,7 +1,6 @@
 ---
 title: "Harga Besi Pondasi Rumah untuk Rumah Tinggal dan Ruko"
 date: "2026-11-18"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -97,11 +96,5 @@ Pastikan besi yang Anda beli memiliki label SNI yang jelas dan terpercaya. Kami 
 ### Apa Itu *Cut and Bend*? Apakah Perlu?
 
 *Cut and bend* adalah proses pemotongan dan pembengkokan besi beton sesuai dengan desain struktur. Proses ini penting untuk memastikan besi terpasang dengan benar dan optimal. Kami bisa menyediakan layanan *cut and bend* sesuai kebutuhan proyek Anda, Mitra.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.

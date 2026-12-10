@@ -1,7 +1,6 @@
 ---
 title: "Cara Membandingkan Harga Besi 6 Tes di Bali dari Beberapa Penjual"
 date: "2026-12-04"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -37,12 +36,6 @@ Kami menyediakan berbagai jenis besi 6 tes untuk memenuhi kebutuhan proyek Anda 
 Selain itu, Kami juga menyediakan berbagai ukuran dan mutu besi lainnya. Misalnya, untuk kebutuhan konstruksi yang lebih berat, Anda mungkin memerlukan besi dengan diameter yang lebih besar, seperti besi 8 tes atau besi 10 tes.  Kami dapat membantu Anda menghitung kebutuhan besi secara akurat, sehingga Anda tidak perlu khawatir kelebihan atau kekurangan material.
 
 ![Contoh besi 6 tes yang tersedia di Sumber Material](/images/blog/harga-besi-8-di-bali.jpg)
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 ## Kenapa Pesan Besi 6 Tes di Sumber Material?
 

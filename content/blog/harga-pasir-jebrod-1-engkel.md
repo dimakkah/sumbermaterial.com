@@ -1,7 +1,7 @@
 ---
 title: "Panduan Singkat Membaca Harga Pasir Jebrod 1 Engkel"
 date: "2026-09-13"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -59,11 +59,5 @@ Harga murah bukan satu-satunya pertimbangan. Kualitas pasir jebrod 1 engkel juga
 - **Kadar Lumpur dan Kotoran:** Pilihlah pasir yang memiliki kadar lumpur dan kotoran yang rendah. Lumpur dan kotoran dapat mengurangi daya rekat antara pasir, semen, dan air, sehingga menurunkan kekuatan beton.
 - **Gradasi Ukuran Butiran:** Pastikan ukuran butiran pasirnya seragam, tidak terlalu kasar maupun terlalu halus.
 - **Bentuk Butiran:** Pilihlah pasir dengan bentuk butiran yang agak kasar (tidak bulat sempurna) untuk memberikan daya rekat yang lebih baik.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 Apabila ada pertanyaan lain seputar topik ini, tombol **Telepon** dan **WhatsApp** di bawah halaman ini siap Kami jawab.

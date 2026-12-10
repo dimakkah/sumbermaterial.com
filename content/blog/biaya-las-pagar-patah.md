@@ -1,7 +1,6 @@
 ---
 title: "Biaya Las Pagar Patah dan Cara Menghitung Kebutuhan Material"
 date: "2026-11-03"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -38,12 +37,6 @@ Untuk material, Kami menyediakan:
 - **Wiremesh:** Pilihan praktis untuk pagar perimeter atau pengaman tambahan. Kami menyediakan wiremesh dengan berbagai ukuran lubang dan ketebalan kawat.
 
 ![Pekerja las sedang memperbaiki pagar besi](/images/blog/jasa-las-pagar-per-meter.jpg)
-
-## Daftar Harga Pagar
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pagar" >}}
 
 ## Mengapa Memilih Sumber Material untuk Jasa Las Pagar Patah? Pengiriman Langsung ke Lokasi Proyek!
 

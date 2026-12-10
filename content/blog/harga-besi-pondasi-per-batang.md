@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Pondasi per Batang, Cara Menghitung dan Memesannya"
 date: "2026-10-21"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -52,11 +52,5 @@ Kemudian, biaya transportasi dan distribusi juga berpengaruh. Semakin jauh lokas
 Memilih supplier besi pondasi yang tepat sangat penting untuk memastikan kualitas material dan mendapatkan harga yang kompetitif. Pastikan supplier tersebut memiliki reputasi yang baik dan menyediakan produk yang sesuai dengan standar SNI. Anda juga bisa membandingkan harga dari beberapa supplier untuk mendapatkan penawaran terbaik.
 
 Di Sumber Material, Kami menyediakan berbagai jenis besi pondasi berkualitas dengan harga yang bersaing. Kami melayani wilayah Jabodetabek dan sekitarnya. Kami juga menyediakan jasa konsultasi gratis untuk membantu Anda memilih besi pondasi yang tepat sesuai dengan kebutuhan proyek Anda.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 Apabila ada pertanyaan lain seputar topik ini, tombol **Telepon** dan **WhatsApp** di bawah halaman ini siap Kami jawab.

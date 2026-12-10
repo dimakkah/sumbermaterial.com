@@ -1,7 +1,6 @@
 ---
 title: "Harga Besi 8mm per Batang dan Cara Mencocokkannya dengan Kebutuhan"
 date: "2026-11-24"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -99,11 +98,5 @@ Kekuatan tarik besi adalah kemampuan besi untuk menahan gaya tarik sebelum patah
 ### Bisakah Besi 8mm Digunakan untuk Kolom?
 
 Besi 8mm bisa digunakan untuk kolom, tetapi jumlah dan susunannya harus disesuaikan dengan perhitungan struktur yang tepat. Konsultasikan dengan ahli konstruksi untuk memastikan keamanan dan kekuatan kolom Anda.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.

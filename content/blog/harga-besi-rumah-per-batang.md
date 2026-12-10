@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Rumah per Batang untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-10-30"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -39,12 +39,6 @@ Kami menyediakan berbagai jenis besi bangunan dengan kualitas terjamin:
 ![Besi beton bertumpuk di lokasi proyek](/images/blog/harga-besi-1-batang.jpg)
 
 Untuk estimasi harga besi rumah per batang, tentu saja bervariasi tergantung ukuran, mutu, dan jumlah yang dipesan. Sebagai gambaran, harga besi beton diameter 10mm saat ini berkisar antara Rp 7.000 - Rp 10.000 per kilogram (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra). Harga besi hollow juga bervariasi tergantung ketebalan dan ukuran.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 ## Kenapa Pesan Besi dari Sumber Material?
 

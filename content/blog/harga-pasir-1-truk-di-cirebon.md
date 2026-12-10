@@ -1,7 +1,7 @@
 ---
 title: "Hal yang Memengaruhi Harga Pasir 1 Truk di Cirebon di Lapangan"
 date: "2026-09-19"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -53,11 +53,5 @@ Anda ingin mendapatkan harga terbaik untuk pasir 1 truk di Cirebon? Ini beberapa
 ## Memilih Supplier Pasir di Cirebon yang Terpercaya
 
 Mitra Sumber Material, memilih supplier yang terpercaya itu penting banget lho! Pastikan supplier tersebut memiliki reputasi baik, menyediakan kualitas pasir yang konsisten, dan memberikan pelayanan yang responsif. Jangan lupa untuk menanyakan garansi atau kebijakan pengembalian jika ada masalah dengan pasir yang Anda terima.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 Kalau masih ada yang mau ditanyakan, jangan ragu menghubungi Kami lewat tombol **WhatsApp** atau **Telepon** pada halaman ini.

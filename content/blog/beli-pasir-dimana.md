@@ -1,7 +1,7 @@
 ---
 title: "Cara Memastikan Stok dan Kualitas Beli Pasir Dimana"
 date: "2026-10-30"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -38,12 +38,6 @@ Mitra Sumber Material, Kami menyediakan berbagai jenis pasir bangunan yang bisa 
 ![tumpukan pasir di proyek konstruksi](/images/blog/beli-pasir-dimana.jpg)
 
 Untuk proyek skala besar, Kami juga menyediakan layanan pengiriman pasir dengan truk engkel, truk double, atau bahkan truk tronton. Anda tinggal sebutkan volume pasir yang dibutuhkan dan lokasi proyek, Kami akan mengatur semuanya untuk Anda.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Kenapa Memesan Pasir di Sumber Material?
 

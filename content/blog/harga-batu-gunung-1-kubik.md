@@ -1,7 +1,6 @@
 ---
 title: "Kenapa Harga Batu Gunung 1 Kubik Bisa Berbeda di Tiap Penjual?"
 date: "2026-11-20"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -44,12 +43,6 @@ Kami juga menyediakan layanan *custom order* jika Anda membutuhkan ukuran atau j
 Mitra Sumber Material, kenapa memilih Kami sebagai pemasok batu gunung Anda? Pertama, Kami menawarkan kemudahan satu pintu. Anda bisa mendapatkan material bangunan (pasir, batu, bata, baja ringan, dan lain-lain), jasa sewa alat berat, dan bahkan jasa urug atau cor, semuanya dalam satu tempat. Ini akan menghemat waktu dan tenaga Anda dalam mengelola proyek. Kedua, Kami melayani wilayah Jabodetabek dan sekitarnya, memastikan material sampai tepat waktu di lokasi proyek Anda. Ketiga, Kami memiliki reputasi baik dalam menyediakan material berkualitas dengan harga yang kompetitif.
 
 Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman lebih cepat dan efisien. Kami memahami betul pentingnya ketepatan waktu dalam proyek konstruksi, dan Kami berkomitmen untuk memberikan layanan terbaik bagi Mitra Sumber Material. Kami juga siap membantu Anda menghitung kebutuhan material secara akurat, sehingga Anda tidak perlu khawatir kelebihan atau kekurangan material.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 ## Cara Mudah Memesan Batu Gunung di Sumber Material
 

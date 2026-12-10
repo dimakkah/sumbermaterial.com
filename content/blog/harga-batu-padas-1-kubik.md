@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Padas 1 Kubik, Cara Menghitung dan Memesannya"
 date: "2026-10-26"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -35,12 +35,6 @@ Mitra Sumber Material bisa menemukan berbagai pilihan batu padas berkualitas di 
 Kami menyediakan batu padas dalam berbagai ukuran dan ketebalan sesuai kebutuhan Anda. Misalnya, batu padas dengan ketebalan 3 cm cocok untuk dinding, sedangkan ketebalan 5 cm lebih ideal untuk lantai. Kami juga menyediakan batu padas dengan ukuran standar 30x30 cm, 40x40 cm, dan ukuran custom sesuai permintaan.
 
 ![Contoh pemasangan batu padas sebagai dinding eksterior](/images/admin/featured-image.png)
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 ## Mengapa Pesan Batu Padas di Sumber Material?
 

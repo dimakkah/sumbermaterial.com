@@ -1,7 +1,7 @@
 ---
 title: "Daftar Periksa saat Memilih Jual Pasir Besi Terdekat"
 date: "2026-10-18"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -64,11 +64,5 @@ Faktor-faktor yang dapat memengaruhi harga pasir besi antara lain:
 - **Biaya Transportasi:** Jarak pengiriman akan memengaruhi biaya transportasi dan pada akhirnya memengaruhi harga jual.
 - **Kualitas Produk:** Pasir besi dengan kualitas lebih tinggi biasanya dijual dengan harga lebih mahal.
 - **Kondisi Pasar:** Fluktuasi harga bahan bakar dan nilai tukar mata uang juga dapat memengaruhi harga pasir besi.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 Apabila ada pertanyaan lain seputar topik ini, tombol **Telepon** dan **WhatsApp** di bawah halaman ini siap Kami jawab.

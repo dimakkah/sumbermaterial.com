@@ -1,7 +1,6 @@
 ---
 title: "Cek Harga Batu Gunung 1 Ret sebelum Menyusun Anggaran"
 date: "2026-11-19"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -40,12 +39,6 @@ Berikut beberapa pilihan yang tersedia:
 ![Contoh Batu Gunung 1 Ret](/images/blog/harga-batu-gunung-1-ret.jpg)
 
 Untuk proyek besar, Kami juga menyediakan layanan penyewaan alat berat seperti excavator dan dump truck untuk membantu mempercepat proses pengiriman dan pemasangan batu gunung.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 ## Keuntungan Memesan Batu Gunung 1 Ret di Sumber Material
 

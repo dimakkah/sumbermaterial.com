@@ -1,7 +1,6 @@
 ---
 title: "Cara Membaca Harga Besi Beton agar Anggaran Tidak Meleset"
 date: "2026-11-30"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -36,12 +35,6 @@ Kami di Sumber Material menyediakan berbagai jenis besi beton, termasuk:
 - **Besi Cor:** Selain besi beton, Kami juga menyediakan besi cor untuk kebutuhan konstruksi yang spesifik.
 
 ![Contoh Besi Beton Ulir](/images/besi/jual-besi-beton-ulir-dan-polos-19.png)
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 ## Kenapa Harus Pesan Besi Beton di Sumber Material?
 

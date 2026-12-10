@@ -1,7 +1,6 @@
 ---
 title: "Cara Menghindari Salah Hitung pada Harga Besi 10 Banci per Batang"
 date: "2026-11-21"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -37,12 +36,6 @@ Sumber Material menyediakan berbagai jenis besi 10 banci berkualitas, termasuk:
 ![Besi Beton Ulir dan Polos](/images/blog/harga-besi-perbatang.jpg)
 
 Untuk proyek yang membutuhkan presisi dan kekuatan tinggi, Kami sangat merekomendasikan besi beton ulir SNI. Dengan memilih besi beton ulir SNI, Anda memastikan bangunan Anda tahan terhadap beban dan risiko kerusakan.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 ## Mengapa Memilih Sumber Material untuk Kebutuhan Besi Anda?
 

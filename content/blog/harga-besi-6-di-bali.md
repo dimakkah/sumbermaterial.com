@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi 6 di Bali untuk Rumah Tinggal dan Ruko"
 date: "2026-10-25"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -38,12 +38,6 @@ Mitra, Kami menyediakan besi 6 dalam berbagai ukuran dan spesifikasi. Berikut be
 Selain besi 6, Kami juga menyediakan besi dengan diameter lain, mulai dari 8 mm hingga 16 mm. Anda juga bisa mendapatkan wiremesh, baja ringan, dan material konstruksi lainnya dari Kami.
 
 ![Contoh besi 6 yang tersedia di Sumber Material](/images/blog/harga-besi-8-di-bali.jpg)
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 ## Kenapa Pesan Besi 6 di Sumber Material?
 

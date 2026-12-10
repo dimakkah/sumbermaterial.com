@@ -1,7 +1,6 @@
 ---
 title: "Jual Pasir Eceran Terdekat untuk Renovasi dan Bangunan Baru"
 date: "2026-12-06"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -95,11 +94,5 @@ Sebaliknya, pasir halus menghasilkan permukaan yang lebih rapat dan halus, tetap
 Setelah mendapatkan pasir eceran dari Kami, penting untuk menyimpannya dengan benar agar kualitasnya tetap terjaga. Hindari menumpuk pasir terlalu tinggi karena bisa menyebabkan pemadatan dan penurunan kualitas. Pastikan area penyimpanan terlindung dari hujan dan genangan air, karena air dapat mencemari pasir dan mengurangi kekuatannya.
 
 Mitra, jika Anda berencana untuk menyimpan pasir dalam waktu yang lama, sebaiknya tutupi dengan terpal atau bahan kedap air lainnya. Hal ini akan mencegah pasir menyerap kelembapan dari udara dan menjaga kualitasnya tetap optimal. Dengan penyimpanan yang tepat, Anda bisa memastikan pasir tetap dalam kondisi prima saat dibutuhkan.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.

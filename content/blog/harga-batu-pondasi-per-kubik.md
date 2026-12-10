@@ -1,7 +1,7 @@
 ---
 title: "Kenapa Harga Batu Pondasi per Kubik Bisa Berbeda di Tiap Penjual?"
 date: "2026-09-01"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -58,11 +58,5 @@ Memilih batu pondasi yang tepat sangat penting untuk memastikan kekuatan dan kes
 2. **Periksa Kualitas Batu:** Pastikan batu pondasi yang Anda pilih memiliki kekerasan dan kepadatan yang tinggi. Hindari batu yang retak atau mudah pecah.
 3. **Pastikan Ukuran Seragam:** Ukuran batu pondasi yang seragam akan memudahkan proses pemasangan dan menghasilkan pondasi yang lebih kuat.
 4. **Pilih Supplier Terpercaya:** Beli batu pondasi dari supplier yang terpercaya dan memiliki reputasi baik.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 Butuh bantuan langsung untuk kebutuhan proyek Mitra Sumber Material? Silakan klik tombol **WhatsApp** atau **Telepon** di bawah untuk ngobrol langsung dengan tim Kami.

@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi 4mm per Batang dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-09-27"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -44,11 +44,5 @@ Memilih besi 4mm yang berkualitas tinggi sangat penting untuk memastikan kekuata
 - **Beli dari Pemasok Terpercaya:** Belilah besi dari pemasok yang terpercaya dan memiliki reputasi baik. Kami, di Sumber Material, selalu menyediakan besi 4mm dengan kualitas terjamin.
 
 Sebagai tambahan, ada baiknya Anda membandingkan harga dari beberapa pemasok sebelum memutuskan untuk membeli. Dengan begitu, Anda bisa mendapatkan harga yang terbaik tanpa mengorbankan kualitas.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 Untuk konsultasi lebih lanjut, tombol **Telepon** dan **WhatsApp** di bawah halaman ini bisa langsung dipakai untuk menghubungi Kami.

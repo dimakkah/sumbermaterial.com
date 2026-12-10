@@ -1,7 +1,6 @@
 ---
 title: "Cara Menghindari Salah Hitung pada Harga Batu Mangga per Kubik"
 date: "2026-11-29"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -109,11 +108,5 @@ Kami dapat membantu Anda memesan batu mangga dengan ukuran khusus sesuai kebutuh
 ### Apakah Batu Mangga Mudah Retak atau Pecah?
 
 Batu mangga memiliki kekuatan yang cukup tinggi dan tidak mudah retak atau pecah, terutama jika dipasang dengan benar dan dirawat dengan baik. Namun, hindari memberikan beban berlebih pada area yang menggunakan batu mangga.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 Kirim kebutuhan dan lokasi proyek Mitra Sumber Material lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami bantu siapkan penawarannya.

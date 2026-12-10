@@ -1,7 +1,6 @@
 ---
 title: "Harga Batu Kapur per Kubik dan Faktor yang Memengaruhinya"
 date: "2026-11-16"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -46,12 +45,6 @@ Mitra, kenapa harus memilih Kami sebagai supplier batu kapur Anda? Pertama, Kami
 Kedua, Kami menjamin kualitas batu kapur yang Kami jual. Kami hanya bekerja sama dengan produsen terpercaya yang menghasilkan batu kapur berkualitas tinggi dan sesuai standar SNI. Ketiga, Kami melayani pengiriman ke seluruh wilayah Jabodetabek dan sekitarnya. Pesanan Anda akan sampai tepat waktu di lokasi proyek. Keempat, Kami berlokasi strategis di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang. Kelima, Kami menyediakan jasa sewa alat berat jika Anda membutuhkan untuk proses pengangkutan atau pemasangan batu kapur.
 
 Ingat, jangan sampai salah beli batu kapur! Konsultasikan kebutuhan Anda dengan Kami sekarang juga. Hubungi Kami melalui tombol **Telepon** atau **WhatsApp** di bawah halaman ini untuk mendapatkan penawaran terbaik.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 ## Cara Mudah Memesan Batu Kapur di Sumber Material
 

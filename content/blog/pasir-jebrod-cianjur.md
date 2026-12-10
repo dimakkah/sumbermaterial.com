@@ -1,7 +1,7 @@
 ---
 title: "Pasir Jebrod Cianjur dan Hal yang Sering Terlewat"
 date: "2026-09-11"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -55,41 +55,5 @@ Anda bisa menggunakan pasir jebrod Cianjur untuk berbagai aplikasi konstruksi, m
 - **Plesteran & Acian:** Pasir jebrod halus menghasilkan permukaan dinding yang halus dan rata.
 - **Pembuatan Jalan:** Pasir jebrod kasar dapat digunakan sebagai material dasar untuk pembuatan jalan.
 - **Lantai Screed:** Pasir jebrod sedang memberikan kekuatan yang cukup untuk lantai dasar.
-
-## Contoh Menghitung Kebutuhan Pasir Jebrod Cianjur
-
-Menghitung kebutuhan pasir jebrod Cianjur dengan tepat penting untuk menghindari kekurangan atau kelebihan material. Mari kita ambil contoh sederhana pembuatan screed (lantai dasar) untuk sebuah ruangan.
-
-Asumsikan Anda ingin membuat screed di ruangan berukuran 4 meter x 5 meter dengan ketebalan screed sekitar 5 cm (0,05 meter).
-
-**Langkah 1: Hitung Volume Screed**
-
-Volume = Panjang x Lebar x Ketebalan
-Volume = 4 m x 5 m x 0,05 m
-Volume = 1 m³
-
-**Langkah 2: Perkirakan Kebutuhan Pasir**
-
-Umumnya, campuran screed terdiri dari pasir, semen, dan air.  Rasio yang umum digunakan adalah 1:3 (semen:pasir).  Karena kita sudah mengetahui volume total screed (1 m³), kita perlu memperkirakan proporsi pasir di dalamnya.
-
-Jadi, untuk ruangan 4m x 5m dengan screed tebal 5cm, Anda umumnya membutuhkan sekitar 0,75 m³ pasir jebrod Cianjur. Perlu diingat, angka ini adalah perkiraan. Faktor lain seperti kehilangan material saat pengerjaan, kepadatan pasir, dan metode pengukuran juga dapat mempengaruhi jumlah yang dibutuhkan.
-
-## Pertanyaan Seputar Pasir Jebrod Cianjur
-
-### Apakah Pasir Jebrod Cianjur Cocok untuk Plesteran?
-
-Pasir jebrod Cianjur umumnya kurang ideal untuk plesteran dinding karena teksturnya yang kasar dapat menyebabkan hasil plesteran kurang halus. Lebih disarankan menggunakan pasir pasang atau pasir halus lainnya untuk aplikasi plesteran agar mendapatkan permukaan yang rata dan mudah diperhalus.
-
-### Bagaimana Cara Membedakan Pasir Jebrod Cianjur yang Berkualitas?
-
-Pasir jebrod Cianjur yang berkualitas umumnya memiliki warna abu-abu kecoklatan, tekstur kasar dengan butiran yang tidak terlalu bulat, dan relatif bersih dari kotoran organik seperti lumpur atau dedaunan. Saat digenggam, pasir yang baik tidak akan terasa terlalu berdebu.
-
-### Apa Perbedaan Pasir Jebrod Cianjur dengan Pasir Besi?
-
-Perbedaan utama terletak pada komposisi dan teksturnya. Pasir jebrod Cianjur didominasi oleh mineral kuarsa dengan sedikit kandungan lempung, sedangkan pasir besi mengandung kadar besi oksida yang tinggi, memberikan warna kemerahan dan bersifat magnetis. Pasir besi biasanya digunakan untuk campuran beton bertulang dan bukan untuk pekerjaan umum seperti pasir jebrod.
-
-### Apakah Pasir Jebrod Cianjur Perlu Dicuci Sebelum Digunakan?
-
-Sebaiknya lakukan pengecekan visual terhadap pasir sebelum digunakan. Jika terdapat lumpur atau kotoran yang terlihat, pencucian dapat membantu meningkatkan kualitas campuran. Namun, pencucian yang berlebihan dapat menghilangkan kandungan lempung alami yang justru bermanfaat dalam beberapa aplikasi.
 
 Tim Kami siap membantu mewujudkan proyek Mitra Sumber Material — tinggal hubungi lewat tombol **Telepon** atau **WhatsApp** yang tersedia di bawah.

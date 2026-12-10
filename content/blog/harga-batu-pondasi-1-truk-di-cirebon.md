@@ -1,7 +1,6 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Batu Pondasi 1 Truk di Cirebon"
 date: "2026-11-17"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -37,12 +36,6 @@ Kami di Sumber Material menyediakan berbagai jenis batu pondasi untuk memenuhi k
 ![Gambar truk pengangkut batu pondasi](/images/batu/batu-kali-pondasi-23.png)
 
 Sebagai gambaran, untuk proyek rumah tipe 45 di Cirebon, biasanya dibutuhkan sekitar 8-10 truk batu split ukuran 5/20. Kami selalu memastikan kualitas batu yang Kami jual memenuhi standar SNI, sehingga Anda tidak perlu khawatir dengan kekuatannya.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 ## Kenapa Memesan Batu Pondasi dari Sumber Material?
 

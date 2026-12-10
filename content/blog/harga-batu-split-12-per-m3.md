@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Split 1/2 per m3 dan Perhitungan Kebutuhan Proyek"
 date: "2026-10-16"
-lastmod: "2026-12-09"
+lastmod: "2026-10-31"
 categories:
  - "blog"
 type: "product"
@@ -57,11 +57,5 @@ Anda tentu ingin mendapatkan harga batu split 1/2 per m3 yang paling kompetitif,
 3.  **Beli dalam Jumlah Besar:** Biasanya, supplier memberikan diskon untuk pembelian dalam jumlah besar. Jika proyek Anda membutuhkan banyak batu split, pertimbangkan untuk membeli sekaligus.
 4.  **Perhatikan Kualitas:** Jangan hanya fokus pada harga murah. Pastikan batu split yang Anda beli berkualitas baik agar tidak perlu melakukan penggantian atau perbaikan di kemudian hari.
 5.  **Negosiasi Harga:** Jangan ragu untuk menegosiasikan harga dengan supplier, terutama jika Anda membeli dalam jumlah besar.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 Untuk konsultasi lebih lanjut, tombol **Telepon** dan **WhatsApp** di bawah halaman ini bisa langsung dipakai untuk menghubungi Kami.

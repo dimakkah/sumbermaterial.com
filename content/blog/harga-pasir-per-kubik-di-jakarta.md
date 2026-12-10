@@ -1,7 +1,6 @@
 ---
 title: "Hal yang Memengaruhi Harga Pasir per Kubik di Jakarta di Lapangan"
 date: "2026-11-26"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -38,12 +37,6 @@ Kami menyediakan berbagai jenis pasir dengan kualitas terjamin, siap mendukung k
 Untuk volume, Kami melayani pemesanan mulai dari beberapa kubik untuk renovasi rumah, hingga puluhan bahkan ratusan kubik untuk proyek skala besar. Semua material Kami sudah melalui proses sortir dan pengujian kualitas, jadi Anda tidak perlu khawatir dengan kualitasnya.
 
 ![Contoh Truk Pasir di Lokasi Proyek](/images/blog/harga-pasir-pantai-per-kubik.jpg)
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Kenapa Memilih Sumber Material untuk Kebutuhan Pasir Anda?
 

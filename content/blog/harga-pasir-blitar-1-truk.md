@@ -1,7 +1,6 @@
 ---
 title: "Panduan Singkat Membaca Harga Pasir Blitar 1 Truk"
 date: "2026-11-15"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -39,12 +38,6 @@ Untuk pasir Blitar, Kami menawarkan beberapa opsi:
 - **Volume:** Tersedia dalam berbagai volume, termasuk pengiriman per truk dengan muatan standar sekitar 6-8 kubik (tergantung jenis truk).
 
 Selain itu, Kami juga menyediakan jasa urug pasir dan jasa cor beton untuk proyek Anda. Bayangkan, Mitra, semua kebutuhan material dan jasa dalam satu atap!  [tanyakan harga terbaru](https://api.whatsapp.com/send?phone=6285776786091&text=*Halo%20sumbermaterial.com*%20%3A)  Ini akan sangat menghemat waktu dan tenaga Anda.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Kenapa Memesan Pasir Blitar di Sumber Material? Satu Pintu untuk Semua Kebutuhan Proyek Anda
 

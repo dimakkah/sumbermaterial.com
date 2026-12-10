@@ -1,7 +1,6 @@
 ---
 title: "Harga Besi Terkini Berdasarkan Jenis dan Ukurannya"
 date: "2026-12-05"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -85,9 +84,3 @@ Tentu saja! Kami menyediakan layanan pemotongan besi beton sesuai dengan kebutuh
 Mitra Sumber Material, sebelum memutuskan untuk membeli besi, ada beberapa hal yang perlu Anda perhatikan untuk memastikan kualitas material. Pertama, periksa secara visual apakah ada karat atau cacat pada permukaan besi. Kedua, pastikan besi memiliki sertifikasi SNI yang valid. Ketiga, perhatikan diameter dan ukuran besi apakah sesuai dengan spesifikasi yang Anda butuhkan. Keempat, pastikan besi memiliki tekstur yang rata dan tidak ada bagian yang bengkok atau rusak.
 
 Dengan memperhatikan hal-hal tersebut, Anda dapat menghindari kesalahan dalam memilih besi dan memastikan bangunan Anda aman dan kokoh. Kami dari Sumber Material selalu memastikan bahwa semua material yang Kami jual telah melalui proses quality control yang ketat dan memenuhi standar mutu yang berlaku. Kami juga siap memberikan konsultasi gratis untuk membantu Anda memilih besi yang tepat dan memastikan kualitasnya sesuai dengan kebutuhan proyek Anda.
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}

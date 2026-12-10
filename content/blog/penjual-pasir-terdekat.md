@@ -1,7 +1,6 @@
 ---
 title: "Penjual Pasir Terdekat? Cek Dulu Hal Ini"
 date: "2026-11-10"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -38,12 +37,6 @@ Kami menyediakan berbagai jenis pasir untuk memenuhi kebutuhan proyek Anda, anta
 ![Tumpukan pasir di lokasi proyek](/images/blog/penjual-pasir-terdekat.jpg)
 
 Butuh jenis pasir khusus yang tidak tercantum di atas? Jangan ragu untuk menghubungi Kami, Kami akan bantu mencarikan solusi terbaik. Kami juga menyediakan jasa konsultasi gratis untuk membantu Anda memilih jenis pasir yang paling sesuai dengan kebutuhan proyek Anda.
-
-## Daftar Harga Pasir
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Pasir" >}}
 
 ## Keuntungan Memesan Pasir di Sumber Material: Harga Jelas, Kualitas Terjamin
 

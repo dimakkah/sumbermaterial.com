@@ -1,7 +1,6 @@
 ---
 title: "Berapa Harga Batu? Ini Penjelasan Singkatnya"
 date: "2026-11-30"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -39,12 +38,6 @@ Di Sumber Material, Kami menyediakan berbagai jenis batu bangunan dengan kualita
 ![Contoh berbagai jenis batu bangunan](/images/blog/berapa-harga-batu.jpg)
 
 Harga batu tentu saja bervariasi tergantung jenis, ukuran, dan lokasi. Sebagai gambaran, harga batu split ukuran 5/16 di wilayah Jabodetabek di tahun 2026 berkisar antara Rp 300.000 – Rp 450.000 per truk (estimasi, tergantung volume dan jarak pengiriman). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
-
-## Daftar Harga Batu
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Batu" >}}
 
 ## Kenapa Harus Memesan Batu dari Sumber Material?
 

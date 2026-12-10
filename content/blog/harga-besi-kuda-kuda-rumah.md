@@ -1,7 +1,6 @@
 ---
 title: "Pertanyaan Seputar Harga Besi Kuda Kuda Rumah yang Sering Muncul"
 date: "2026-11-03"
-lastmod: "2026-12-09"
 categories:
  - "blog"
 type: "product"
@@ -33,12 +32,6 @@ Sebagai gambaran, mari kita lihat contoh perhitungan sederhana untuk rumah denga
 - **Baja Ringan:** Membutuhkan sekitar 300 kg baja ringan dengan estimasi harga Rp10.000.000 – Rp15.000.000 (harga bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra).
 
 ![Contoh pemasangan kuda-kuda baja ringan](/images/blog/harga-besi-kuda-kuda-rumah.jpg)
-
-## Daftar Harga Besi
-
-Berikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.
-
-{{< table-tables table="Besi" >}}
 
 ## Kenapa Harus Pesan Besi Kuda-Kuda di Sumber Material?
 
