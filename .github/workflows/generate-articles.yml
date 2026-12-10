@@ -85,9 +85,12 @@ jobs:
       #   hanya tahap A (tanpa AI): buang kalimat berisi harga/klaim yang tidak cocok dengan hugo.toml + sisa penanda ARTIKEL_SELESAI.
       #   Tidak menyisipkan tabel dan tidak menambah teks AI (hasilnya terbukti kurang baik).
       # continue-on-error: kegagalan di sini TIDAK menghalangi artikel dipublikasikan. Detail: tools/repair-depth.js
-      - name: Audit & Deepen New Articles
+      # Jaring pengaman (tanpa AI): buang sisa ARTIKEL_SELESAI + FAQ, satu penutup di ujung. Lalu audit harga/klaim.
+      - name: Clean & Audit New Articles
         continue-on-error: true
-        run: node tools/repair-depth.js --apply --new --phase=a
+        run: |
+          node tools/clean-articles.js --apply --new --show=20
+          node tools/repair-depth.js --apply --new --phase=a
 
       - name: Configure Git
         run: |

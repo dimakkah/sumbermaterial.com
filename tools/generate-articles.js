@@ -1207,6 +1207,7 @@ const GREETING_STYLES = PROMPTS.greetingStyles;
 const OPENING_STYLES  = PROMPTS.openingStyles;
 const CLOSING_STYLES  = PROMPTS.closingStyles;
 const ADDRESS_STYLES  = PROMPTS.addressStyles;
+const ArticleClean    = require('./lib/article-clean.js');   // buang FAQ/penanda AI, satu penutup di ujung
 const TitleStyle      = require('./lib/title-style.js');   // gaya/aturan judul + validasi (prompts/title-styles.json)
 
 function pickRandom(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
@@ -1241,11 +1242,13 @@ function parseFillSections(text, existingHeadings) {
   const blocks = t.split(/(?=^##\s)/m);
   const keep = [];
   let dropped = 0;
-  for (const blk of blocks) {
+  for (let blk of blocks) {
     const head = (blk.match(/^##\s+(.+)$/m) || [])[1];
     if (!head) continue;
     const key = head.replace(/\*\*/g, '').trim().toLowerCase().replace(/[:.]+$/, '');
     if (seen.has(key)) { dropped++; continue; }                         // heading kembar dengan yang sudah ada
+    if (ArticleClean.FAQ_HEAD.test(key) || ArticleClean.CLOSING_HEAD.test(key)) { dropped++; continue; }   // FAQ / penutup tidak dipakai
+    blk = ArticleClean.removeFaq(blk).body;                               // FAQ yang terselip sebagai H3 di dalam bagian lain
     // buang paragraf bermasalah; heading/daftar tetap
     const paras = blk.split(/\n{2,}/).filter(p => {
       if (/^#{2,6}\s/.test(p.trim())) return true;
@@ -1262,22 +1265,16 @@ function parseFillSections(text, existingHeadings) {
   return { sections, words: sections.split(/\s+/).filter(Boolean).length, dropped };
 }
 
-// Titik sisip: sebelum heading penutup ("Penutup"/"Kesimpulan"), kalau tidak ada sebelum paragraf CTA terakhir, kalau tidak ada di akhir.
+// Tambahan ditaruh di ujung lalu blok penutup (heading "Cara Mudah Memesan"/CTA) dipindah ke paling akhir -> satu penutup, tidak pernah ada isi setelah penutup.
+// Penanda ARTIKEL_SELESAI di ujung (sisa keluaran AI) dicabut dulu; kalau tidak, ia dianggap "paragraf terakhir" dan tambahan jatuh setelah penutup.
 function insertFillSections(raw, sections) {
   const startAt = raw.indexOf('ARTIKEL_MULAI');
   const head = startAt === -1 ? '' : raw.slice(0, startAt + 'ARTIKEL_MULAI'.length);
   let body = startAt === -1 ? raw : raw.slice(startAt + 'ARTIKEL_MULAI'.length);
-  body = body.replace(/\s+$/, '');
-  const closingHeading = [...body.matchAll(/^##\s+(.+)$/gm)].filter(m => /^(penutup|kesimpulan|ringkasan|akhir kata|kata penutup)/i.test(m[1].replace(/\*\*/g, '').trim())).pop();
-  if (closingHeading) {
-    return head + body.slice(0, closingHeading.index).replace(/\s+$/, '') + '\n\n' + sections + '\n\n' + body.slice(closingHeading.index) + '\n';
-  }
-  const idx = body.lastIndexOf('\n\n');
-  const last = idx === -1 ? body : body.slice(idx + 2);
-  if (idx !== -1 && /hubungi|whatsapp|telepon|kontak|penawaran/i.test(last) && !/^#/.test(last.trim())) {
-    return head + body.slice(0, idx) + '\n\n' + sections + '\n\n' + last + '\n';
-  }
-  return head + body + '\n\n' + sections + '\n';
+  body = ArticleClean.stripMarkers(body).replace(/\s+$/, '');
+  const merged = body + '\n\n' + sections.replace(/\s+$/, '');
+  const r = ArticleClean.relocateClosing(merged);
+  return head + '\n' + (r.moved && !r.droppedExtras ? r.body : merged).replace(/^\s+/, '') + '\n';
 }
 
 function buildFillPrompt(keyword, words, headings) {
@@ -1286,9 +1283,9 @@ function buildFillPrompt(keyword, words, headings) {
 
 Heading yang SUDAH ada (jangan diulang atau dibahas ulang): ${headings.map(h => `"${h}"`).join(', ') || '(tidak ada)'}.
 
-Isi harus konkret dan berguna bagi calon pembeli "${keyword}", bukan pengulangan atau basa-basi. Pilih yang paling relevan: contoh perhitungan kebutuhan dengan angka teknis (bukan harga), perbandingan antar-pilihan, kesalahan umum saat memilih/memesan, pertanyaan yang sering diajukan pembeli (satu H2 berisi 3–4 H3 tanya-jawab singkat), atau langkah memesan yang lebih rinci. Gaya bahasa, sapaan, dan nada sama dengan artikel di atas.
+Isi harus konkret dan berguna bagi calon pembeli "${keyword}", bukan pengulangan atau basa-basi. Pilih yang paling relevan: contoh perhitungan kebutuhan dengan angka teknis (bukan harga), perbandingan antar-pilihan, kesalahan umum saat memilih/memesan, atau langkah memesan yang lebih rinci. Gaya bahasa, sapaan, dan nada sama dengan artikel di atas.
 
-JANGAN tulis: salam/pembuka/penutup/ajakan menghubungi, token [[LINK...]] atau [[KONTAK...]], tabel, gambar, URL, nomor telepon, harga (Rp), diskon, garansi, persentase, tahun, atau klaim toko baru. Keluarkan HANYA teks Markdown bagian tambahan (mulai langsung dari baris "## ..."), tanpa kata pengantar.`;
+JANGAN tulis: FAQ / tanya-jawab / bagian "Pertanyaan ..." (judul bagian berupa pernyataan, bukan pertanyaan), salam/pembuka/penutup/ajakan menghubungi, token [[LINK...]] atau [[KONTAK...]], tabel, gambar, URL, nomor telepon, harga (Rp), diskon, garansi, persentase, tahun, atau klaim toko baru. Keluarkan HANYA teks Markdown bagian tambahan (mulai langsung dari baris "## ..."), tanpa kata pengantar.`;
 }
 
 async function completeToTarget(keyword, result) {
@@ -1564,6 +1561,7 @@ function parseAndSave(raw, keyword, slug, imagePath, greeting, relatedCandidates
 
   if (!body.trim()) body = raw;
   body = stripTrailingMarkers(body);
+  body = ArticleClean.cleanBody(body).body;                 // jaring pengaman: tanpa FAQ/penanda AI, satu penutup di ujung
   body = ensureBrandOpening(body, title, greeting);
 
   body = body.replace(/IMAGE_PLACEHOLDER/g, imagePath);
