@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Bantarjati Bogor"
 date: "2022-09-21"
-lastmod: "2026-12-06"
+lastmod: "2026-12-10"
 categories: 
   - "baja-ringan"
 type: "service"
@@ -58,7 +58,7 @@ Perhitungan luas datar yakni ( overstack + Panjang ) x ( lebar + overstack ) kar
 
 ### Menentukan Luas miring
 
-Penentuan luas miring untuk perhitungannya yakni Luas miring = Luas datar / Cosinus dg kemiringan atap. Perhitungannya 181.44/0.8666 menciptakan 209.52 meter. Jadi utk luas kemiringan pada rangka atap baja ringan ini adalah 209.52 m2.
+Penentuan luas miring untuk perhitungannya yakni Luas miring = Luas datar / Cosinus dg kemiringan atap. Perhitungannya 181.44/0.8666 menciptakan 209.52 meter. Jadi utk luas kemiringan pada rangka atap baja ringan ini adalah 209.52 m2. Selain di sini, Kami juga melayani [atap baja ringan di Cibadak](/baja-ringan/harga-pasang-atap-baja-ringan-di-cibadak-bogor/).
 
 Dengan seperti itu anda dapat menentukan jumlah dan volume baja ringan untuk pemesangan, tetapi apabila terlihat sulit untuk dilaksanakan.
 
