@@ -3568,5 +3568,26 @@
     "matchedTitle": "Hal yang Perlu Dipastikan pada Material Terdekat dari Lokasi Saya",
     "taggedAt": "2026-12-10T00:52:26.336Z",
     "algoVersion": 2
+  },
+  "1 bata harga berapa": {
+    "reason": "similar to existing article",
+    "matchedFile": "1-bata-berapa-harganya.md",
+    "matchedTitle": "1 Bata Berapa Harganya? Penjelasan yang Mudah Dipahami",
+    "taggedAt": "2026-12-10T21:42:09.339Z",
+    "algoVersion": 2
+  },
+  "harga batako per biji": {
+    "reason": "similar to existing article",
+    "matchedFile": "berapa-harga-batako-per-biji.md",
+    "matchedTitle": "Berapa Harga Batako per Biji? Penjelasan dan Contohnya",
+    "taggedAt": "2026-12-10T21:42:09.378Z",
+    "algoVersion": 2
+  },
+  "pasir pasang cimalaka": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-pasir-cimalaka-1-truk.md",
+    "matchedTitle": "Harga Pasir Cimalaka 1 Truk, Apa yang Sudah dan Belum Termasuk?",
+    "taggedAt": "2026-12-10T21:42:09.419Z",
+    "algoVersion": 2
   }
 }
