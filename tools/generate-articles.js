@@ -1207,6 +1207,7 @@ const GREETING_STYLES = PROMPTS.greetingStyles;
 const OPENING_STYLES  = PROMPTS.openingStyles;
 const CLOSING_STYLES  = PROMPTS.closingStyles;
 const ADDRESS_STYLES  = PROMPTS.addressStyles;
+const PriceTable      = require('./lib/price-table.js');     // tabel harga resmi (hugo.toml), aturan ketat
 const ArticleClean    = require('./lib/article-clean.js');   // buang FAQ/penanda AI, satu penutup di ujung
 const TitleStyle      = require('./lib/title-style.js');   // gaya/aturan judul + validasi (prompts/title-styles.json)
 
@@ -1619,11 +1620,16 @@ function parseAndSave(raw, keyword, slug, imagePath, greeting, relatedCandidates
     (linkResult.dropped ? ` (${linkResult.dropped} invalid AI link(s) demoted to plain text)` : '') +
     (brokenResult.removed.length ? ` | ${brokenResult.removed.length} broken link(s) demoted` : ''));
 
-  // NOTE: the {{< table-tables table="..." >}} shortcode is INTENTIONALLY NOT auto-inserted
-  // here. Some article categories already have their own hand-written HTML price table
-  // embedded in the body — auto-inserting would duplicate it. Shortcode insertion is done
-  // manually per category after articles are published (see README-PENERAPAN.md, section
-  // "Cara menyisipkan shortcode tabel harga secara manual").
+  // Tabel harga resmi ({{< table-tables table="..." >}}, data dari hugo.toml) disisipkan OTOMATIS hanya bila aturan ketat di
+  // lib/price-table.js terpenuhi: sudah ada heading "Harga ...", keyword cocok SATU kategori produk, bukan wilayah di luar area layanan,
+  // dan belum ada tabel harga lain (jadi tidak pernah dobel dengan tabel HTML tulisan tangan). Matikan dengan PRICE_TABLE=0.
+  if (process.env.PRICE_TABLE !== '0') {
+    try {
+      const pt = PriceTable.injectPriceTable(body, keyword, title);
+      if (pt.injected) { body = pt.body; console.log(`   📊 Tabel harga resmi disisipkan (kategori ${pt.category})`); }
+      else console.log(`   📊 Tabel harga resmi tidak disisipkan: ${pt.reason}`);
+    } catch (e) { console.log(`   ⚠️  Penyisipan tabel harga dilewati (${e.message})`); }
+  }
 
   // Rapikan struktur Markdown (baris kosong antar-blok, level heading, daftar, ** tak berpasangan, dll.)
   const lintResult = MdLint.fixMarkdown(body);

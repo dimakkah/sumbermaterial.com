@@ -30,7 +30,8 @@ const fs = require('fs');
 const path = require('path');
 const A = require('./audit-depth.js');
 const MdLint = require('./lib/md-lint.js');
-const AC = require('./lib/article-clean.js');   // FAQ/penanda AI/penutup ganda
+const AC = require('./lib/article-clean.js');
+const PriceTable = require('./lib/price-table.js');   // FAQ/penanda AI/penutup ganda
 
 const ARGS = process.argv.slice(2);
 const arg = (n, d) => { const a = ARGS.find(x => x.startsWith(`--${n}=`)); return a ? a.slice(n.length + 3) : d; };
@@ -145,25 +146,9 @@ function insertBlock(body, block) {
 }
 
 function addPriceTable(body, keyword, title) {
-  if (!USE_TABLES || !REF || /\{\{<\s*table-tables/.test(body) || /<table[\s>]/i.test(body)) return null;
-  if (!/^\s*(harga|biaya|tarif|jual|toko|agen|pabrik|supplier|distributor)\b/i.test(keyword)) return null;   // hanya keyword yang JELAS berintensi harga/beli
-  const matches = A.matchProducts(keyword, title);
-  if (!matches.length) return null;
-  const cat = matches[0].category;
-  const shortcode = `{{< table-tables table="${cat}" >}}`;
-  // sudah ada heading harga? taruh tabel setelah paragraf pertama bagian itu; kalau tidak, buat bagian baru
-  const hm = [...body.matchAll(H2_RE)].find(m => /^(daftar )?(harga|biaya|tarif)\b/i.test(m[1].replace(/\*\*/g, '').trim()));
-  if (hm) {
-    const afterHead = hm.index + hm[0].length;
-    const next = body.indexOf('\n## ', afterHead);
-    const secEnd = next === -1 ? body.length : next;
-    const paraEnd = body.indexOf('\n\n', body.indexOf('\n\n', afterHead) + 2);          // akhir paragraf pertama setelah heading
-    const at = paraEnd === -1 || paraEnd > secEnd ? secEnd : paraEnd;
-    return { body: body.slice(0, at).replace(/\s+$/, '') + '\n\n' + shortcode + '\n\n' + body.slice(at).replace(/^\s+/, ''), category: cat };
-  }
-  const block = `## Daftar Harga ${cat}\n\nBerikut harga acuan dari Kami. Harga final menyesuaikan volume pesanan, jenis material, dan lokasi pengiriman proyek Mitra.\n\n${shortcode}`;
-  const nb = insertBlock(body, block);
-  return nb ? { body: nb, category: cat } : null;
+  if (!USE_TABLES || !REF) return null;
+  const r = PriceTable.injectPriceTable(body, keyword, title);          // aturan ketat: lihat lib/price-table.js
+  return r.injected ? { body: r.body, category: r.category } : null;
 }
 
 // ─── TAHAP B: bagian tambahan oleh AI ──────────────────────────────────────────

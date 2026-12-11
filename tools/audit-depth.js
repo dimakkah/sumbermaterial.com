@@ -341,4 +341,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { createAuditor, walk, splitFm, fmField, matchProducts, checkClaims, TARGET_UNIQUE, REF, norm };
+module.exports = { createAuditor, walk, splitFm, fmField, matchProducts, checkClaims, TARGET_UNIQUE, REF, norm, OUTSIDE_AREAS };
