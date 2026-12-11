@@ -1,7 +1,7 @@
 ---
 title: "Mengenal Jenis dan Ukuran Nama Lain Batu Split"
 date: "2026-09-19"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -51,6 +51,28 @@ Ukuran batu split sangat memengaruhi kegunaannya. Secara umum, ada beberapa ukur
 Harga batu split sendiri bervariasi tergantung ukuran, lokasi, dan penjual. Sebagai gambaran, harga batu split ukuran 5/20 mm di wilayah Jabodetabek berkisar antara Rp 180.000 – Rp 250.000 per ton (estimasi 2026). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Memilih Batu Split yang Tepat untuk Proyek Anda
+
+## Memperluas Pemahaman Ukuran dan Kegunaan Batu Split
+
+Ukuran batu split sangat memengaruhi performanya dalam aplikasi konstruksi, dan pemahaman ini krusial saat Anda memilih material yang tepat. Secara umum, ukuran batu split dikategorikan berdasarkan lolosan ayakan, yang berarti persentase berat material yang lolos melalui lubang ayakan dengan ukuran tertentu. Ukuran yang umum ditemui adalah batu split 0-5 mm, 5-15 mm, 15-30 mm, dan 30-50 mm. Batu split dengan ukuran 0-5 mm sering disebut *dust* atau pasir urug, biasanya digunakan sebagai lapisan dasar atau pengisi celah pada pekerjaan paving block.
+
+Sedangkan batu split 5-15 mm adalah ukuran yang paling serbaguna, umumnya dipakai untuk campuran beton, lantai kerja, atau sebagai lapisan pondasi jalan. Ukuran 15-30 mm dan 30-50 mm lebih sering digunakan untuk lapisan dasar jalan, drainase, atau sebagai material untuk *base course*. Berat jenis batu split bervariasi tergantung jenis batuan, tetapi umumnya berada di kisaran 2.6 hingga 2.8 ton per meter kubik, sehingga perhitungan kebutuhan volume yang akurat sangat penting. Kebutuhan volume per meter persegi juga bervariasi, tergantung ketebalan lapisan yang diinginkan; misalnya, lapisan *base course* setebal 10 cm umumnya membutuhkan sekitar 0.1 meter kubik batu split per meter persegi.
+
+### Memahami Pengaruh Bentuk dan Kekerasan Batu Split
+
+Selain ukuran, bentuk dan kekerasan batu split juga berperan penting dalam menentukan kualitasnya. Batu split dengan bentuk kubus atau mendekati kubus umumnya lebih baik karena memiliki interlocking yang lebih kuat, menghasilkan struktur yang lebih stabil. Kekerasan batu split diukur dengan uji Los Angeles Abrasion, yang mengukur persentase kehilangan berat material setelah mengalami abrasi. Semakin rendah persentase kehilangan berat, semakin keras batu split tersebut. Batu split yang keras lebih tahan terhadap pemecahan dan abrasi, sehingga lebih cocok untuk aplikasi yang membutuhkan daya tahan tinggi seperti jalan raya atau lapangan parkir.
+
+## Pertimbangan Penting dalam Memilih Batu Split yang Tepat
+
+Memilih batu split yang tepat memerlukan pertimbangan matang terhadap beberapa faktor, termasuk jenis proyek, anggaran, dan ketersediaan material. Untuk proyek beton, pertimbangkan jenis semen yang digunakan dan pastikan batu split memiliki gradasi yang sesuai untuk menghasilkan campuran yang optimal. Untuk proyek jalan, perhatikan lalu lintas yang akan melewati jalan tersebut; jalan dengan lalu lintas tinggi membutuhkan batu split yang lebih keras dan tahan abrasi.
+
+### Menghindari Kesalahan Umum dalam Pemilihan Batu Split
+
+Kesalahan umum yang sering terjadi adalah memilih batu split dengan ukuran yang tidak sesuai dengan kebutuhan proyek. Misalnya, menggunakan batu split berukuran terlalu besar untuk pekerjaan paving block dapat menyebabkan kesulitan dalam pemadatan dan hasil akhir yang tidak rata. Kesalahan lain adalah mengabaikan kandungan lumpur atau tanah liat dalam batu split, karena dapat mengurangi kekuatan dan daya tahan campuran beton. Pastikan untuk selalu memeriksa visual kondisi material sebelum memesan.
+
+### Perbandingan Pilihan: Batu Split dengan Agregat Lain
+
+Batu split sering dibandingkan dengan agregat lain seperti kerikil atau pasir. Kerikil umumnya memiliki bentuk yang lebih bulat dan permukaan yang lebih halus dibandingkan batu split, sehingga kurang cocok untuk aplikasi yang membutuhkan interlocking yang kuat. Pasir, di sisi lain, digunakan sebagai pengisi celah dan pengikat dalam campuran beton, tetapi tidak memiliki kekuatan struktural yang sama dengan batu split. Setiap material memiliki kelebihan dan kekurangan masing-masing, dan pemilihan yang tepat tergantung pada kebutuhan spesifik proyek Anda. Memahami perbedaan ini akan membantu Anda membuat keputusan yang lebih tepat.
 
 Anda, sebagai pelaku konstruksi, perlu mempertimbangkan beberapa hal sebelum membeli batu split. Pertama, tentukan ukuran yang sesuai dengan kebutuhan proyek Anda. Kedua, pastikan kualitas batu split memenuhi standar SNI. Ketiga, bandingkan harga dari beberapa supplier untuk mendapatkan penawaran terbaik.
 

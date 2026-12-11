@@ -1,7 +1,7 @@
 ---
 title: "Urugan Base Course untuk Pemula yang Baru Membangun"
 date: "2026-09-28"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -62,6 +62,14 @@ Berikut tabel perbandingan singkat:
 ### Tips Memilih Urugan Base Course yang Tepat
 
 Memilih urugan *base course* yang tepat sangat penting untuk keberhasilan proyek Anda. Berikut beberapa tips yang bisa Anda ikuti:
+
+## Memahami Ukuran Agregat dan Distribusi Ukuran
+
+*Base course* umumnya terdiri dari agregat batu pecah dengan ukuran yang bervariasi. Ukuran agregat ini sangat memengaruhi kekuatan dan stabilitas lapisan *base course*. Ukuran yang umum digunakan berkisar antara 20-40 mm, namun kadang ditemukan juga variasi lain seperti 15-30 mm. Distribusi ukuran agregat juga penting; campuran yang ideal memiliki proporsi yang seimbang antara agregat kasar, menengah, dan halus. Distribusi yang baik memastikan partikel-partikel saling mengunci dengan kuat, meningkatkan kepadatan dan daya dukung lapisan *base course*.
+
+## Persiapan Sebelum Memesan Urugan Base Course
+
+Sebelum memesan *base course*, pastikan Anda telah melakukan persiapan lahan yang memadai. Lahan harus dibersihkan dari vegetasi, akar pohon, dan material organik lainnya yang dapat mengganggu proses pemadatan. Permukaan tanah juga perlu diratakan dan dipadatkan sebelum *base course* diaplikasikan. Pertimbangkan juga sistem drainase yang baik untuk mencegah genangan air yang dapat melemahkan struktur *base course* dan lapisan di atasnya. Memastikan persiapan yang matang akan meningkatkan efisiensi pekerjaan dan kualitas hasil akhir.
 
 - **Lakukan uji laboratorium:** Uji CBR dan gradasi material untuk memastikan kualitasnya sesuai dengan standar.
 - **Perhatikan kondisi tanah dasar:** Jika tanah dasarnya lunak, pilih material dengan kekuatan CBR yang lebih tinggi.

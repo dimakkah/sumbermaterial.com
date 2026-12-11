@@ -1,7 +1,7 @@
 ---
 title: "Pasir Cimalaka Sumedang dan Cara Menghitung Kebutuhannya"
 date: "2026-09-13"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -61,5 +61,17 @@ Sekarang Anda sudah tahu keunggulan pasir cimalaka, bagaimana cara memilih yang 
 - **Periksa Kandungan Lumpur:** Ambil contoh pasir dan rendam dalam air bersih. Jika air menjadi sangat keruh, berarti kandungan lumpurnya tinggi dan kualitas pasir kurang baik.
 - **Pastikan Kekerasan:** Coba remas pasir dengan tangan. Jika pasir mudah hancur, berarti kekerasannya kurang baik.
 - **Beli dari Supplier Terpercaya:** Pilihlah supplier yang memiliki reputasi baik dan dapat menjamin kualitas pasirnya. Kami di Sumber Material siap menjadi mitra terpercaya Anda dalam menyediakan pasir cimalaka berkualitas tinggi.
+
+## Memahami Ukuran dan Gradasi Pasir Cimalaka Sumedang
+
+Pasir Cimalaka umumnya memiliki gradasi yang cukup merata, dengan kandungan lumpur yang relatif rendah. Ukuran butiran pasir ini bervariasi, namun umumnya berada di antara 0,05 mm hingga 2 mm. Distribusi ukuran ini penting karena mempengaruhi kemampuan pasir untuk mengisi ruang kosong dalam campuran beton atau screed, dan berdampak pada kekuatan serta daya tahan hasil akhir. Perlu diingat bahwa variasi ukuran ini dapat terjadi tergantung pada lokasi sumber dan proses pengambilan pasir di Sumedang, sehingga penting untuk memeriksa secara visual sebelum penggunaan.
+
+## Peran Pasir Cimalaka dalam Campuran Mortar dan Screed
+
+Selain untuk beton, pasir Cimalaka sering digunakan dalam pembuatan mortar untuk pemasangan bata atau keramik, serta untuk screed sebagai lapisan dasar sebelum pemasangan lantai. Untuk aplikasi mortar, umumnya perbandingan pasir terhadap semen adalah sekitar 3:1 hingga 4:1, tergantung pada jenis semen dan kebutuhan kekuatan mortar. Penggunaan pasir Cimalaka dalam screed akan menghasilkan lapisan yang lebih kuat dan lebih tahan retak dibandingkan dengan jenis pasir lain yang mengandung lebih banyak lumpur. Kebutuhan pasir untuk screed umumnya sekitar 1,5 hingga 2 meter kubik per 100 meter persegi, dengan ketebalan screed sekitar 3-5 cm.
+
+## Membedakan Pasir Cimalaka dengan Jenis Pasir Bangunan Lainnya
+
+Meskipun terlihat serupa, ada perbedaan penting antara pasir Cimalaka dengan pasir sungai atau pasir urug. Pasir sungai umumnya memiliki butiran yang lebih halus dan cenderung mengandung lebih banyak lumpur, sehingga kurang ideal untuk konstruksi yang membutuhkan kekuatan tinggi. Sementara itu, pasir urug biasanya mengandung banyak kotoran organik dan pecahan batu yang dapat menurunkan kualitas campuran. Pasir Cimalaka, karena berasal dari sumber batuan vulkanik, umumnya memiliki warna abu-abu kecoklatan dan tekstur yang lebih kasar, yang membuatnya lebih stabil dan tahan terhadap perubahan cuaca.
 
 Apabila ada pertanyaan lain seputar topik ini, tombol **Telepon** dan **WhatsApp** di bawah halaman ini siap Kami jawab.

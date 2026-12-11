@@ -1,7 +1,7 @@
 ---
 title: "Cara Membaca Harga Besi 10 di Bali agar Anggaran Tidak Meleset"
 date: "2026-10-21"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -38,6 +38,14 @@ Perbedaan utama terletak pada kekuatan dan daya rekatnya. Besi ulir lebih disara
 ## Tips Cerdas Membeli Besi 10 di Bali dengan Harga Terbaik
 
 Mendapatkan harga besi 10 yang terbaik di Bali memerlukan strategi yang tepat. Berikut beberapa tips yang bisa Anda terapkan:
+
+## Contoh Menghitung Kebutuhan Besi 10 untuk Pekerjaan Rumah Sederhana
+
+Memperkirakan kebutuhan besi 10 dengan tepat sangat penting untuk mengontrol anggaran proyek Anda di Bali. Mari kita ambil contoh perhitungan untuk membuat pondasi rumah sederhana berukuran 6m x 8m dengan tinggi sekitar 40 cm. Umumnya, untuk pondasi dengan dimensi tersebut, kita membutuhkan besi 10 sebagai tulangan utama dan besi 8 sebagai sengkang. Asumsikan jarak antar tulangan utama adalah 20 cm, dan jarak antar sengkang adalah 20 cm.
+
+## Memilih Ukuran dan Spesifikasi Besi 10 yang Tepat
+
+Besi 10 memiliki diameter 10 mm, dan umumnya tersedia dalam panjang standar 10 meter atau 12 meter. Memahami standar besi yang umum digunakan di Bali penting untuk memastikan kekuatan dan kualitas bangunan Anda. Besi beton yang banyak digunakan di Indonesia umumnya mengikuti standar SNI (Standar Nasional Indonesia). Pastikan besi 10 yang Anda beli memiliki sertifikasi SNI untuk menjamin kualitas dan kekuatan baja yang memenuhi persyaratan konstruksi.
 
 1.  **Bandingkan Harga:** Jangan terpaku pada satu penjual. Bandingkan harga dari beberapa supplier besi di Bali untuk mendapatkan penawaran terbaik.
 2.  **Beli dalam Jumlah Besar:** Jika memungkinkan, belilah besi 10 dalam jumlah besar untuk mendapatkan diskon khusus dari penjual.

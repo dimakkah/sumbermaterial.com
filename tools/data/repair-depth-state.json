@@ -1,9 +1,9 @@
 {
  "content/blog/harga-urugan-pasir-bawah-pondasi-per-m3.md": {
-  "tries": 1,
-  "lastScore": 46.6,
+  "tries": 2,
+  "lastScore": 64.5,
   "at": "2026-12-11",
-  "improved": 64.5
+  "improved": 68.4
  },
  "content/blog/jasa-bangun-rumah-kalisari.md": {
   "tries": 1,
@@ -12,21 +12,615 @@
   "improved": 78.6
  },
  "content/blog/toko-bangunan-cisauk.md": {
-  "tries": 1,
-  "lastScore": 50.7,
+  "tries": 2,
+  "lastScore": 62.6,
   "at": "2026-12-11",
-  "improved": 62.6
+  "improved": 82.3
  },
  "content/blog/toko-bangunan-pademangan.md": {
-  "tries": 1,
-  "lastScore": 51.1,
+  "tries": 2,
+  "lastScore": 69.2,
   "at": "2026-12-11",
-  "improved": 69.2
+  "improved": 75.2
  },
  "content/blog/harga-pasir-pantai-per-kubik.md": {
-  "tries": 1,
-  "lastScore": 51.5,
+  "tries": 2,
+  "lastScore": 63.7,
   "at": "2026-12-11",
-  "improved": 63.7
+  "improved": 87.9
+ },
+ "content/blog/material-bangunan-terdekat.md": {
+  "tries": 1,
+  "lastScore": 52,
+  "at": "2026-12-11",
+  "improved": 73.3
+ },
+ "content/blog/toko-bangunan-tigaraksa.md": {
+  "tries": 1,
+  "lastScore": 52.7,
+  "at": "2026-12-11",
+  "improved": 83.2
+ },
+ "content/blog/pasir-cimangkok-sukabumi.md": {
+  "tries": 1,
+  "lastScore": 53,
+  "at": "2026-12-11",
+  "improved": 80.9
+ },
+ "content/blog/pangkalan-pasir-terdekat.md": {
+  "tries": 1,
+  "lastScore": 53.2,
+  "at": "2026-12-11",
+  "improved": 75.5
+ },
+ "content/blog/sumber-baja-sukabumi.md": {
+  "tries": 1,
+  "lastScore": 53.3,
+  "at": "2026-12-11"
+ },
+ "content/blog/jasa-bangun-rumah-ciracas.md": {
+  "tries": 1,
+  "lastScore": 53.8,
+  "at": "2026-12-11",
+  "improved": 75.1
+ },
+ "content/blog/harga-besi-satu-batang.md": {
+  "tries": 1,
+  "lastScore": 54,
+  "at": "2026-12-11",
+  "improved": 82.6
+ },
+ "content/blog/harga-pasir-1-truk-di-cirebon.md": {
+  "tries": 1,
+  "lastScore": 54.2,
+  "at": "2026-12-11",
+  "improved": 87.5
+ },
+ "content/blog/tanah-urugan-terdekat.md": {
+  "tries": 1,
+  "lastScore": 54.8,
+  "at": "2026-12-11",
+  "improved": 66.3
+ },
+ "content/blog/harga-batu-besar.md": {
+  "tries": 1,
+  "lastScore": 54.9,
+  "at": "2026-12-11",
+  "improved": 69.7
+ },
+ "content/blog/harga-bata-merah-di-jakarta.md": {
+  "tries": 1,
+  "lastScore": 55,
+  "at": "2026-12-11",
+  "improved": 96.5
+ },
+ "content/blog/jasa-las-pagar-per-meter.md": {
+  "tries": 1,
+  "lastScore": 55.2,
+  "at": "2026-12-11",
+  "improved": 83.3
+ },
+ "content/blog/toko-material-sunter.md": {
+  "tries": 1,
+  "lastScore": 55.2,
+  "at": "2026-12-11",
+  "improved": 83.6
+ },
+ "content/blog/bengkel-las-terdekat.md": {
+  "tries": 1,
+  "lastScore": 55.4,
+  "at": "2026-12-11"
+ },
+ "content/blog/harga-pasir-1-truk-di-lampung.md": {
+  "tries": 1,
+  "lastScore": 55.4,
+  "at": "2026-12-11",
+  "improved": 87.5
+ },
+ "content/blog/tempat-las-terdekat.md": {
+  "tries": 1,
+  "lastScore": 55.6,
+  "at": "2026-12-11",
+  "improved": 70.9
+ },
+ "content/blog/harga-pasir-1-truk-di-kuningan-jawa-barat.md": {
+  "tries": 1,
+  "lastScore": 55.9,
+  "at": "2026-12-11",
+  "improved": 81.4
+ },
+ "content/blog/harga-pasir-pasang-per-m3-jakarta.md": {
+  "tries": 1,
+  "lastScore": 56.2,
+  "at": "2026-12-11",
+  "improved": 86.5
+ },
+ "content/blog/baja-ringan-sukabumi.md": {
+  "tries": 1,
+  "lastScore": 56.3,
+  "at": "2026-12-11",
+  "improved": 68.9
+ },
+ "content/blog/harga-besi-10-di-bali.md": {
+  "tries": 1,
+  "lastScore": 56.3,
+  "at": "2026-12-11",
+  "improved": 74.3
+ },
+ "content/blog/toko-pasir-terdekat.md": {
+  "tries": 1,
+  "lastScore": 56.6,
+  "at": "2026-12-11",
+  "improved": 61.4
+ },
+ "content/blog/harga-bangunan-per-meter-di-bekasi.md": {
+  "tries": 1,
+  "lastScore": 56.8,
+  "at": "2026-12-11",
+  "improved": 74.9
+ },
+ "content/blog/harga-bangunan-per-meter-di-depok.md": {
+  "tries": 1,
+  "lastScore": 57,
+  "at": "2026-12-11",
+  "improved": 82.5
+ },
+ "content/blog/contoh-batu-beskos.md": {
+  "tries": 1,
+  "lastScore": 57.1,
+  "at": "2026-12-11",
+  "improved": 75.7
+ },
+ "content/blog/pasir-jebrod-cianjur.md": {
+  "tries": 1,
+  "lastScore": 57.3,
+  "at": "2026-12-11",
+  "improved": 73.6
+ },
+ "content/blog/harga-pasir-sumedang-1-truk.md": {
+  "tries": 1,
+  "lastScore": 57.4,
+  "at": "2026-12-11",
+  "improved": 81.8
+ },
+ "content/blog/tukang-pagar-terdekat.md": {
+  "tries": 1,
+  "lastScore": 57.5,
+  "at": "2026-12-11",
+  "improved": 72.8
+ },
+ "content/blog/jual-pasir-tangerang.md": {
+  "tries": 1,
+  "lastScore": 57.7,
+  "at": "2026-12-11",
+  "improved": 75.8
+ },
+ "content/blog/pasir-bangka-coklat.md": {
+  "tries": 1,
+  "lastScore": 57.7,
+  "at": "2026-12-11",
+  "improved": 90
+ },
+ "content/blog/harga-batu-gunung-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 57.9,
+  "at": "2026-12-11",
+  "improved": 76.1
+ },
+ "content/blog/harga-batu-padas-1-kubik.md": {
+  "tries": 1,
+  "lastScore": 58.2,
+  "at": "2026-12-11",
+  "improved": 74.9
+ },
+ "content/blog/jasa-kanopi-serang.md": {
+  "tries": 1,
+  "lastScore": 58.3,
+  "at": "2026-12-11",
+  "improved": 93.1
+ },
+ "content/blog/las-besi-terdekat.md": {
+  "tries": 1,
+  "lastScore": 58.6,
+  "at": "2026-12-11",
+  "improved": 81.5
+ },
+ "content/blog/tanah-urug-terdekat.md": {
+  "tries": 1,
+  "lastScore": 59,
+  "at": "2026-12-11",
+  "improved": 73.9
+ },
+ "content/blog/harga-batu-pondasi-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 59.2,
+  "at": "2026-12-11",
+  "improved": 90.9
+ },
+ "content/blog/toko-material-terdekat.md": {
+  "tries": 1,
+  "lastScore": 60,
+  "at": "2026-12-11",
+  "improved": 95
+ },
+ "content/blog/pasir-cimalaka-sumedang.md": {
+  "tries": 1,
+  "lastScore": 60.1,
+  "at": "2026-12-11",
+  "improved": 81.4
+ },
+ "content/blog/harga-cor-k300-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 60.2,
+  "at": "2026-12-11",
+  "improved": 75.5
+ },
+ "content/blog/harga-split-23-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 60.2,
+  "at": "2026-12-11"
+ },
+ "content/blog/jasa-pengaspalan-rangkasbitung.md": {
+  "tries": 1,
+  "lastScore": 60.2,
+  "at": "2026-12-11"
+ },
+ "content/blog/jual-pasir-hitam-terdekat.md": {
+  "tries": 1,
+  "lastScore": 60.2,
+  "at": "2026-12-11",
+  "improved": 75.1
+ },
+ "content/blog/harga-besi-batangan.md": {
+  "tries": 1,
+  "lastScore": 60.6,
+  "at": "2026-12-11",
+  "improved": 84.4
+ },
+ "content/blog/harga-pasir-1-engkel-di-bogor.md": {
+  "tries": 1,
+  "lastScore": 60.7,
+  "at": "2026-12-11",
+  "improved": 72.4
+ },
+ "content/blog/harga-sirtu-per-m3.md": {
+  "tries": 1,
+  "lastScore": 60.9,
+  "at": "2026-12-11",
+  "improved": 69.4
+ },
+ "content/blog/harga-besi-6-di-bali.md": {
+  "tries": 1,
+  "lastScore": 61.2,
+  "at": "2026-12-11"
+ },
+ "content/blog/harga-pasir-urug-per-m3.md": {
+  "tries": 1,
+  "lastScore": 61.8,
+  "at": "2026-12-11",
+  "improved": 80.7
+ },
+ "content/blog/harga-bangunan-per-meter-di-bogor.md": {
+  "tries": 1,
+  "lastScore": 61.9,
+  "at": "2026-12-11",
+  "improved": 92
+ },
+ "content/blog/harga-besi-4mm-per-batang.md": {
+  "tries": 1,
+  "lastScore": 62.1,
+  "at": "2026-12-11",
+  "improved": 84.2
+ },
+ "content/blog/jasa-bangun-rumah-cipete-selatan.md": {
+  "tries": 1,
+  "lastScore": 62.1,
+  "at": "2026-12-11",
+  "improved": 77
+ },
+ "content/blog/nama-lain-batu-split.md": {
+  "tries": 1,
+  "lastScore": 62.1,
+  "at": "2026-12-11",
+  "improved": 93.4
+ },
+ "content/blog/cimangkok-daerah-mana.md": {
+  "tries": 1,
+  "lastScore": 62.2,
+  "at": "2026-12-11",
+  "improved": 85.6
+ },
+ "content/blog/harga-kusen-aluminium-bogor.md": {
+  "tries": 1,
+  "lastScore": 62.3,
+  "at": "2026-12-11",
+  "improved": 95.2
+ },
+ "content/blog/harga-pasir-jalupang-1-truk.md": {
+  "tries": 1,
+  "lastScore": 62.4,
+  "at": "2026-12-11",
+  "improved": 93
+ },
+ "content/blog/harga-batu-buat-pondasi-rumah.md": {
+  "tries": 1,
+  "lastScore": 62.6,
+  "at": "2026-12-11",
+  "improved": 81.1
+ },
+ "content/blog/batu-pecah-23.md": {
+  "tries": 1,
+  "lastScore": 62.9,
+  "at": "2026-12-11",
+  "improved": 90.5
+ },
+ "content/blog/harga-besi-8-di-bali.md": {
+  "tries": 1,
+  "lastScore": 63,
+  "at": "2026-12-11"
+ },
+ "content/blog/ready-mix-padang.md": {
+  "tries": 1,
+  "lastScore": 63,
+  "at": "2026-12-11",
+  "improved": 81.1
+ },
+ "content/blog/harga-pasir-jebrod-1-truk.md": {
+  "tries": 1,
+  "lastScore": 63.1,
+  "at": "2026-12-11",
+  "improved": 77
+ },
+ "content/blog/jual-pasir-besi-terdekat.md": {
+  "tries": 1,
+  "lastScore": 63.2,
+  "at": "2026-12-11",
+  "improved": 74
+ },
+ "content/blog/bengkel-las-pagar-tangerang.md": {
+  "tries": 1,
+  "lastScore": 63.3,
+  "at": "2026-12-11",
+  "improved": 74.7
+ },
+ "content/blog/harga-besi-pondasi-per-batang.md": {
+  "tries": 1,
+  "lastScore": 63.4,
+  "at": "2026-12-11",
+  "improved": 79.2
+ },
+ "content/blog/harga-penjaringan-atap-rumah.md": {
+  "tries": 1,
+  "lastScore": 63.6,
+  "at": "2026-12-11",
+  "improved": 85
+ },
+ "content/blog/harga-puing-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 63.6,
+  "at": "2026-12-11",
+  "improved": 83.2
+ },
+ "content/blog/jendela-aluminium-karawang.md": {
+  "tries": 1,
+  "lastScore": 63.7,
+  "at": "2026-12-11",
+  "improved": 96.5
+ },
+ "content/blog/rangka-atap-baja-ringan-bekasi.md": {
+  "tries": 1,
+  "lastScore": 63.7,
+  "at": "2026-12-11",
+  "improved": 88.1
+ },
+ "content/blog/harga-batu-bangunan.md": {
+  "tries": 1,
+  "lastScore": 63.9,
+  "at": "2026-12-11",
+  "improved": 67.6
+ },
+ "content/blog/jasa-bikin-pagar-rumah.md": {
+  "tries": 1,
+  "lastScore": 64.1,
+  "at": "2026-12-11",
+  "improved": 84.5
+ },
+ "content/blog/toko-material-cikarang.md": {
+  "tries": 1,
+  "lastScore": 64.6,
+  "at": "2026-12-11",
+  "improved": 94.8
+ },
+ "content/blog/material-terdekat-dari-lokasi-saya.md": {
+  "tries": 1,
+  "lastScore": 64.8,
+  "at": "2026-12-11",
+  "improved": 84.4
+ },
+ "content/blog/jual-urugan-terdekat.md": {
+  "tries": 1,
+  "lastScore": 64.9,
+  "at": "2026-12-11",
+  "improved": 70.8
+ },
+ "content/blog/bata-hitam-terbuat-dari-apa.md": {
+  "tries": 1,
+  "lastScore": 65.2,
+  "at": "2026-12-11",
+  "improved": 83.8
+ },
+ "content/blog/jasa-bangun-rumah-tangki.md": {
+  "tries": 1,
+  "lastScore": 65.2,
+  "at": "2026-12-11",
+  "improved": 79
+ },
+ "content/blog/urugan-sirtu-padat.md": {
+  "tries": 1,
+  "lastScore": 65.2,
+  "at": "2026-12-11",
+  "improved": 84.1
+ },
+ "content/blog/urugan-base-course.md": {
+  "tries": 1,
+  "lastScore": 65.5,
+  "at": "2026-12-11",
+  "improved": 76.3
+ },
+ "content/blog/harga-brangkal-1-truk.md": {
+  "tries": 1,
+  "lastScore": 65.8,
+  "at": "2026-12-11",
+  "improved": 94.4
+ },
+ "content/blog/kusen-aluminium-sukabumi.md": {
+  "tries": 1,
+  "lastScore": 65.8,
+  "at": "2026-12-11",
+  "improved": 94.1
+ },
+ "content/blog/harga-pasir-rangkas-per-kubik.md": {
+  "tries": 1,
+  "lastScore": 65.9,
+  "at": "2026-12-11",
+  "improved": 78.5
+ },
+ "content/blog/tukang-las-keliling-terdekat.md": {
+  "tries": 1,
+  "lastScore": 66.2,
+  "at": "2026-12-11",
+  "improved": 85.4
+ },
+ "content/blog/jasa-bangun-rumah-bali-mester.md": {
+  "tries": 1,
+  "lastScore": 66.4,
+  "at": "2026-12-11",
+  "improved": 79.3
+ },
+ "content/blog/jasa-cor-lantai.md": {
+  "tries": 1,
+  "lastScore": 66.4,
+  "at": "2026-12-11",
+  "improved": 91.2
+ },
+ "content/blog/produksi-bata-merah-terdekat.md": {
+  "tries": 1,
+  "lastScore": 66.4,
+  "at": "2026-12-11",
+  "improved": 87.9
+ },
+ "content/blog/harga-batako-di-medan.md": {
+  "tries": 1,
+  "lastScore": 66.6,
+  "at": "2026-12-11",
+  "improved": 82.9
+ },
+ "content/blog/harga-pasir-jebrod-1-kubik.md": {
+  "tries": 1,
+  "lastScore": 66.7,
+  "at": "2026-12-11",
+  "improved": 82.5
+ },
+ "content/blog/jasa-bangun-rumah-kapuk-muara.md": {
+  "tries": 1,
+  "lastScore": 67,
+  "at": "2026-12-11",
+  "improved": 82.6
+ },
+ "content/blog/pabrik-hebel-bekasi.md": {
+  "tries": 1,
+  "lastScore": 67,
+  "at": "2026-12-11",
+  "improved": 81.1
+ },
+ "content/blog/harga-hebel-7-cm-1-kubik-isi-berapa.md": {
+  "tries": 1,
+  "lastScore": 67.3,
+  "at": "2026-12-11",
+  "improved": 80.2
+ },
+ "content/blog/harga-sirdam-per-m3.md": {
+  "tries": 1,
+  "lastScore": 67.3,
+  "at": "2026-12-11",
+  "improved": 90.9
+ },
+ "content/blog/harga-makadam-per-truk.md": {
+  "tries": 1,
+  "lastScore": 67.8,
+  "at": "2026-12-11",
+  "improved": 96.4
+ },
+ "content/blog/harga-besi-10-di-padang.md": {
+  "tries": 1,
+  "lastScore": 68,
+  "at": "2026-12-11",
+  "improved": 73.8
+ },
+ "content/blog/harga-pasir-1-kubik-di-bogor.md": {
+  "tries": 1,
+  "lastScore": 68.1,
+  "at": "2026-12-11",
+  "improved": 77.4
+ },
+ "content/blog/tanah-merah-bekasi.md": {
+  "tries": 1,
+  "lastScore": 68.1,
+  "at": "2026-12-11",
+  "improved": 76.3
+ },
+ "content/blog/harga-material-bangunan-jakarta.md": {
+  "tries": 1,
+  "lastScore": 68.3,
+  "at": "2026-12-11",
+  "improved": 75.7
+ },
+ "content/blog/batu-split-bandung.md": {
+  "tries": 1,
+  "lastScore": 68.6,
+  "at": "2026-12-11",
+  "improved": 90.8
+ },
+ "content/blog/harga-beton-b0-per-m3.md": {
+  "tries": 1,
+  "lastScore": 68.7,
+  "at": "2026-12-11",
+  "improved": 77.5
+ },
+ "content/blog/harga-besi-4-mm-panjang-12-meter.md": {
+  "tries": 1,
+  "lastScore": 68.9,
+  "at": "2026-12-11",
+  "improved": 87.8
+ },
+ "content/blog/harga-besi-behel-16mm-per-batang.md": {
+  "tries": 1,
+  "lastScore": 69,
+  "at": "2026-12-11",
+  "improved": 92.5
+ },
+ "content/blog/harga-pasir-jebrod-1-engkel.md": {
+  "tries": 1,
+  "lastScore": 69,
+  "at": "2026-12-11",
+  "improved": 73.8
+ },
+ "content/blog/harga-sirtu-urug.md": {
+  "tries": 1,
+  "lastScore": 69,
+  "at": "2026-12-11",
+  "improved": 72.9
+ },
+ "content/blog/harga-batu-split-12-colt.md": {
+  "tries": 1,
+  "lastScore": 69.1,
+  "at": "2026-12-11",
+  "improved": 84.8
+ },
+ "content/blog/jasa-bangun-rumah-kebon-sirih.md": {
+  "tries": 1,
+  "lastScore": 69.4,
+  "at": "2026-12-11",
+  "improved": 84.2
  }
 }

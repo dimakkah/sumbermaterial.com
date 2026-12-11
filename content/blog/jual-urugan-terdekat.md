@@ -1,7 +1,7 @@
 ---
 title: "Cara Memilih Jual Urugan Terdekat yang Sesuai Kebutuhan"
 date: "2026-10-20"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -67,5 +67,13 @@ Sebelum membeli urugan, ada beberapa hal yang perlu Anda perhatikan:
 - **Periksa Kualitas Urugan:** Pastikan urugan tersebut bersih dari sampah, material organik, dan benda-benda asing lainnya.
 - **Cek Reputasi Penjual:** Pilih penjual yang terpercaya dan memiliki reputasi baik di kalangan kontraktor. 
 - **Minta Contoh Urugan:** Jika memungkinkan, minta contoh urugan untuk diperiksa kualitasnya secara langsung.
+
+## Kesalahan Umum Saat Membeli Urugan Terdekat
+
+Ada beberapa kesalahan umum yang sering dilakukan saat membeli urugan di sekitar lokasi proyek. Salah satunya adalah tidak melakukan inspeksi visual terhadap kualitas material sebelum memesan. Pastikan urugan yang Anda beli bebas dari sampah organik, akar tanaman, atau material lain yang dapat mengurangi kekuatan dan daya tahannya. Kesalahan lain adalah tidak memperhitungkan biaya tambahan seperti biaya pengiriman, ongkos bongkar muat, dan biaya pemadatan. Perencanaan yang matang akan membantu Anda mengontrol anggaran proyek secara keseluruhan.
+
+## Urugan Pasir vs. Urugan Tanah: Perbandingan Singkat
+
+Ketika mencari jual urugan terdekat, Anda akan menemukan berbagai pilihan material, termasuk urugan pasir dan urugan tanah. Urugan pasir umumnya lebih mahal, tetapi memiliki daya dukung yang lebih baik dan drainase yang lebih efisien. Urugan tanah, di sisi lain, biasanya lebih ekonomis, tetapi kurang stabil dan rentan terhadap pemadatan yang berlebihan atau kekurangan. Pilihan terbaik tergantung pada jenis proyek dan kondisi tanah di lokasi Anda. Pertimbangkan juga kebutuhan drainase dan beban yang akan ditanggung oleh area yang diurug.
 
 Kalau masih ada yang mau ditanyakan, jangan ragu menghubungi Kami lewat tombol **WhatsApp** atau **Telepon** pada halaman ini.
