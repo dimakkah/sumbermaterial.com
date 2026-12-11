@@ -1,7 +1,7 @@
 ---
 title: "Kapan Kusen Aluminium Karawang Cocok Dipakai?"
 date: "2026-09-10"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -55,10 +55,6 @@ Untuk membantu Anda memahami perbedaan secara lebih jelas, berikut tabel perband
 ## Estimasi Harga Kusen Aluminium di Karawang (2026)
 
 Harga kusen aluminium di Karawang sangat bervariasi, tergantung pada jenis aluminium, ukuran, desain, dan penyedia jasa. Namun, sebagai gambaran, berikut perkiraan harga per meter persegi:
-
-- **Kusen Aluminium Biasa:** Rp 250.000 - Rp 400.000
-- **Kusen Aluminium YKK:** Rp 450.000 - Rp 700.000
-- **Kusen Aluminium Alexindo:** Rp 600.000 - Rp 900.000+
 
 Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra. Perlu diingat juga bahwa harga tersebut belum termasuk biaya pemasangan, yang biasanya berkisar antara Rp 50.000 - Rp 150.000 per meter tergantung pada kompleksitas pemasangan. Anda juga bisa menemukan [kusen alumunium di Abadijaya](/kusen/harga-kusen-alumunium-per-meter-di-abadijaya-depok/) sebagai referensi tambahan.
 

@@ -28,7 +28,7 @@ Nah, daripada bingung membandingkan satu supplier dengan supplier lain, kenapa t
 
 Ada beberapa jenis pasir abu batu yang beredar di pasaran, masing-masing dengan karakteristiknya sendiri. Secara umum, pasir abu batu dibedakan berdasarkan ukuran butirnya: halus, sedang, dan kasar.  Pasir abu batu halus cocok untuk campuran semen dan plester, sementara yang sedang dan kasar lebih sering digunakan untuk urugan dan pembuatan pondasi.
 
-Contohnya, untuk proyek lantai kerja seluas 50 meter persegi dengan ketebalan 5 cm, Anda membutuhkan sekitar 2,5 meter kubik pasir abu batu.  Dengan harga rata-rata (estimasi) Rp 150.000 – Rp 250.000 per meter kubik (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra), biaya total pasir abu batu bisa berkisar antara Rp 375.000 – Rp 625.000.
+Contohnya, untuk proyek lantai kerja seluas 50 meter persegi dengan ketebalan 5 cm, Anda membutuhkan sekitar 2,5 meter kubik pasir abu batu.
 
 Selain itu, Kami juga menyediakan berbagai jenis material bangunan lain yang mungkin Anda butuhkan, seperti batu split, pasir urug, dan semen.  Semua bisa dipesan dengan mudah melalui Kami. Mau tahu daftar lengkap material Kami? Kirim kebutuhan proyek Anda lewat WhatsApp sekarang!
 
