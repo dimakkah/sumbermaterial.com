@@ -144,4 +144,4 @@ function cleanFile(raw) {
   return { text: head + (head && !/^\s*\n/.test(r.body) ? '\n' : '') + r.body.replace(/^\n+/, head ? '\n' : ''), info: r.info };
 }
 
-module.exports = { cleanBody, cleanFile, removeFaq, relocateClosing, stripMarkers, hasMarker, endsWithClosing, FAQ_HEAD, MARKER_LINE };
+module.exports = { cleanBody, cleanFile, removeFaq, relocateClosing, stripMarkers, hasMarker, endsWithClosing, FAQ_HEAD, CLOSING_HEAD, MARKER_LINE };

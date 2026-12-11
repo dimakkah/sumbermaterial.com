@@ -1,18 +1,15 @@
-name: Reset gh-pages History (every 6 months + manual)
+name: Reset gh-pages History (monthly on the 12th + manual)
 
-# Scheduled every 6 months (Jan 1 and Jul 1, 03:00 UTC). This is the ONLY mechanism that clears
-# gh-pages history in this repo — routine deploys (deploy.yml / recycle.yml) deliberately commit
-# incrementally, NOT with `force_orphan: true`, since a full-tree commit on every single deploy
-# (this repo deploys multiple times a day) is expensive. That trade-off means gh-pages DOES
-# accumulate commits between resets — roughly 6 months' worth each time — so unlike a pure
-# safety net, this workflow is expected to find real history to clear on every scheduled run,
-# not just occasionally. 6 months keeps that accumulation bounded to a moderate, predictable
-# amount (nowhere near the years of unbounded growth this repo had before this workflow
-# existed) while keeping routine deploys cheap. Can also be triggered manually anytime via
-# workflow_dispatch if history needs to be cleared sooner.
+# Dijadwalkan SETIAP BULAN pukul 19:00 UTC tanggal 11 = pukul 02:00 WIB tanggal 12 (GitHub Actions memakai UTC, bukan WIB). Ini satu-satunya mekanisme yang menghapus riwayat
+# gh-pages — deploy rutin (deploy.yml / recycle.yml) sengaja commit inkremental, bukan force_orphan, jadi riwayat gh-pages
+# menumpuk di antara reset. Situs akan 404 beberapa menit (sekitar 8-12) sampai deploy.yml selesai membangun ulang.
+# Jam dipilih agar tidak bentrok dengan jadwal lain (UTC): cleanup 00:00 harian, recycle Minggu 00:00, cleanup-deployments
+# Senin 03:00, generate-articles 06:00 harian, fix-orphans Rabu 12:00, revise-articles 18:00 harian, dedup-directional-suffix
+# tgl 15 04:00. Tidak ada yang berjalan pukul 19:00 UTC (jam 02:00 WIB = lalu lintas situs paling sepi); selain itu semua workflow penulis repo satu grup concurrency
+# (dataweb-repo-write), jadi bila ada yang masih berjalan, reset menunggu gilirannya. Bisa juga dijalankan manual (workflow_dispatch).
 on:
   schedule:
-    - cron: '0 3 1 1,7 *'
+    - cron: '0 19 11 * *'
   workflow_dispatch:
     inputs:
       confirm:
@@ -34,7 +31,7 @@ jobs:
       - name: Validate confirmation input
         run: |
           # Scheduled runs don't provide this input at all — only require it for manual
-          # workflow_dispatch runs, so the 6-month cron trigger doesn't need a human present.
+          # workflow_dispatch runs, so the monthly cron trigger doesn't need a human present.
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.confirm }}" != "RESET" ]; then
             echo "❌ Confirmation text did not match. Type exactly 'RESET' (all caps) to run this."
             exit 1
@@ -86,5 +83,5 @@ jobs:
           echo "ℹ️  By design, gh-pages will start accumulating incremental commits again from"
           echo "   the very next deploy — routine deploys intentionally commit incrementally"
           echo "   rather than resetting on every run (see deploy.yml / recycle.yml comments)."
-          echo "   That's expected: this workflow's 6-month schedule is what keeps that growth"
-          echo "   bounded, not a one-time fix. No action needed until the next scheduled run."
+          echo "   That's expected: this workflow's monthly schedule is what keeps that growth"
+          echo "   bounded, not a one-time fix. No action needed until the next scheduled run (12th of next month)."

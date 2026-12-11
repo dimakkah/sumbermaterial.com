@@ -28,6 +28,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadSiteReference } = require('./lib/site-reference.js');
+const AC = require('./lib/article-clean.js');   // aturan FAQ/penanda/penutup yang sama dengan clean-articles.js
 
 const ARGS = process.argv.slice(2);
 const arg = (n, d) => { const a = ARGS.find(x => x.startsWith(`--${n}=`)); return a ? a.slice(n.length + 3) : d; };
@@ -255,7 +256,13 @@ function auditOne(file, raw, art, boilerFlags) {
   const a8b = Math.max(0, 5 - claimUniq.reduce((a, c) => a + (c.sev === 'high' ? 3 : 1.5), 0));
   dims.data_acuan = [round(a8a + a8b), 10];
 
-  const score = round(Object.values(dims).reduce((a, d) => a + d[0], 0));
+  // Kebersihan struktur (sama dengan yang dibereskan clean-articles.js): sisa penanda AI, FAQ, penutup tidak di ujung
+  let structPenalty = 0;
+  if (AC.hasMarker(body)) { structPenalty += 10; add('high', 'sisa-penanda-ai', 'Masih ada penanda keluaran AI (ARTIKEL_SELESAI/ARTIKEL_MULAI) di dalam artikel.', 'Jalankan "Clean Articles".'); }
+  const faqN = AC.removeFaq(body).removed;
+  if (faqN) { structPenalty += 5; add('medium', 'ada-faq', `Ada ${faqN} bagian FAQ/"Pertanyaan ..." (ciri artikel buatan AI).`, 'Jalankan "Clean Articles".'); }
+  { const c = AC.cleanBody(body); if (c.info.moved) { structPenalty += 5; add('medium', 'penutup-tidak-di-ujung', 'Isi tambahan berada setelah penutup (penutup ganda/di tengah).', 'Jalankan "Clean Articles".'); } }
+  const score = Math.max(0, round(Object.values(dims).reduce((a, d) => a + d[0], 0) - structPenalty));
   const band = score >= 85 ? 'premium' : score >= 70 ? 'baik' : score >= 55 ? 'dangkal' : 'sangat dangkal';
   const sevRank = { critical: 0, high: 1, medium: 2, low: 3 };
   findings.sort((x, y) => sevRank[x.sev] - sevRank[y.sev]);
