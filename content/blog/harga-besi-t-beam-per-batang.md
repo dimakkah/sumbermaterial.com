@@ -1,6 +1,7 @@
 ---
 title: "Harga Besi T Beam per Batang, Cara Menghitung dan Memesannya"
 date: "2026-11-10"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -40,12 +41,6 @@ Mutu besi T beam yang Kami sediakan bervariasi, mulai dari FY 400 MPa hingga FY 
 
 ![Contoh besi T beam berbagai ukuran](/images/wf/jual-besi-h-beam-WF-6.png)
 
-## Kenapa Memesan Besi T Beam di Sumber Material?
-
-Memilih Sumber Material sebagai pemasok besi T beam Anda adalah keputusan cerdas. Pertama, Kami menawarkan **harga yang kompetitif** dengan kualitas terjamin. Kami bekerja sama langsung dengan produsen besi ternama, sehingga Kami bisa memberikan harga terbaik untuk Mitra Sumber Material. Kedua, Kami memberikan **bantuan konsultasi gratis**. Tim ahli Kami siap membantu Anda memilih besi T beam yang tepat sesuai dengan kebutuhan proyek Anda. Ketiga, Kami menyediakan **layanan pengiriman cepat dan tepat waktu** ke seluruh wilayah Jabodetabek dan sekitarnya.
-
-Kami memahami betul betapa pentingnya ketepatan waktu dalam proyek konstruksi. Oleh karena itu, Kami berkomitmen untuk mengirimkan pesanan Anda secepat mungkin tanpa mengorbankan kualitas. Kami juga memiliki stok barang yang cukup untuk memenuhi kebutuhan proyek Anda, baik proyek kecil maupun besar. Selain itu, Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman bisa lebih efisien dan biaya lebih hemat.
-
 ## Pesan Besi T Beam Sekarang Juga? Mudah Sekali!
 
 Untuk memesan besi T beam di Sumber Material, Anda bisa menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** yang ada di bawah halaman ini. Cukup informasikan ukuran, mutu, dan jumlah besi T beam yang Anda butuhkan, serta lokasi proyek Anda. Tim Kami akan segera memproses pesanan Anda dan memberikan penawaran harga terbaik.
@@ -58,26 +53,6 @@ Misalkan Anda akan membuat balok beton dengan panjang 4 meter, lebar 30 cm, dan 
 
 Selain tulangan utama, Anda juga membutuhkan besi T beam untuk sengkang (stirrup). Jika jarak antar sengkang adalah 20 cm, maka Anda membutuhkan sengkang setiap 20 cm sepanjang 4 meter balok. Dengan asumsi setiap sengkang membutuhkan 0,8 meter besi T beam diameter 8mm, total besi T beam untuk sengkang adalah (400 cm / 20 cm) x 0,8 meter = 16 meter.
 
-## Pertanyaan Umum (FAQ) Seputar Besi T Beam
-
-Mitra Sumber Material, Kami sering menerima pertanyaan seputar besi T beam. Berikut beberapa pertanyaan yang paling umum dan jawabannya:
-
-### Berapa Perbedaan Besi T Beam dengan Besi Polos?
-
-Besi T beam memiliki profil berbentuk T, sedangkan besi polos berbentuk lingkaran padat. Bentuk T pada besi T beam memberikan kekuatan tarik yang lebih baik, terutama saat terjadi beban tekuk. Besi T beam umumnya digunakan sebagai tulangan utama pada balok dan kolom, sementara besi polos bisa digunakan untuk berbagai keperluan termasuk sengkang atau tulangan pelengkap.
-
-### Bagaimana Cara Memastikan Besi T Beam yang Saya Beli Berkualitas?
-
-Periksa sertifikasi SNI pada besi T beam. Pastikan juga besi tidak berkarat atau bengkok. Perhatikan juga permukaan besi, apakah halus atau kasar. Besi T beam berkualitas biasanya memiliki permukaan yang halus dan rata. Kalau ragu, mintalah bantuan ahli untuk memeriksa kualitas besi sebelum dibeli.
-
-### Apakah Besi T Beam Bisa Dipotong Sendiri?
-
-Besi T beam bisa dipotong, tetapi membutuhkan alat yang tepat seperti *steel cutter* atau gerinda potong besi. Memotong besi T beam sendiri tanpa alat yang memadai bisa berbahaya dan menghasilkan potongan yang tidak rapi. Kami sarankan untuk menggunakan jasa pemotongan besi profesional atau memesan besi T beam dengan ukuran yang sudah sesuai dari Kami.
-
-### Apa Itu Fy (Yield Strength) pada Besi T Beam?
-
-Fy (Yield Strength) adalah batas tegangan leleh besi. Semakin tinggi nilai Fy, semakin kuat besi tersebut menahan beban sebelum terjadi deformasi permanen. Besi T beam dengan Fy 400 MPa memiliki kekuatan yang cukup untuk banyak aplikasi konstruksi, tetapi untuk bangunan yang membutuhkan kekuatan ekstra, besi T beam dengan Fy 500 MPa mungkin lebih cocok.
-
 ## Tips Mencegah Kesalahan Pemesanan Besi T Beam
 
 Mitra Sumber Material, kesalahan pemesanan besi T beam bisa menyebabkan keterlambatan proyek dan kerugian biaya. Berikut beberapa tips untuk mencegahnya:
@@ -89,3 +64,9 @@ Mitra Sumber Material, kesalahan pemesanan besi T beam bisa menyebabkan keterlam
 - **Jangan ragu untuk bertanya:** Jika Anda memiliki pertanyaan atau keraguan, jangan ragu untuk bertanya kepada Kami atau ahli sipil.
 
 Jangan tunda kebutuhan proyek Mitra Sumber Material — tanyakan harga dan ketersediaannya sekarang lewat tombol **WhatsApp** atau **Telepon** di bawah halaman ini.
+
+## Kenapa Memesan Besi T Beam di Sumber Material?
+
+Memilih Sumber Material sebagai pemasok besi T beam Anda adalah keputusan cerdas. Pertama, Kami menawarkan **harga yang kompetitif** dengan kualitas terjamin. Kami bekerja sama langsung dengan produsen besi ternama, sehingga Kami bisa memberikan harga terbaik untuk Mitra Sumber Material. Kedua, Kami memberikan **bantuan konsultasi gratis**. Tim ahli Kami siap membantu Anda memilih besi T beam yang tepat sesuai dengan kebutuhan proyek Anda. Ketiga, Kami menyediakan **layanan pengiriman cepat dan tepat waktu** ke seluruh wilayah Jabodetabek dan sekitarnya.
+
+Kami memahami betul betapa pentingnya ketepatan waktu dalam proyek konstruksi. Oleh karena itu, Kami berkomitmen untuk mengirimkan pesanan Anda secepat mungkin tanpa mengorbankan kualitas. Kami juga memiliki stok barang yang cukup untuk memenuhi kebutuhan proyek Anda, baik proyek kecil maupun besar. Selain itu, Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman bisa lebih efisien dan biaya lebih hemat.

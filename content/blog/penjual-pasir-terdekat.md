@@ -1,6 +1,7 @@
 ---
 title: "Penjual Pasir Terdekat? Cek Dulu Hal Ini"
 date: "2026-11-10"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -61,26 +62,6 @@ Memesan pasir di Sumber Material sangat mudah dan cepat. Anda bisa mengikuti lan
 Seringkali, Mitra Sumber Material mengalami kesulitan dalam menentukan berapa banyak pasir yang dibutuhkan untuk proyek mereka. Salah perhitungan bisa berakibat pada kekurangan material di tengah pekerjaan, atau justru kelebihan yang membuang-buang anggaran. Nah, Kami akan berikan contoh perhitungan sederhana untuk membantu Anda memperkirakan kebutuhan pasir.
 
 Misalnya, Anda akan membuat lantaian beton untuk area seluas 50 meter persegi dengan ketebalan 10 cm (0,1 meter). Untuk menghitung volume pasir yang dibutuhkan, Anda perlu memperhitungkan campuran beton yang umum digunakan. Katakanlah, campuran beton yang akan Anda gunakan adalah 1:2:3 (semen:pasir:kerikil). Artinya, untuk setiap 1 bagian semen, dibutuhkan 2 bagian pasir dan 3 bagian kerikil.
-
-## Pertanyaan Umum Seputar Pasir Bangunan: Kami Jawab!
-
-Banyak pertanyaan yang sering Kami terima dari Mitra Sumber Material mengenai pasir bangunan. Berikut beberapa pertanyaan umum dan jawabannya:
-
-### Apa Perbedaan Pasir Urug dan Pasir Pasang?
-
-Pasir urug umumnya memiliki butiran yang lebih kasar dan kotor, cocok untuk pengurugan dan pekerjaan yang tidak memerlukan kerapihan tinggi. Sementara itu, pasir pasang bertekstur lebih halus dan bersih, ideal untuk pekerjaan yang membutuhkan presisi seperti pemasangan keramik.
-
-### Bagaimana Cara Mengetahui Kualitas Pasir yang Baik?
-
-Pasir yang baik seharusnya bersih dari kotoran organik, lumpur, atau material asing lainnya. Ambil segenggam pasir dan perhatikan apakah ada banyak tanah liat atau sampah. Pasir yang bersih akan terasa lebih berat dan memiliki warna yang seragam.
-
-### Apakah Pasir Bisa Disimpan Terlalu Lama?
-
-Pasir sebenarnya tidak memiliki tanggal kedaluwarsa, tetapi sebaiknya disimpan di tempat yang kering dan terlindung dari hujan. Jika terkena air, pasir bisa menggumpal dan sulit digunakan.
-
-### Bagaimana Jika Saya Tidak Yakin Jenis Pasir yang Dibutuhkan?
-
-Jangan ragu untuk menghubungi Kami! Tim Kami akan dengan senang hati membantu Anda memilih jenis pasir yang paling sesuai dengan kebutuhan proyek Anda.
 
 ## Hindari Kesalahan Umum Saat Memesan Pasir
 

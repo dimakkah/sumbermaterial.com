@@ -1,6 +1,7 @@
 ---
 title: "Berapa Harga Batu? Ini Penjelasan Singkatnya"
 date: "2026-11-30"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -39,43 +40,15 @@ Di Sumber Material, Kami menyediakan berbagai jenis batu bangunan dengan kualita
 
 Harga batu tentu saja bervariasi tergantung jenis, ukuran, dan lokasi. Sebagai gambaran, harga batu split ukuran 5/16 di wilayah Jabodetabek di tahun 2026 berkisar antara Rp 300.000 – Rp 450.000 per truk (estimasi, tergantung volume dan jarak pengiriman). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
-## Kenapa Harus Memesan Batu dari Sumber Material?
-
-Nah, kenapa sih Anda harus memilih Kami, Sumber Material, sebagai supplier batu bangunan Anda? Pertama, Kami menjamin kualitas produk. Semua batu yang Kami jual telah melalui proses seleksi yang ketat, sehingga Anda mendapatkan material yang kuat, tahan lama, dan sesuai dengan standar kualitas. Kedua, Kami menawarkan harga yang kompetitif. Kami bekerja sama langsung dengan produsen batu, sehingga Kami bisa memberikan harga yang lebih terjangkau dibandingkan supplier lain. Ketiga, Kami melayani pengiriman ke seluruh wilayah Jabodetabek dan sekitarnya dengan cepat dan tepat waktu. Keempat, Kami menyediakan jasa konsultasi gratis. Tim ahli Kami siap membantu Anda memilih jenis batu yang tepat dan menghitung kebutuhan material secara akurat.
-
-Selain itu, Kami juga menyediakan sewa alat berat dan jasa urug. Jadi, jika Anda membutuhkan alat berat untuk proyek Anda, Kami bisa menyediakannya. Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman bisa lebih efisien.
-
 ## Pesan Batu Bangunan dengan Mudah dan Cepat
 
 Memesan batu bangunan dari Kami sangat mudah. Anda bisa langsung menghubungi Kami via **WhatsApp** atau **Telepon**. Cukup informasikan jenis batu yang Anda butuhkan, ukuran, volume, dan lokasi proyek Anda. Kami akan segera memberikan penawaran harga terbaik. Kami juga bisa membantu Anda mengatur jadwal pengiriman yang sesuai dengan kebutuhan Anda.
 
 Mau tahu harga terbaru untuk kebutuhan proyek Mitra Sumber Material? Klik tombol **WhatsApp** atau **Telepon** di bawah, kirim kebutuhan dan lokasi proyek, Kami bantu hitungkan.
 
-ARTIKEL_SELESAI
-
 ## Menghitung Kebutuhan Batu: Contoh Kasus Proyek Pondasi Rumah
 
 Mitra Sumber Material, sudah menentukan jenis batu yang akan digunakan? Bagus! Sekarang, mari kita hitung kebutuhan batu agar tidak ada sisa atau kekurangan saat proyek berjalan. Misalnya, Anda akan membuat pondasi rumah ukuran 6x8 meter dengan kedalaman 80 cm dan lebar 50 cm. Untuk pondasi batu kali, biasanya dibutuhkan volume batu sekitar 0,3 – 0,5 m³ per meter panjang pondasi. Kita ambil angka tengah, 0,4 m³ per meter.
-
-## Pertanyaan Seputar Harga dan Pemesanan Batu
-
-Seringkali, Mitra Sumber Material bertanya beberapa hal sebelum memesan batu. Nah, Kami rangkum beberapa pertanyaan umum beserta jawabannya:
-
-### Berapa Minimal Pemesanan Batu?
-
-Minimal pemesanan bervariasi tergantung jenis batu dan lokasi pengiriman. Untuk batu split dan koral, biasanya minimal 1 truk (sekitar 6-8 m³). Untuk batu kali, minimal pemesanan bisa lebih fleksibel, tergantung ketersediaan stok.
-
-### Apakah Bisa Memesan Campuran Beberapa Jenis Batu?
-
-Tentu saja bisa! Kami sangat fleksibel dalam melayani kebutuhan Anda. Anda bisa memesan kombinasi batu split, koral, dan batu kali dalam satu pesanan.
-
-### Bagaimana Cara Memastikan Kualitas Batu yang Dipesan?
-
-Kami selalu memastikan kualitas batu sebelum dikirim. Anda juga bisa meminta inspeksi langsung ke lokasi penyimpanan Kami sebelum pengiriman dilakukan.
-
-### Berapa Lama Waktu Pengiriman Batu?
-
-Waktu pengiriman tergantung jarak dan ketersediaan armada. Untuk wilayah Jabodetabek, biasanya pengiriman bisa dilakukan dalam 1-3 hari kerja setelah pemesanan dikonfirmasi.
 
 ## Hindari Kesalahan Umum Saat Membeli Batu
 
@@ -104,3 +77,9 @@ Untuk dinding, Anda bisa memilih batu kali, batu andesit, atau bahkan bata merah
 ## Kesalahan Umum Saat Menyimpan Batu di Lokasi Proyek
 
 Mitra, setelah menerima pengiriman batu, penting untuk menyimpannya dengan benar agar kualitasnya tetap terjaga. Salah satu kesalahan umum adalah menumpuk batu terlalu tinggi tanpa alas yang kuat. Hal ini bisa menyebabkan batu runtuh dan rusak. Selain itu, hindari menumpuk batu di area yang terbuka langsung tanpa penutup, karena bisa terkena hujan dan kotoran. Sebaiknya, simpan batu di area yang kering, rata, dan terlindungi dari cuaca ekstrem.
+
+## Kenapa Harus Memesan Batu dari Sumber Material?
+
+Nah, kenapa sih Anda harus memilih Kami, Sumber Material, sebagai supplier batu bangunan Anda? Pertama, Kami menjamin kualitas produk. Semua batu yang Kami jual telah melalui proses seleksi yang ketat, sehingga Anda mendapatkan material yang kuat, tahan lama, dan sesuai dengan standar kualitas. Kedua, Kami menawarkan harga yang kompetitif. Kami bekerja sama langsung dengan produsen batu, sehingga Kami bisa memberikan harga yang lebih terjangkau dibandingkan supplier lain. Ketiga, Kami melayani pengiriman ke seluruh wilayah Jabodetabek dan sekitarnya dengan cepat dan tepat waktu. Keempat, Kami menyediakan jasa konsultasi gratis. Tim ahli Kami siap membantu Anda memilih jenis batu yang tepat dan menghitung kebutuhan material secara akurat.
+
+Selain itu, Kami juga menyediakan sewa alat berat dan jasa urug. Jadi, jika Anda membutuhkan alat berat untuk proyek Anda, Kami bisa menyediakannya. Kami berlokasi di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman bisa lebih efisien.

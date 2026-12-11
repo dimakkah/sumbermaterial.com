@@ -1,6 +1,7 @@
 ---
 title: "Harga Split 1 Kubik dan Cara Mencocokkannya dengan Kebutuhan"
 date: "2026-11-13"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -45,31 +46,11 @@ Memesan split dari Kami sangat mudah. Cukup hubungi Kami lewat tombol **Telepon*
 
 Tinggal satu langkah lagi: hubungi Kami lewat tombol **Telepon** atau **WhatsApp** di bawah untuk menanyakan harga dan jadwal pengiriman proyek Mitra Sumber Material.
 
-ARTIKEL_SELESAI
-
 ## Memilih Ukuran Split yang Tepat untuk Proyek Anda
 
 Ukuran split sangat berpengaruh terhadap kualitas dan kekuatan beton. Secara umum, split tersedia dalam berbagai ukuran, mulai dari 5/8 inch (sekitar 16 mm) hingga 1 1/2 inch (sekitar 38 mm). Split dengan ukuran lebih kecil (5/8 inch) biasanya digunakan untuk pekerjaan yang membutuhkan permukaan yang lebih halus, seperti lantai atau trotoar. Sementara itu, split dengan ukuran lebih besar (1 1/2 inch) lebih cocok untuk pekerjaan konstruksi berat, seperti pondasi atau jalan.
 
 Nah, untuk proyek rumah biasa, ukuran split 3/4 inch (sekitar 19 mm) seringkali menjadi pilihan yang ideal karena menawarkan keseimbangan antara kekuatan dan kemudahan dalam pengerjaan. Jika Anda ragu memilih ukuran yang tepat, jangan sungkan bertanya kepada Kami. Kami akan dengan senang hati memberikan saran berdasarkan kebutuhan spesifik proyek Anda.
-
-## Pertanyaan Umum Seputar Split dan Pemesanannya
-
-Banyak Mitra Sumber Material yang bertanya tentang split. Berikut beberapa pertanyaan yang sering Kami terima:
-
-### Berapa lama waktu pengiriman split ke lokasi proyek?
-
-Waktu pengiriman tergantung pada jarak lokasi proyek dan ketersediaan armada Kami. Biasanya, pengiriman di wilayah Jabodetabek memakan waktu 1-3 hari kerja. Kami selalu berusaha memberikan pelayanan yang cepat dan tepat waktu.
-
-### Bagaimana cara memastikan kualitas split yang Kami terima?
-
-Kami hanya menyediakan split berkualitas tinggi yang telah melalui proses sortir dan pengujian mutu. Anda bisa meminta contoh split sebelum melakukan pemesanan untuk memastikan kualitasnya sesuai dengan harapan Anda.
-
-### Apakah Kami bisa memesan split dalam jumlah kecil?
-
-Tentu saja! Kami melayani pemesanan split dalam berbagai jumlah, mulai dari 1 kubik hingga puluhan kubik. Tidak ada batasan minimum pemesanan.
-
-### Bagaimana jika split yang Kami terima rusak atau tidak sesuai pesanan?
 
 ## Menghitung Kebutuhan Split untuk Proyek Anda: Contoh Praktis
 
@@ -80,23 +61,3 @@ Seringkali, Mitra Sumber Material kesulitan memperkirakan berapa banyak split ya
 Banyak Mitra Sumber Material yang mengalami masalah setelah membeli split. Salah satu kesalahan umum adalah tidak memperhatikan ukuran split yang sesuai dengan kebutuhan proyek. Seperti yang sudah Kami bahas, ukuran split memengaruhi kekuatan dan kualitas beton. Kesalahan lainnya adalah membeli split dari sumber yang tidak terpercaya, yang bisa mengakibatkan kualitas material yang buruk.
 
 Pastikan Anda membeli split dari supplier yang memiliki reputasi baik dan menyediakan material berkualitas. Periksa juga apakah split yang Anda terima bersih dari kotoran dan sampah organik. Jangan ragu untuk meminta contoh split sebelum melakukan pemesanan dalam jumlah besar. Kami selalu memastikan split yang Kami jual bersih, bebas kotoran, dan sesuai dengan standar mutu yang berlaku.
-
-## Tanya Jawab Seputar Split: Pertanyaan yang Sering Diajukan
-
-### Apakah split bisa digunakan untuk membuat jalan setapak?
-
-Tentu saja! Split ukuran 5/8 inch atau 3/4 inch sangat cocok untuk membuat jalan setapak. Pastikan Anda memadatkan split dengan baik agar jalan setapak tahan lama dan tidak mudah bergeser.
-
-### Bagaimana cara menyimpan split agar tidak tercampur dengan kotoran?
-
-Simpan split di tempat yang kering dan bersih, jauh dari sumber kotoran dan sampah organik. Jika memungkinkan, tutupi split dengan terpal untuk melindunginya dari hujan dan debu.
-
-### Apa perbedaan antara split basah dan split kering?
-
-Split basah adalah split yang masih mengandung kadar air, sedangkan split kering adalah split yang sudah dikeringkan. Split kering lebih mudah dicampur dengan semen dan material lainnya. Kami umumnya menyediakan split kering untuk memudahkan proses pengerjaan Anda.
-
-### Bisakah split digunakan untuk membuat pondasi rumah?
-
-Split dengan ukuran yang tepat (biasanya 3/4 inch atau 1 inch) dapat digunakan untuk membuat pondasi rumah. Namun, pastikan Anda menggunakan split yang berkualitas tinggi dan sesuai dengan standar teknis yang berlaku.
-
-Kami menjamin kualitas split yang Kami kirimkan. Jika terjadi kerusakan selama pengiriman atau split yang Kami kirimkan tidak sesuai pesanan, segera hubungi Kami dan Kami akan segera menggantinya tanpa biaya tambahan.

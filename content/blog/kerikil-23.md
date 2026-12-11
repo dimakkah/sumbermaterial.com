@@ -1,7 +1,7 @@
 ---
 title: "Cara Memilih Kerikil 2/3 yang Sesuai Kebutuhan"
 date: "2026-12-10"
-lastmod: "2026-12-10"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -77,46 +77,8 @@ Misalkan Mitra akan membuat lantai kerja seluas 50 m² dengan ketebalan 10 cm. L
 
 Tapi, jangan lupa faktor kepadatan! Kerikil tidak mengisi ruang kosong secara sempurna. Biasanya, kepadatan kerikil berkisar antara 1,5 – 1,7 ton/m³. Untuk perhitungan ini, kita ambil nilai tengah 1,6 ton/m³. Jadi, volume kerikil yang dibutuhkan adalah 2,5 m³. Jika Mitra ingin memesan dalam satuan ton, konversinya adalah 2,5 m³ x 1,6 ton/m³ = 4 ton.
 
-Perlu diingat, ini hanyalah contoh perhitungan sederhana. Kebutuhan riil bisa berbeda tergantung desain proyek, kepadatan material, dan faktor lainnya. Kami sarankan untuk berkonsultasi dengan tim Kami agar mendapatkan perhitungan yang lebih akurat dan sesuai dengan kebutuhan Mitra.
-
-### Mempertimbangkan Faktor Kehilangan Material
-
-## Pertanyaan Umum Seputar Kerikil 2/3: FAQ
-
-Banyak Mitra yang menanyakan hal serupa sebelum memesan kerikil 2/3. Berikut beberapa pertanyaan yang sering muncul:
-
-### Apakah Kerikil 2/3 Cocok untuk Area Lembab?
-
-Ya, kerikil 2/3 sangat cocok untuk area lembab karena memiliki kemampuan drainase yang baik. Ukurannya yang sedang memungkinkan air mengalir dengan lancar, mencegah genangan dan kerusakan struktur.
-
-### Bagaimana Cara Menyimpan Kerikil 2/3 dengan Benar?
-
-Sebaiknya simpan kerikil 2/3 di area yang kering dan rata. Tutup dengan terpal atau plastik jika disimpan di luar ruangan agar tidak tercampur dengan kotoran atau material lain.
-
-### Apakah Kerikil 2/3 Bisa Digunakan untuk Mengisi Kolam Ikan?
-
-Kerikil 2/3 kurang ideal untuk mengisi kolam ikan karena ukurannya yang relatif besar bisa membahayakan ikan kecil. Kami sarankan untuk menggunakan kerikil split atau pasir malang yang lebih halus.
-
-### Apa Perbedaan Kerikil 2/3 dengan Sirtu?
-
-Perbedaan utama terletak pada komposisi dan ukuran. Kerikil 2/3 terdiri dari batu-batu berukuran 2-3 cm, sedangkan sirtu merupakan campuran antara pasir, kerikil halus, dan tanah. Sirtu umumnya digunakan untuk pengurugan atau pembuatan jalan setapak, sedangkan kerikil 2/3 lebih cocok untuk pondasi, beton, dan drainase.
-
 ## Memastikan Kualitas Kerikil 2/3: Hal yang Perlu Diperhatikan
 
 Mitra, sebelum memutuskan membeli kerikil 2/3, ada beberapa hal penting yang perlu diperhatikan untuk memastikan kualitas materialnya. Jangan hanya terpaku pada harga murah, karena kualitas yang buruk bisa berakibat fatal pada kekuatan bangunan. Periksa apakah kerikil tersebut bersih dari lumpur, tanah liat, atau material organik lainnya. Kotoran ini bisa mengurangi daya ikat semen pada campuran beton, sehingga menurunkan kekuatan struktur. Pastikan juga kerikilnya memiliki bentuk yang relatif kubus, bukan pipih atau lonjong. Bentuk yang kubus akan memberikan penguncian yang lebih baik antar-batu, menghasilkan campuran yang lebih padat dan kuat.
 
-## Pertanyaan Lain Seputar Kerikil 2/3: Seputar Pengiriman dan Pemakaian
-
-Banyak Mitra yang bertanya tentang hal-hal praktis terkait pengiriman dan pemakaian kerikil 2/3. Berikut beberapa pertanyaan yang sering Kami terima:
-
-### Berapa Lama Waktu Pengiriman Kerikil 2/3 ke Lokasi Saya?
-
-Waktu pengiriman tergantung jarak dan kondisi lalu lintas. Untuk wilayah Jabodetabek, biasanya membutuhkan waktu 1-3 hari kerja. Kami akan informasikan estimasi waktu pengiriman yang lebih akurat saat Mitra memesan.
-
-### Apakah Kerikil 2/3 Bisa Dikirim ke Lokasi yang Sulit Diakses?
-
-Kami berusaha semaksimal mungkin untuk mengirimkan kerikil ke lokasi yang sulit dijangkau. Namun, ada beberapa area yang mungkin membutuhkan penyesuaian biaya pengiriman atau penggunaan armada yang lebih kecil.
-
-### Bagaimana Cara Menghitung Jumlah Dump Truck yang Dibutuhkan?
-
-Satu dump truck umumnya berkapasitas 6-8 m³. Untuk menghitung jumlah dump truck yang dibutuhkan, bagi total volume kerikil yang dibutuhkan dengan kapasitas satu dump truck. Misalnya, jika Mitra membutuhkan 16 m³ kerikil, maka dibutuhkan sekitar 2-3 dump truck.
+Perlu diingat, ini hanyalah contoh perhitungan sederhana. Kebutuhan riil bisa berbeda tergantung desain proyek, kepadatan material, dan faktor lainnya. Kami sarankan untuk berkonsultasi dengan tim Kami agar mendapatkan perhitungan yang lebih akurat dan sesuai dengan kebutuhan Mitra.

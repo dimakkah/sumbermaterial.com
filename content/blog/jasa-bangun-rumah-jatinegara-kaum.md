@@ -1,7 +1,7 @@
 ---
 title: "Apa yang Perlu Disepakati dalam Jasa Bangun Rumah Jatinegara Kaum?"
 date: "2026-10-27"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "service"
@@ -63,20 +63,6 @@ Pilihan terbaik tergantung pada anggaran, preferensi insulasi, dan kecepatan pem
 ## Kesalahan Umum Saat Membeli Material Bangunan
 
 Mitra Sumber Material, hindari beberapa kesalahan umum ini saat membeli material: 1) Tidak melakukan survei harga di beberapa toko; 2) Membeli material tanpa memeriksa kualitasnya; 3) Tidak memperhitungkan biaya transportasi; 4) Membeli material terlalu banyak atau terlalu sedikit. Untuk menghindari hal ini, percayakan kebutuhan material Anda kepada Kami. Kami akan memberikan harga terbaik, memastikan kualitas material, dan mengatur pengiriman langsung ke lokasi proyek Anda.
-
-## Pertanyaan yang Sering Diajukan (FAQ)
-
-### Berapa lama waktu pengiriman material ke Jatinegara?
-
-Waktu pengiriman tergantung jarak dan ketersediaan armada. Umumnya, pengiriman ke wilayah Jatinegara memakan waktu 1-3 hari kerja.
-
-### Apakah Sumber Material menyediakan jasa pemasangan?
-
-Kami fokus menyediakan material dan jasa urug/cor. Untuk jasa pemasangan, Kami bekerjasama dengan mandor-mandor terpercaya yang bisa Anda hubungi melalui Kami.
-
-### Bagaimana cara mengetahui stok material yang tersedia?
-
-Mitra bisa langsung menghubungi Kami melalui tombol **WhatsApp** atau **Telepon** untuk menanyakan ketersediaan stok.
 
 ## Keuntungan Memesan Material & Jasa Lewat Sumber Material
 
