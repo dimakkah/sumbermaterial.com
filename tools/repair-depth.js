@@ -30,6 +30,7 @@ const fs = require('fs');
 const path = require('path');
 const A = require('./audit-depth.js');
 const MdLint = require('./lib/md-lint.js');
+const AC = require('./lib/article-clean.js');   // FAQ/penanda AI/penutup ganda
 
 const ARGS = process.argv.slice(2);
 const arg = (n, d) => { const a = ARGS.find(x => x.startsWith(`--${n}=`)); return a ? a.slice(n.length + 3) : d; };
@@ -176,12 +177,14 @@ function parseSections(text, existingHeadings, keyword) {
   t = t.slice(first);
   const seen = new Set(existingHeadings.map(h => h.toLowerCase()));
   const keep = []; let dropped = 0;
-  for (const blk of t.split(/(?=^##\s)/m)) {
+  for (let blk of t.split(/(?=^##\s)/m)) {
     const head = (blk.match(/^##\s+(.+)$/m) || [])[1];
     if (!head) continue;
     const key = head.replace(/\*\*/g, '').trim().toLowerCase().replace(/[:.?]+$/, '');
-    if (seen.has(key) || /pertanyaan|faq|tanya jawab|kesimpulan|penutup|hubungi|pesan|kenapa|mengapa (pesan|memilih)/i.test(key)) { dropped++; continue; }
+    if (seen.has(key) || AC.FAQ_HEAD.test(key) || AC.CLOSING_HEAD.test(key) || /pertanyaan|faq|tanya jawab|kesimpulan|penutup|hubungi|pesan|kenapa|mengapa (pesan|memilih)/i.test(key)) { dropped++; continue; }
+    blk = AC.removeFaq(blk).body;                                                   // FAQ yang terselip sebagai H3
     const paras = blk.split(/\n{2,}/).filter(p => { if (/^#{2,6}\s/.test(p.trim())) return true; if (FILL_BAD_PARA.test(p) || /hubungi|whatsapp|telepon|jangan ragu|segera|konsultasi|kami (siap|menyediakan|melayani)|sumber material/i.test(p)) { dropped++; return false; } return true; });
+    while (paras.length && (!/[.!?:;)"'”’*]$/.test(paras[paras.length - 1].trim()) || /^#{2,6}\s/.test(paras[paras.length - 1].trim()))) paras.pop();   // paragraf terakhir terpotong / heading tanpa isi
     const body = paras.join('\n\n').trim();
     if (wc(body.replace(/^#{2,6}\s.*$/gm, '')) < 40) { dropped++; continue; }
     const low = body.toLowerCase();
@@ -219,7 +222,7 @@ Heading yang SUDAH ada (jangan diulang): ${headings.map(h => `"${h}"`).join(', '
 Yang perlu ditambahkan:
 ${needs.map((n, i) => `${i + 1}. ${n.text}`).join('\n')}
 
-JANGAN tulis: bagian tanya jawab/FAQ, kesimpulan/penutup, salam/pembuka, ajakan menghubungi/memesan, token [[...]], tabel, gambar, URL, nomor telepon, harga (Rp), diskon, garansi, persentase, tahun, atau klaim toko baru. Keluarkan HANYA teks Markdown bagian tambahan, mulai langsung dari baris "## ...", tanpa kata pengantar.`,
+JANGAN tulis: bagian tanya jawab/FAQ atau heading berbentuk pertanyaan (judul bagian berupa pernyataan/topik), kesimpulan/penutup, kata penanda seperti "ARTIKEL_SELESAI", salam/pembuka, ajakan menghubungi/memesan, token [[...]], tabel, gambar, URL, nomor telepon, harga (Rp), diskon, garansi, persentase, tahun, atau klaim toko baru. Setiap bagian harus membahas topik "${r.keyword}" secara langsung (bukan topik umum material lain), dan setiap paragraf harus berakhir dengan kalimat lengkap. Keluarkan HANYA teks Markdown bagian tambahan, mulai langsung dari baris "## ...", tanpa kata pengantar.`,
   };
 }
 
@@ -289,6 +292,7 @@ async function main() {
       console.log(`   ${r.score}  ${f}  [${r.uniqueWords} kata unik] butuh: ${needs.map(n => n.id).join(', ')}`);
       if (!chat) continue;
       const raw = cur.get(f); const { head, body } = splitRaw(raw);
+      if (AC.hasMarker(body) || AC.removeFaq(body).removed) { console.log('        ⏭️  dilewati: masih ada ARTIKEL_SELESAI/FAQ — jalankan "Clean Articles" dulu'); bRejected++; continue; }
       const needWords = Math.min(750, Math.max(260, A.TARGET_UNIQUE - r.uniqueWords));
       const pr = buildPrompt(r, body, needWords);
       state[f] = { tries: (state[f]?.tries || 0) + 1, lastScore: r.score, at: TODAY };
@@ -301,6 +305,8 @@ async function main() {
         const fixedAdded = MdLint.fixMarkdown(added).text.trim();
         const nb = insertBlock(body, fixedAdded);
         if (!nb) { console.log('        ✗ tidak ada titik sisip yang aman (penutup tidak terdeteksi) — dilewati'); bRejected++; continue; }
+        const chk = AC.cleanBody(nb).info;
+        if (chk.marker || chk.faq || (AC.endsWithClosing(body) && !AC.endsWithClosing(nb))) { console.log('        ✗ ditolak: hasil memuat FAQ/penanda atau penutup tidak di ujung'); bRejected++; continue; }
         const out = setLastmod(head) + nb;
         const after = auditor.auditText(f, out);
         const newHigh = after.findings.filter(x => x.sev === 'high' && !r.findings.some(y => y.id === x.id && y.msg === x.msg));
