@@ -64,4 +64,14 @@ Sebagai penutup, berikut beberapa tips yang bisa Anda terapkan saat membeli pasi
 
 Tidak semua pasir sama; ukuran butirannya sangat memengaruhi penggunaannya. Pasir yang umumnya tersedia di toko pasir terdekat biasanya dikategorikan berdasarkan ukuran butiran, seperti pasir kasar, pasir sedang, dan pasir halus. Pasir kasar, dengan butiran berdiameter sekitar 2-5 milimeter, sangat cocok untuk campuran beton karena memberikan kekuatan dan stabilitas. Pasir sedang, dengan ukuran butiran sekitar 0,5-2 milimeter, sering digunakan untuk pekerjaan plesteran dan pembuatan screed.  Pasir halus, yang berukuran di bawah 0,5 milimeter, seringkali digunakan untuk pengisi celah atau sebagai bagian dari campuran mortar. Memahami perbedaan ini penting karena pemilihan jenis pasir yang salah dapat mengakibatkan kekuatan campuran berkurang atau bahkan menyebabkan retakan, yang tentunya tidak Anda inginkan.
 
+## Memilih Pasir Berdasarkan Ukuran dan Tekstur
+
+Memilih ukuran dan tekstur pasir yang tepat akan sangat memengaruhi kualitas hasil pekerjaan Anda. Pasir urug umumnya berukuran lebih kasar dan cocok untuk pengurugan atau pondasi. Pasir beton, yang sering dicari di toko pasir terdekat, memiliki butiran yang lebih halus dan bersih, ideal untuk campuran beton yang kuat dan tahan lama.  Untuk pekerjaan plesteran, pasir yang paling umum digunakan adalah pasir pasang, yang memiliki tekstur sedang dan mengandung sedikit lumpur yang membantu mengikat semen.
+
+## Kesalahan Umum Saat Membeli Pasir dan Cara Menghindarinya
+
+Salah satu kesalahan umum yang sering dilakukan adalah membeli pasir terlalu sedikit atau terlalu banyak.  Hal ini sering terjadi karena kurangnya perhitungan yang akurat, seperti contoh di atas. Kesalahan lain adalah tidak memperhatikan kualitas pasir, seperti kandungan lumpur atau kotoran.  Pastikan Anda selalu memeriksa sampel pasir sebelum melakukan pembelian dalam jumlah besar.
+
+Kesalahan yang sering terjadi adalah tidak mempertimbangkan jarak tempuh dari toko pasir terdekat ke lokasi proyek.  Biaya transportasi bisa menjadi signifikan, terutama jika Anda memesan dalam jumlah besar.  Sebaiknya pilih toko pasir terdekat yang menawarkan layanan pengiriman atau pertimbangkan untuk menyewa truk jika diperlukan. Dengan menghindari kesalahan-kesalahan ini, Anda dapat menghemat waktu, tenaga, dan biaya.
+
 Untuk konsultasi lebih lanjut, tombol **Telepon** dan **WhatsApp** di bawah halaman ini bisa langsung dipakai untuk menghubungi Kami.

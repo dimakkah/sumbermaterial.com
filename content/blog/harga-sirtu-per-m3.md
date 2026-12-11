@@ -48,6 +48,14 @@ Sirtu tersedia dalam berbagai ukuran agregat, mulai dari yang halus hingga yang 
 
 Selain sirtu, ada material urugan lain seperti tanah urug atau *split*. Harga sirtu per m3 perlu dibandingkan dengan harga material alternatif ini untuk menentukan pilihan yang paling ekonomis dan sesuai dengan kebutuhan proyek Anda. Tanah urug umumnya lebih murah daripada sirtu, tetapi memiliki daya dukung yang lebih rendah dan membutuhkan pemadatan yang lebih intensif. *Split* memiliki daya dukung yang baik, tetapi harganya umumnya lebih mahal daripada sirtu. Pertimbangkan karakteristik masing-masing material dan kebutuhan spesifik proyek Anda sebelum membuat keputusan.
 
+## Memperhitungkan Kepadatan Sirtu dalam Perhitungan Harga per m3
+
+Harga sirtu per m3 seringkali menjadi fokus utama, namun penting untuk memahami bahwa kepadatannya sangat memengaruhi volume yang dibutuhkan untuk proyek Anda. Sirtu, karena sifatnya yang berbutir, memiliki ruang kosong di antara partikelnya. Umumnya, kepadatan sirtu berkisar antara 1,5 hingga 1,8 ton per m3, tergantung pada komposisi dan tingkat pemadatan. Memperhitungkan faktor ini akan membantu Anda menentukan jumlah sirtu yang sebenarnya dibutuhkan untuk mencapai ketinggian urugan yang diinginkan, sehingga memperkirakan biaya secara lebih akurat.
+
+### Memilih Ukuran Sirtu yang Tepat untuk Efisiensi Biaya
+
+Ukuran agregat sirtu turut memengaruhi harga per m3 dan efisiensi penggunaannya. Sirtu dengan ukuran lebih besar umumnya lebih murah per m3 karena lebih sedikit material yang dibutuhkan untuk mengisi volume tertentu. Namun, sirtu kasar lebih cocok untuk lapisan dasar yang membutuhkan drainase baik dan kekuatan struktural, sedangkan sirtu halus lebih baik untuk lapisan atas yang memerlukan permukaan yang lebih rata dan padat. Pertimbangkan kebutuhan spesifik proyek Anda, seperti jenis tanah dasar dan beban yang akan ditanggung, untuk memilih ukuran sirtu yang paling ekonomis dan efektif.
+
 ## Kenapa Memesan Sirtu di Sumber Material? Mudah, Cepat, dan Terpercaya
 
 Mitra Sumber Material, memesan sirtu di Sumber Material sangat mudah dan praktis. Anda tidak perlu repot mencari supplier, menawar harga, atau mengatur pengiriman sendiri. Cukup kirim kebutuhan dan lokasi proyek Anda lewat tombol **WhatsApp** atau **Telepon** di bawah, tim Kami akan bantu hitungkan volume sirtu yang Anda butuhkan dan memberikan penawaran terbaik. Kami memahami betul bahwa waktu adalah uang, oleh karena itu Kami berkomitmen untuk memberikan pelayanan yang cepat dan responsif. Selain itu, Kami juga memberikan jaminan kualitas untuk setiap material yang Kami jual. Lokasi Kami yang strategis di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang memungkinkan Kami untuk melayani pengiriman ke seluruh wilayah Jabodetabek dan sekitarnya dengan efisien.

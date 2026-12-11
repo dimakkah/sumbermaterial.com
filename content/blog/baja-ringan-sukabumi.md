@@ -79,6 +79,14 @@ Baja ringan umumnya tersedia dengan lapisan pelindung galvanis, namun terdapat p
 
 Sebelum memesan baja ringan, penting untuk melakukan persiapan yang matang. Pertama, buatlah gambar detail atau rencana atap yang jelas, termasuk ukuran, bentuk, dan kemiringan atap. Kedua, hitung kebutuhan baja ringan secara akurat berdasarkan rencana tersebut, dengan mempertimbangkan jarak reng dan beban atap. Ketiga, tentukan jenis lapisan pelindung yang diinginkan, berdasarkan anggaran dan tingkat perlindungan korosi yang dibutuhkan. Dengan persiapan yang baik, Anda dapat memastikan pemesanan baja ringan yang efisien dan sesuai dengan kebutuhan proyek Anda di Sukabumi.
 
+## Perawatan dan Pencegahan Korosi Baja Ringan di Iklim Sukabumi
+
+Iklim Sukabumi yang cenderung lembap dan memiliki curah hujan tinggi memerlukan perhatian khusus terhadap perawatan baja ringan. Korosi, meskipun baja ringan memiliki lapisan pelindung, tetap bisa terjadi jika lapisan tersebut tergores atau terkelupas akibat benturan atau kondisi lingkungan yang ekstrem. Pemeriksaan visual secara berkala, terutama pada sambungan dan area yang rentan terhadap gesekan, sangat disarankan untuk mengidentifikasi potensi masalah sejak dini. Membersihkan kotoran seperti debu, daun, atau lumut juga membantu menjaga integritas lapisan pelindung dan mencegah penumpukan kelembapan.
+
+## Menghindari Kesalahan Pemasangan yang Umum Terjadi
+
+Salah satu kesalahan umum dalam pemasangan baja ringan di Sukabumi adalah penggunaan sekrup yang tidak sesuai standar atau tidak memiliki lapisan pelindung yang memadai. Penggunaan sekrup yang salah dapat menyebabkan korosi pada titik sambungan dan mengurangi kekuatan struktur atap. Pastikan sekrup yang digunakan adalah *self-drilling screw* yang dirancang khusus untuk baja ringan dan memiliki lapisan anti-korosi. Kesalahan lain adalah jarak reng yang terlalu lebar, yang dapat menyebabkan baja ringan melengkung atau patah, terutama jika beban atap terlalu berat. Memperhatikan rekomendasi jarak reng yang sesuai dengan spesifikasi baja ringan sangat penting untuk memastikan kekuatan dan keamanan atap.
+
 Mitra Sumber Material, kami di Sumber Material menyediakan berbagai macam baja ringan berkualitas dengan harga yang kompetitif di Sukabumi dan sekitarnya. Kami juga menyediakan jasa sewa alat berat untuk membantu kelancaran proyek konstruksi Anda. Jangan ragu untuk berkonsultasi dengan tim ahli kami untuk mendapatkan solusi atap terbaik bagi rumah atau bangunan Anda. Kami siap membantu Anda mewujudkan proyek impian Anda dengan baja ringan berkualitas dan pelayanan yang prima.
 
 Untuk konsultasi lebih lanjut, tombol **Telepon** dan **WhatsApp** di bawah halaman ini bisa langsung dipakai untuk menghubungi Kami.

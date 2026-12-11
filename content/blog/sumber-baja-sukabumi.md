@@ -1,7 +1,7 @@
 ---
 title: "Hal yang Perlu Dicek pada Sumber Baja Sukabumi"
 date: "2026-10-19"
-lastmod: "2026-10-31"
+lastmod: "2026-12-11"
 categories:
  - "blog"
 type: "product"
@@ -63,6 +63,12 @@ Sebagai Mitra Sumber Material, Anda akan mendapatkan banyak keuntungan, antara l
 5.  **Layanan Konsultasi:** Tim Kami siap memberikan konsultasi dan membantu Anda memilih jenis baja yang tepat untuk proyek Anda.
 
 Anda juga bisa mempertimbangkan untuk melihat pilihan baja ringan Kami yang populer di kalangan konsumen.
+
+## Memilih Ukuran dan Jenis Baja yang Tepat
+
+Sumber baja Sukabumi menyediakan berbagai pilihan ukuran dan jenis baja, yang masing-masing memiliki karakteristik dan aplikasi yang berbeda. Untuk besi beton, ukuran yang umum tersedia adalah diameter 8 mm, 10 mm, 12 mm, 16 mm, hingga ukuran yang lebih besar. Pemilihan diameter besi beton harus sesuai dengan perhitungan kebutuhan struktural, karena diameter yang terlalu kecil dapat mengakibatkan kegagalan struktur, sementara diameter yang terlalu besar dapat meningkatkan biaya konstruksi secara signifikan.
+
+Selain besi beton, tersedia juga baja profil seperti H-beam, I-beam, dan CNP/UNP yang banyak digunakan untuk struktur rangka bangunan. Umumnya, H-beam digunakan untuk menahan beban vertikal yang besar, sedangkan I-beam lebih cocok untuk menahan beban lateral. CNP/UNP sering digunakan sebagai komponen pengaku atau bracing. Pemilihan jenis baja profil harus mempertimbangkan beban yang akan ditanggung, bentang struktur, dan persyaratan desain lainnya. Berat baja profil bervariasi tergantung pada ukurannya; misalnya, H-beam ukuran 200 mm umumnya memiliki berat sekitar 20 kg/meter.
 
 Mitra Sumber Material berkomitmen untuk menjadi mitra terpercaya dalam penyediaan material konstruksi. Kami selalu berusaha memberikan pelayanan terbaik dan solusi yang tepat untuk kebutuhan proyek Anda. Jangan ragu untuk menghubungi Kami untuk mendapatkan informasi lebih lanjut mengenai produk dan layanan Kami.
 

@@ -54,9 +54,10 @@
   "improved": 75.5
  },
  "content/blog/sumber-baja-sukabumi.md": {
-  "tries": 1,
+  "tries": 2,
   "lastScore": 53.3,
-  "at": "2026-12-11"
+  "at": "2026-12-11",
+  "improved": 77.2
  },
  "content/blog/jasa-bangun-rumah-ciracas.md": {
   "tries": 1,
@@ -77,16 +78,16 @@
   "improved": 87.5
  },
  "content/blog/tanah-urugan-terdekat.md": {
-  "tries": 1,
-  "lastScore": 54.8,
+  "tries": 2,
+  "lastScore": 66.3,
   "at": "2026-12-11",
-  "improved": 66.3
+  "improved": 72.2
  },
  "content/blog/harga-batu-besar.md": {
-  "tries": 1,
-  "lastScore": 54.9,
+  "tries": 2,
+  "lastScore": 69.7,
   "at": "2026-12-11",
-  "improved": 69.7
+  "improved": 75.2
  },
  "content/blog/harga-bata-merah-di-jakarta.md": {
   "tries": 1,
@@ -107,7 +108,7 @@
   "improved": 83.6
  },
  "content/blog/bengkel-las-terdekat.md": {
-  "tries": 1,
+  "tries": 2,
   "lastScore": 55.4,
   "at": "2026-12-11"
  },
@@ -136,10 +137,10 @@
   "improved": 86.5
  },
  "content/blog/baja-ringan-sukabumi.md": {
-  "tries": 1,
-  "lastScore": 56.3,
+  "tries": 2,
+  "lastScore": 68.9,
   "at": "2026-12-11",
-  "improved": 68.9
+  "improved": 73.3
  },
  "content/blog/harga-besi-10-di-bali.md": {
   "tries": 1,
@@ -148,10 +149,10 @@
   "improved": 74.3
  },
  "content/blog/toko-pasir-terdekat.md": {
-  "tries": 1,
-  "lastScore": 56.6,
+  "tries": 2,
+  "lastScore": 61.4,
   "at": "2026-12-11",
-  "improved": 61.4
+  "improved": 70.8
  },
  "content/blog/harga-bangunan-per-meter-di-bekasi.md": {
   "tries": 1,
@@ -256,12 +257,13 @@
   "improved": 75.5
  },
  "content/blog/harga-split-23-per-kubik.md": {
-  "tries": 1,
+  "tries": 2,
   "lastScore": 60.2,
-  "at": "2026-12-11"
+  "at": "2026-12-11",
+  "improved": 71
  },
  "content/blog/jasa-pengaspalan-rangkasbitung.md": {
-  "tries": 1,
+  "tries": 2,
   "lastScore": 60.2,
   "at": "2026-12-11"
  },
@@ -284,15 +286,16 @@
   "improved": 72.4
  },
  "content/blog/harga-sirtu-per-m3.md": {
-  "tries": 1,
-  "lastScore": 60.9,
+  "tries": 2,
+  "lastScore": 69.4,
   "at": "2026-12-11",
-  "improved": 69.4
+  "improved": 76.2
  },
  "content/blog/harga-besi-6-di-bali.md": {
-  "tries": 1,
+  "tries": 2,
   "lastScore": 61.2,
-  "at": "2026-12-11"
+  "at": "2026-12-11",
+  "improved": 68.2
  },
  "content/blog/harga-pasir-urug-per-m3.md": {
   "tries": 1,
@@ -355,7 +358,7 @@
   "improved": 90.5
  },
  "content/blog/harga-besi-8-di-bali.md": {
-  "tries": 1,
+  "tries": 2,
   "lastScore": 63,
   "at": "2026-12-11"
  },
@@ -414,10 +417,10 @@
   "improved": 88.1
  },
  "content/blog/harga-batu-bangunan.md": {
-  "tries": 1,
-  "lastScore": 63.9,
+  "tries": 2,
+  "lastScore": 67.6,
   "at": "2026-12-11",
-  "improved": 67.6
+  "improved": 76.2
  },
  "content/blog/jasa-bikin-pagar-rumah.md": {
   "tries": 1,
@@ -622,5 +625,29 @@
   "lastScore": 69.4,
   "at": "2026-12-11",
   "improved": 84.2
+ },
+ "content/blog/pabrik-hebel-purwakarta.md": {
+  "tries": 1,
+  "lastScore": 69.4,
+  "at": "2026-12-11",
+  "improved": 83.8
+ },
+ "content/blog/batu-makadam-57.md": {
+  "tries": 1,
+  "lastScore": 69.6,
+  "at": "2026-12-11",
+  "improved": 83.3
+ },
+ "content/blog/jasa-bangun-rumah-ulujami.md": {
+  "tries": 1,
+  "lastScore": 69.6,
+  "at": "2026-12-11",
+  "improved": 82.8
+ },
+ "content/blog/toko-matrial-terdekat.md": {
+  "tries": 1,
+  "lastScore": 69.9,
+  "at": "2026-12-11",
+  "improved": 85.3
  }
 }
