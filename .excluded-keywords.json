@@ -3589,5 +3589,26 @@
     "matchedTitle": "Harga Pasir Cimalaka 1 Truk, Apa yang Sudah dan Belum Termasuk?",
     "taggedAt": "2026-12-10T21:42:09.419Z",
     "algoVersion": 2
+  },
+  "harga batu makadam per m3": {
+    "reason": "similar to existing article",
+    "matchedFile": "batu-makadam-57.md",
+    "matchedTitle": "Mengenal Batu Makadam 57 untuk Rumah dan Proyek Kecil",
+    "taggedAt": "2026-12-11T22:42:34.170Z",
+    "algoVersion": 2
+  },
+  "pekerjaan urugan pasir bawah pondasi": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-urugan-pasir-bawah-pondasi-per-m3.md",
+    "matchedTitle": "Memahami Harga Urugan Pasir Bawah Pondasi per m3 sebelum Memesan",
+    "taggedAt": "2026-12-11T22:42:34.236Z",
+    "algoVersion": 2
+  },
+  "split 1 2": {
+    "reason": "similar to existing article",
+    "matchedFile": "split-12.md",
+    "matchedTitle": "Cara Memilih Split 1/2 yang Sesuai Kebutuhan",
+    "taggedAt": "2026-12-11T22:42:34.248Z",
+    "algoVersion": 2
   }
 }
