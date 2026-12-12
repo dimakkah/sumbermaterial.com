@@ -416,14 +416,14 @@ async function fetchKeywordsFromGSC() {
     // "itu" don't count — see CONJUNCTION_STOPWORDS above) — very short/generic keywords are
     // too broad and prone to overlapping with other articles.
     .filter(r => {
-      const ok = hasMinKeywordWords(r.keys[0], 3);
+      const ok = isUsableKeyword(r.keys[0]);            // >=3 kata bermakna DAN tanpa tahun
       if (!ok) droppedShort.push(r.keys[0]);
       return ok;
     })
     .map(r => ({ keyword: r.keys[0], impressions: r.impressions, clicks: r.clicks, ctr: r.ctr, position: r.position }));
 
   if (droppedShort.length) {
-    console.log(`   ⏭️  ${droppedShort.length} GSC keyword(s) skipped (< 3 significant words): ${droppedShort.slice(0, 5).join(', ')}${droppedShort.length > 5 ? ', ...' : ''}`);
+    console.log(`   ⏭️  ${droppedShort.length} GSC keyword(s) skipped (< 3 significant words atau memuat tahun): ${droppedShort.slice(0, 5).join(', ')}${droppedShort.length > 5 ? ', ...' : ''}`);
   }
 
   // Record first-seen dates for anything new, so "oldest keyword first" ordering below
@@ -490,6 +490,12 @@ function countSignificantWords(text) {
 function hasMinKeywordWords(text, min = 3) {
   return countSignificantWords(text) >= min;
 }
+
+// Keyword bertahun ("harga besi beton 2022", "harga hebel 2026") dilewati: tahunnya ikut masuk slug/tag/isi dan cepat usang.
+// Tahun 2010-2039 saja, dan bukan ukuran/satuan ("2000 mm", "2020 kg").
+const KEYWORD_YEAR_RE = /(?<![\d.,x×-])(20[123]\d)(?![\d]|\s*(?:mm|cm|kg|m3|m2|m²|m³|liter|watt|psi|x\b))/i;
+function hasYearInKeyword(text) { return KEYWORD_YEAR_RE.test(String(text || '')); }
+function isUsableKeyword(text) { return hasMinKeywordWords(text, 3) && !hasYearInKeyword(text); }
 // ─────────────────────────────────────────────────────────────────────────────
 
 const SIMILARITY_ALGO_VERSION = 2;
@@ -606,13 +612,13 @@ function getKeywordsFromFile() {
   // file previously had NO length check at all, so a manually-added short keyword slipped
   // straight through to article generation. Short entries are left in the file (not
   // removed) so a human can see and fix them; they're just skipped for now.
-  const tooShort = allLines.filter(kw => !hasMinKeywordWords(kw, 3));
+  const tooShort = allLines.filter(kw => !isUsableKeyword(kw));
   if (tooShort.length) {
     console.log(`   ⏭️  ${tooShort.length} keyword(s) in keywords.txt skipped (< 3 significant words, left in file for review): ${tooShort.slice(0, 5).join(', ')}${tooShort.length > 5 ? ', ...' : ''}`);
   }
 
   return allLines
-    .filter(kw => hasMinKeywordWords(kw, 3))
+    .filter(kw => isUsableKeyword(kw))
     .map(kw => ({ keyword: kw, impressions: 0, clicks: 0, ctr: 0, position: 0 }));
 }
 
@@ -715,7 +721,7 @@ async function fetchKeywordIdeasFromSerper(seedKeywords) {
   }
 
   const results = [...ideas]
-    .filter(kw => hasMinKeywordWords(kw, 3)) // same rule as GSC: ≥3 significant words, conjunctions excluded
+    .filter(kw => isUsableKeyword(kw)) // same rule as GSC: ≥3 significant words (conjunctions excluded), tanpa tahun
     .map(kw => ({ keyword: kw, impressions: 0, clicks: 0, ctr: 0, position: 0 }));
 
   console.log(`✅ ${results.length} new keyword idea(s) from Serper.dev (${creditsUsed} credit(s) used this run).`);
@@ -1514,7 +1520,9 @@ function stripTrailingMarkers(text) {
 }
 
 function ensureBrandOpening(body, title, greeting) {
-  const trimmed = body.replace(/^\s+/, '');
+  // AI kadang membuka isi dengan heading ("## ...") padahal harus paragraf pembuka -> buang heading di awal supaya tidak menempel ke kalimat pembuka
+  let trimmed = body.replace(/^\s+/, '');
+  while (/^#{1,6}\s/.test(trimmed)) trimmed = trimmed.replace(/^#{1,6}\s[^\n]*\n?/, '').replace(/^\s+/, '');
 
   // Judul di kalimat pembuka dibuat script: SELALU sama dengan judul akhir (AI sering menulis versi lain di sini).
   const lead = trimmed.match(/^\*\*[^*]+\*\*(\s*[-–—]\s*Mitra\b)/i);
@@ -1555,7 +1563,7 @@ function parseAndSave(raw, keyword, slug, imagePath, greeting, relatedCandidates
     }
     if (t.startsWith('DESCRIPTION:'))  { desc  = t.replace('DESCRIPTION:', '').trim(); continue; }
     if (t.startsWith('CATEGORIES:'))   { /* ignored — always "blog" */ continue; }
-    if (t.startsWith('TAGS:'))         { tags  = t.replace('TAGS:', '').trim().split(',').map(t => t.trim()); continue; }
+    if (t.startsWith('TAGS:'))         { tags  = t.replace('TAGS:', '').trim().split(',').map(t => t.trim()).filter(x => x && !/(?<!\d)(19|20)\d{2}(?!\d)/.test(x)); if (!tags.length) tags = [keyword]; continue; }
     if (t === 'ARTIKEL_MULAI')         { inBody = true; continue; }
     if (inBody) body += line + '\n';
   }

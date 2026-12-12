@@ -14,6 +14,52 @@ const FAQ_HEAD = /\bfaq\b|tanya[\s-]?jawab|^pertanyaan\b|\b(sering|umum)\s+(dita
 const CTA_PARA = /hubungi|whatsapp|telepon|klik tombol|penawaran|jangan (ragu|tunda)|segera|konsultasi|siap membantu|pesan (sekarang|di)/i;
 const HEAD_RE = /^(#{2,6})\s+(.*?)\s*#*\s*$/;
 
+// ── Tahun usang di isi: kalimat yang menyebut tahun 2000..(tahun sekarang-1) dibuang, KECUALI kode standar (SNI 07-2019, ISO 9001:2015, ...)
+const STD_BEFORE = /(SNI|ISO|ASTM|JIS|DIN|BS|EN|NI|PBI|PUBI|SKSNI)[^.!?]{0,22}$/i;
+function staleYearsIn(sentence, currentYear) {
+  const out = [];
+  for (const m of sentence.matchAll(/(?<![\d.,-])(20\d{2})(?![\d])/g)) {
+    const y = Number(m[1]);
+    if (y >= currentYear) continue;
+    const before = sentence.slice(0, m.index);
+    if (STD_BEFORE.test(before) || /[\d]-$/.test(before) || /[:\/]$/.test(before)) continue;   // kode standar
+    if (/(https?:|\]\(|\.(jpg|png|webp))/i.test(sentence.slice(Math.max(0, m.index - 40), m.index + 8))) continue;   // URL/gambar
+    out.push(y);
+  }
+  return out;
+}
+function removeStaleYears(body, currentYear = new Date().getFullYear()) {
+  let removed = 0; const years = new Set();
+  const lines = String(body).split('\n').map(line => {
+    if (/^\s*(#|\||\{\{<|<|!\[|```)/.test(line) || !/20\d{2}/.test(line)) return line;
+    const prefix = (line.match(/^\s*(?:[-*]\s+|\d+[.)]\s+)?/) || [''])[0];
+    const sentences = line.slice(prefix.length).split(/(?<=[.!?])\s+/);
+    const keep = sentences.filter(sn => { const ys = staleYearsIn(sn, currentYear); if (ys.length) { removed++; ys.forEach(y => years.add(y)); return false; } return true; });
+    if (keep.length === sentences.length) return line;
+    return keep.length ? prefix + keep.join(' ') : null;
+  }).filter(l => l !== null);
+  return { body: lines.join('\n'), removed, years: [...years] };
+}
+
+// ── Pembuka rusak: AI membuka isi dengan heading ("## ..."), lalu script menempelkannya ke kalimat pembuka:
+//    "**Judul** - Mitra, ## Judul Bagian"  -> kalimat pembuka dibangun ulang dari paragraf pertama sesudahnya; heading yang menempel dibuang.
+function fixGluedOpening(body) {
+  const lines = String(body).split('\n');
+  const i = lines.findIndex(l => l.trim());
+  if (i < 0) return { body, fixed: false };
+  const m = lines[i].match(/^(\*\*[^*\n]+\*\*\s*[-–—]\s*)([^#\n]*?)\s*,?\s*#{2,6}\s+\S.*$/);
+  if (!m) return { body, fixed: false };
+  const greet = m[2].replace(/[\s,]+$/, '').trim() || 'Mitra';
+  let j = i + 1;
+  while (j < lines.length && (!lines[j].trim() || /^(\{\{<|!\[|<)/.test(lines[j].trim()))) j++;       // lewati toc/gambar
+  if (j >= lines.length || /^(#{1,6}\s|[-*]\s|\d+[.)]\s|\||\[)/.test(lines[j].trim())) return { body, fixed: false };
+  let p = lines[j].trim().replace(/^Mitra(?: Sumber Material)?(?: yang budiman)?\s*,\s*/i, '');
+  if (/^[A-Z][a-z]/.test(p)) p = p[0].toLowerCase() + p.slice(1);
+  lines[i] = `${m[1]}${greet}, ${p}`;
+  lines.splice(j, 1);
+  return { body: lines.join('\n').replace(/(\n[ \t]*){3,}/g, '\n\n'), fixed: true };
+}
+
 const hasMarker = (s) => MARKER_LINE.test(String(s || ''));
 const headText = (h) => String(h || '').replace(/\*\*|__|[`*_]/g, '').replace(/^\d+[.)]\s*/, '').trim();
 
@@ -122,9 +168,11 @@ function endsWithClosing(body) {
 function cleanBody(body) {
   const orig = String(body).replace(/\r\n/g, '\n');
   const info = { marker: hasMarker(orig), faq: 0, moved: false, extrasWords: 0, droppedExtras: false };
-  let b = orig.replace(/^(#{2,6})[ \t]+#{2,6}[ \t]+/gm, '$1 ');                       // "### ### Judul" -> "### Judul"
+  let b = orig.replace(/^(#{2,6})[ \t]+#{2,6}[ \t]+/gm, '$1 ');
+  const go = fixGluedOpening(b); b = go.body; info.openingFixed = go.fixed;                       // "### ### Judul" -> "### Judul"
   const f = removeFaq(b); b = f.body; info.faq = f.removed;
   b = stripMarkers(b);
+  const sy = removeStaleYears(b); b = sy.body; info.staleYears = sy.years; info.staleRemoved = sy.removed;
   if (info.marker || info.faq) {                                                     // hanya artikel yang pernah "diperpanjang" AI
     const r = relocateClosing(b);
     b = r.body; info.moved = r.moved; info.extrasWords = r.extrasWords; info.droppedExtras = !!r.droppedExtras;
@@ -144,4 +192,4 @@ function cleanFile(raw) {
   return { text: head + (head && !/^\s*\n/.test(r.body) ? '\n' : '') + r.body.replace(/^\n+/, head ? '\n' : ''), info: r.info };
 }
 
-module.exports = { cleanBody, cleanFile, removeFaq, relocateClosing, stripMarkers, hasMarker, endsWithClosing, FAQ_HEAD, CLOSING_HEAD, MARKER_LINE };
+module.exports = { fixGluedOpening, removeStaleYears, staleYearsIn, cleanBody, cleanFile, removeFaq, relocateClosing, stripMarkers, hasMarker, endsWithClosing, FAQ_HEAD, CLOSING_HEAD, MARKER_LINE };

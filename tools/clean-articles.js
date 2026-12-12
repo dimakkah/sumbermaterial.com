@@ -59,7 +59,7 @@ function main() {
     if ((r.info.marker || r.info.faq) && !r.info.closing) { t.noClosing++; noClosing.push(path.basename(f)); }
     if (r.text === raw) continue;
     t.changed++;
-    rows.push(`${path.basename(f)}  ${words(raw)}→${words(r.text)} kata  | ${[r.info.marker && 'marker', r.info.faq && `FAQ×${r.info.faq}`, r.info.moved && 'penutup dipindah ke ujung'].filter(Boolean).join(', ')}`);
+    rows.push(`${path.basename(f)}  ${words(raw)}→${words(r.text)} kata  | ${[r.info.marker && 'marker', r.info.faq && `FAQ×${r.info.faq}`, r.info.moved && 'penutup dipindah ke ujung', r.info.openingFixed && 'pembuka diperbaiki', r.info.staleRemoved && `tahun usang×${r.info.staleRemoved}`].filter(Boolean).join(', ')}`);
     if (APPLY) fs.writeFileSync(f, setLastmod(r.text));
   }
   console.log(`${APPLY ? 'APPLY' : 'DRY-RUN'} | ${t.files} artikel diperiksa | berubah ${t.changed} | marker ${t.marker} | FAQ ${t.faq} | penutup dipindah ${t.moved}`);
