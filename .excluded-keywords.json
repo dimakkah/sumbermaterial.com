@@ -3610,5 +3610,26 @@
     "matchedTitle": "Cara Memilih Split 1/2 yang Sesuai Kebutuhan",
     "taggedAt": "2026-12-11T22:42:34.248Z",
     "algoVersion": 2
+  },
+  "batu pecah 1/2": {
+    "reason": "similar to existing article",
+    "matchedFile": "batu-pecah-23.md",
+    "matchedTitle": "Cara Memakai Batu Pecah 2/3 dengan Benar",
+    "taggedAt": "2026-12-12T21:22:04.425Z",
+    "algoVersion": 2
+  },
+  "pasir cimangkok dari mana": {
+    "reason": "similar to existing article",
+    "matchedFile": "cimangkok-daerah-mana.md",
+    "matchedTitle": "Cimangkok Daerah Mana? Jawaban Praktis untuk Proyek Rumah",
+    "taggedAt": "2026-12-12T21:22:04.500Z",
+    "algoVersion": 2
+  },
+  "toko bangunan jual pasir terdekat": {
+    "reason": "similar to existing article",
+    "matchedFile": "apakah-bisa-beli-pasir-kiloan-di-toko-bangunan.md",
+    "matchedTitle": "Apakah Bisa Beli Pasir Kiloan di Toko Bangunan? Simak Jawabannya",
+    "taggedAt": "2026-12-12T21:22:04.513Z",
+    "algoVersion": 2
   }
 }
