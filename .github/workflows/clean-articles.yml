@@ -1,0 +1,86 @@
+name: Clean Articles (manual, tanpa AI)
+
+# Dijalankan MANUAL: Actions -> "Clean Articles" -> Run workflow.
+#   mode = dry-run : hanya menampilkan rencana (tidak menulis apa pun)
+#   mode = apply   : bersihkan artikel, commit, push, lalu deploy
+# Yang dibereskan (tanpa AI, tanpa secret, aman diulang):
+#   - sisa penanda "ARTIKEL_SELESAI" / "ARTIKEL_MULAI"
+#   - bagian FAQ / "Pertanyaan ..." (ciri khas artikel buatan AI)
+#   - isi tambahan yang jatuh setelah penutup -> blok penutup dipindah ke ujung (satu penutup saja)
+# Detail: tools/clean-articles.js, tools/lib/article-clean.js
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run = pratinjau | apply = bersihkan + commit + deploy'
+        type: choice
+        options: [dry-run, apply]
+        default: dry-run
+      dir:
+        description: 'Folder artikel'
+        type: string
+        default: 'content/blog'
+
+concurrency:
+  group: dataweb-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  clean-articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Bersihkan (${{ github.event.inputs.mode }})
+        run: |
+          FLAG=""
+          if [ "${{ github.event.inputs.mode }}" = "apply" ]; then FLAG="--apply"; fi
+          node tools/clean-articles.js $FLAG --dir="${{ github.event.inputs.dir }}" --show=40
+
+      - name: Commit and Push
+        id: commit_push
+        if: ${{ github.event.inputs.mode == 'apply' }}
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add content/
+          if git diff --staged --quiet; then
+            echo "ℹ️  Tidak ada yang berubah."
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Clean articles: remove AI markers/FAQ, single closing at end"
+          for i in 1 2 3 4 5; do
+            if git push origin master; then
+              echo "✅ Push berhasil (percobaan $i)."
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if [ "$i" -eq 5 ]; then echo "❌ Push gagal 5x — cek manual." >&2; exit 1; fi
+            sleep $(( (RANDOM % 10) + 5 ))
+            git fetch origin master
+            git stash push -u -m "pre-rebase-autostash" || true
+            git rebase origin/master
+            git stash drop || true
+          done
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Trigger Deploy
+        if: steps.commit_push.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref master
