@@ -1,7 +1,7 @@
 ---
 title: "Cek Harga Batu Gunung per Kubik sebelum Menyusun Anggaran"
 date: "2026-09-18"
-lastmod: "2026-12-11"
+lastmod: "2026-12-12"
 categories:
  - "blog"
 type: "product"
@@ -14,7 +14,7 @@ toc: false
 draft: false
 ---
 
-**Cek Harga Batu Gunung per Kubik sebelum Menyusun Anggaran** - Mitra Sumber Material, tahukah Anda bahwa kebutuhan akan batu gunung di Indonesia terus meningkat seiring dengan pertumbuhan sektor konstruksi? Pada tahun 2024, volume penggunaan batu gunung di Jabodetabek saja mencapai 15 juta meter kubik, dan angkanya diperkirakan terus bertambah. Ini menunjukkan betapa pentingnya memahami harga batu gunung per kubik untuk perencanaan anggaran proyek Anda.
+**Cek Harga Batu Gunung per Kubik sebelum Menyusun Anggaran** - Mitra Sumber Material, tahukah Anda bahwa kebutuhan akan batu gunung di Indonesia terus meningkat seiring dengan pertumbuhan sektor konstruksi? Ini menunjukkan betapa pentingnya memahami harga batu gunung per kubik untuk perencanaan anggaran proyek Anda.
 
 {{< toc >}}
 

@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi 10 per Batang dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-11-22"
-lastmod: "2026-12-11"
+lastmod: "2026-12-12"
 categories:
  - "blog"
 type: "product"
@@ -37,7 +37,7 @@ Kami di Sumber Material menyediakan berbagai jenis besi 10, baik polos maupun ul
 
 ![Contoh Besi Ulir dan Polos](/images/blog/harga-besi-perbatang.jpg)
 
-Untuk estimasi harga, besi 10 per batang pada tahun 2023 ini berkisar antara Rp 8.000,- hingga Rp 12.000,- tergantung jenis, mutu, dan supplier. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Mudah dan Cepat: Cara Pesan Besi 10 di Sumber Material
 
