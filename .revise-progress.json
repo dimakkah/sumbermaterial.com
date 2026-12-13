@@ -748,7 +748,26 @@
     "/bangunan/daftar-harga-material-bangunan-di-kebon-jeruk-jakarta/",
     "/bangunan/daftar-harga-material-bangunan-di-kebon-kacang-jakarta/",
     "/bangunan/daftar-harga-material-bangunan-di-kebon-kelapa-jakarta/",
-    "/bangunan/daftar-harga-material-bangunan-di-kebon-kosong-jakarta/"
+    "/bangunan/daftar-harga-material-bangunan-di-kebon-kosong-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kebon-manggis-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kebon-melati-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kebonpala-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kebonsirih-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedaung-depok/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedoya-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedung-badak-bogor/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedung-halang-bogor/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedung-jaya-bogor/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedung-waringin-bogor/",
+    "/bangunan/daftar-harga-material-bangunan-di-kedungwaringin-bekasi/",
+    "/bangunan/daftar-harga-material-bangunan-di-kelapa-dua-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kelapa-dua-wetan-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kelapa-gading-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kemanggisan-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kembangan-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kemiri-tangerang/",
+    "/bangunan/daftar-harga-material-bangunan-di-kenari-jakarta/",
+    "/bangunan/daftar-harga-material-bangunan-di-kencana-bogor/"
   ],
   "failed": {
     "/baja-ringan/harga-pasang-atap-baja-ringan-di-anyar-serang/": 2,
@@ -1304,6 +1323,7 @@
     "/bangunan/biaya-bangun-rumah-per-meter-di-wanayasa-purwakarta/": 2,
     "/bangunan/biaya-bangun-rumah-per-meter-di-warakas-jakarta/": 2,
     "/bangunan/biaya-bangun-rumah-per-meter-di-warung-kiara-sukabumi/": 2,
-    "/bangunan/daftar-harga-material-bangunan-di-cilandak-barat-jakarta/": 1
+    "/bangunan/daftar-harga-material-bangunan-di-cilandak-barat-jakarta/": 1,
+    "/bangunan/daftar-harga-material-bangunan-di-kemayoran-jakarta/": 1
   }
 }
