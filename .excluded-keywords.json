@@ -3631,5 +3631,26 @@
     "matchedTitle": "Apakah Bisa Beli Pasir Kiloan di Toko Bangunan? Simak Jawabannya",
     "taggedAt": "2026-12-12T21:22:04.513Z",
     "algoVersion": 2
+  },
+  "harga besi beton 6 mm per batang": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-besi-beton-12mm-per-batang.md",
+    "matchedTitle": "Harga Besi Beton 12mm per Batang untuk Rumah Tinggal dan Ruko",
+    "taggedAt": "2026-12-13T20:40:59.146Z",
+    "algoVersion": 2
+  },
+  "toko pasir bangunan terdekat": {
+    "reason": "similar to existing article",
+    "matchedFile": "apakah-bisa-beli-pasir-kiloan-di-toko-bangunan.md",
+    "matchedTitle": "Apakah Bisa Beli Pasir Kiloan di Toko Bangunan? Simak Jawabannya",
+    "taggedAt": "2026-12-13T20:40:59.191Z",
+    "algoVersion": 2
+  },
+  "ukuran batu belah": {
+    "reason": "similar to existing article",
+    "matchedFile": "batu-belah-per-m3.md",
+    "matchedTitle": "Memahami Batu Belah per m3 sebelum Memesan",
+    "taggedAt": "2026-12-13T20:40:59.193Z",
+    "algoVersion": 2
   }
 }
