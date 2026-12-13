@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Cakung Barat Jakarta"
 date: "2024-03-11"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bangunan"
 type: "service"

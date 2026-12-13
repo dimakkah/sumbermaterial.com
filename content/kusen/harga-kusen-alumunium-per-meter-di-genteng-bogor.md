@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Genteng Bogor"
 date: "2024-05-04"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kusen"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Tanah Baru Bogor"
 date: "2022-04-01"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

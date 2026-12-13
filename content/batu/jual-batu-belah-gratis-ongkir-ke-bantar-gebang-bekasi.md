@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Belah Gratis Ongkir Ke Bantar Gebang Bekasi"
 date: "2024-05-01"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "batu"
 type: "product"

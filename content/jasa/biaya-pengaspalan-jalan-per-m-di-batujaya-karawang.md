@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Batujaya Karawang"
 date: "2024-06-05"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "jasa"
 type: "service"

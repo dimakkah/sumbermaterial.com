@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Oven Gratis Ongkir Ke Joglo Jakarta"
 date: "2024-06-03"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bata"
 type: "product"

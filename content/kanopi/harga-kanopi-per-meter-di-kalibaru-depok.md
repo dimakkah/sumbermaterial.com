@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Kalibaru Depok"
 date: "2022-10-21"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

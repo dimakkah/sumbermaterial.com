@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Split 3/5 Free Ongkir Ke Pebayuran Bekasi"
 date: "2024-02-08"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "batu"
 type: "product"

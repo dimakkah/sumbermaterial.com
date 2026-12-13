@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Border Gratis Ongkir Ke Gelora Jakarta"
 date: "2024-05-10"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "batu"
 type: "product"

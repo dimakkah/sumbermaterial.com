@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Polos &amp; Ulir Di Kertamaya Bogor"
 date: "2024-06-21"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "besi"
 type: "product"

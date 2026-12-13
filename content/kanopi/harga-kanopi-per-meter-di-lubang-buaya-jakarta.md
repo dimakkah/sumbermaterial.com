@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Lubang Buaya Jakarta"
 date: "2022-03-11"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

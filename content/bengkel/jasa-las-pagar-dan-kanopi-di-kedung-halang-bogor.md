@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Kedung Halang Bogor"
 date: "2024-07-18"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bengkel"
 type: "service"

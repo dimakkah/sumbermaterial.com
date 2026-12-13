@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Menteng Atas Jakarta"
 date: "2024-03-25"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bangunan"
 type: "service"

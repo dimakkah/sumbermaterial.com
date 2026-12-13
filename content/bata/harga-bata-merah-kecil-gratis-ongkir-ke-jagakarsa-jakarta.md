@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Kecil Gratis Ongkir Ke Jagakarsa Jakarta"
 date: "2024-08-02"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bata"
 type: "product"

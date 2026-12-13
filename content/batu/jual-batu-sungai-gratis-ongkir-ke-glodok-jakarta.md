@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Sungai Gratis Ongkir Ke Glodok Jakarta"
 date: "2024-09-02"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "batu"
 type: "product"

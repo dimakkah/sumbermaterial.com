@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Kayumanis Bogor"
 date: "2024-05-26"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "besi"
 type: "product"

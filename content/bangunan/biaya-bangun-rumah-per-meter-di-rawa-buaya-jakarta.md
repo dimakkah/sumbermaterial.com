@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Rawa Buaya Jakarta"
 date: "2024-02-08"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bangunan"
 type: "service"

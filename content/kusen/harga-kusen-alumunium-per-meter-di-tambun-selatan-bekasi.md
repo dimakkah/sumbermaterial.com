@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Tambun Selatan Bekasi"
 date: "2022-12-10"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kusen"
 type: "service"

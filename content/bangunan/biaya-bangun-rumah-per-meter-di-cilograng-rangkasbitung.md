@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Cilograng Rangkasbitung"
 date: "2024-03-18"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bangunan"
 type: "service"

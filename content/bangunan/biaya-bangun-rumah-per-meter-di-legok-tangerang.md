@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Legok Tangerang"
 date: "2022-12-06"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bangunan"
 type: "service"

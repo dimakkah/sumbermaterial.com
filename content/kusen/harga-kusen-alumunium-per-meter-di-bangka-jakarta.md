@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Bangka Jakarta"
 date: "2024-03-03"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kusen"
 type: "service"

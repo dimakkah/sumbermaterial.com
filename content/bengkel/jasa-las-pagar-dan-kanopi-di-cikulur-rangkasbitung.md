@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Cikulur Rangkasbitung"
 date: "2022-11-29"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bengkel"
 type: "service"

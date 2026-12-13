@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Jatinegara Kaum Jakarta"
 date: "2024-07-27"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bengkel"
 type: "service"

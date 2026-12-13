@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Pangkalan Jati Depok"
 date: "2024-06-19"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "wf"
 type: "product"

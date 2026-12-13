@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Galaxi Jakarta"
 date: "2022-07-08"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

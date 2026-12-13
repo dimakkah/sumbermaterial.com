@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Split 3/5 Free Ongkir Ke Tegalwaru Purwakarta"
 date: "2024-03-30"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "batu"
 type: "product"

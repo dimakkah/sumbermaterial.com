@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Bale Kambang Jakarta"
 date: "2024-08-16"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bengkel"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Puloampel Serang"
 date: "2024-08-12"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "besi"
 type: "product"

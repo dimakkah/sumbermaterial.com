@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Cakung Barat Jakarta"
 date: "2022-06-14"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

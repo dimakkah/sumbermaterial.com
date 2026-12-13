@@ -1,7 +1,7 @@
 ---
 title: "Jasa Cor Lantai dan Jalan Per Meter Di Kibin Serang"
 date: "2022-12-28"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "jasa-cor"
 type: "service"

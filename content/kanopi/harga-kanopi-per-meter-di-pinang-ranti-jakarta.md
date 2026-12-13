@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Pinang Ranti Jakarta"
 date: "2022-10-17"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

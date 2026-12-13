@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Pondok Salam Purwakarta"
 date: "2024-05-14"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "bengkel"
 type: "service"

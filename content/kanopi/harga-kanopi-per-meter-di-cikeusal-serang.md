@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Cikeusal Serang"
 date: "2022-08-07"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

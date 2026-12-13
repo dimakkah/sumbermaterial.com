@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Bojongmangu Bekasi"
 date: "2024-10-17"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "jasa"
 type: "service"

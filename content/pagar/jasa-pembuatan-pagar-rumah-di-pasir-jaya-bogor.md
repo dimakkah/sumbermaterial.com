@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Pasir Jaya Bogor"
 date: "2022-05-09"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "pagar"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K225 Per m3 Di Bubulak Bogor"
 date: "2024-10-12"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix"
 type: "product"

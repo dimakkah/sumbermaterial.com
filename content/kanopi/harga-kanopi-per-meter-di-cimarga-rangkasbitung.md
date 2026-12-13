@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Cimarga Rangkasbitung"
 date: "2022-02-13"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

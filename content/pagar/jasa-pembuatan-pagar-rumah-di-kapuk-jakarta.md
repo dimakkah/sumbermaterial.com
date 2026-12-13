@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Kapuk Jakarta"
 date: "2024-05-26"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "pagar"
 type: "service"

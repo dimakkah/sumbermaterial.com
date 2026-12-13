@@ -1,7 +1,7 @@
 ---
 title: "Jasa Urug Tanah & Pemadatan Di Cibarusah Bekasi"
 date: "2024-09-18"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "jasa-urug"
 type: "service"

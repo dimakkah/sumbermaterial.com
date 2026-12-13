@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Mekarwangi Bogor"
 date: "2024-09-23"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "info-urugan"
 type: "product"

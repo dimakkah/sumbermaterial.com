@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Kembangan Jakarta"
 date: "2022-05-11"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kanopi"
 type: "service"

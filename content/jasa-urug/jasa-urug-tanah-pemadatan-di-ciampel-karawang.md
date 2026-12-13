@@ -1,7 +1,7 @@
 ---
 title: "Jasa Urug Tanah & Pemadatan Di Ciampel Karawang"
 date: "2024-07-28"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "jasa-urug"
 type: "service"

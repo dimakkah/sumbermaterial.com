@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Bulat Gratis Ongkir Ke Curug Bogor"
 date: "2024-05-22"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "batu"
 type: "product"

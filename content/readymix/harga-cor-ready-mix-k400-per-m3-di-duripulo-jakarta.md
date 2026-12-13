@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K400 Per m3 Di Duripulo Jakarta"
 date: "2024-10-01"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix"
 type: "product"

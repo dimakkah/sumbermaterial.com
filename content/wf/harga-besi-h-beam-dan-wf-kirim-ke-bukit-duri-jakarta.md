@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Bukit Duri Jakarta"
 date: "2024-08-04"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "wf"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Duri Utara Jakarta"
 date: "2024-06-28"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "info-urugan"
 type: "product"

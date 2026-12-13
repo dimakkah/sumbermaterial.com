@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K300 Per m3 Di Cilendek Barat Bogor"
 date: "2024-10-02"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Karangbahagia Bekasi"
 date: "2022-03-24"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "baja-ringan"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Kampung Bali Jakarta"
 date: "2024-07-28"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "kusen"
 type: "service"

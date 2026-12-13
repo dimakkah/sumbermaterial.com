@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Batutulis Bogor"
 date: "2022-02-10"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "pagar"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Cibatu Purwakarta"
 date: "2022-02-12"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "baja-ringan"
 type: "service"
