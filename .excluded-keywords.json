@@ -3659,5 +3659,26 @@
     "matchedTitle": "Las Karbit Terdekat dari Lokasi Saya? Cek Dulu Hal Ini",
     "taggedAt": "2026-12-15T00:00:21.588Z",
     "algoVersion": 2
+  },
+  "batu pecah 2 3": {
+    "reason": "similar to existing article",
+    "matchedFile": "batu-pecah-23.md",
+    "matchedTitle": "Cara Memakai Batu Pecah 2/3 dengan Benar",
+    "taggedAt": "2026-12-16T01:46:31.793Z",
+    "algoVersion": 2
+  },
+  "besi 8 banci harga": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-besi-8-banci-per-batang.md",
+    "matchedTitle": "Harga Besi 8 Banci per Batang untuk Rumah Tinggal dan Ruko",
+    "taggedAt": "2026-12-16T01:46:31.797Z",
+    "algoVersion": 2
+  },
+  "harga besi 8 banci": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-besi-8-banci-per-batang.md",
+    "matchedTitle": "Harga Besi 8 Banci per Batang untuk Rumah Tinggal dan Ruko",
+    "taggedAt": "2026-12-16T01:46:31.831Z",
+    "algoVersion": 2
   }
 }
