@@ -3715,5 +3715,26 @@
     "matchedTitle": "Cara Memilih Ukuran Batako Bali yang Sesuai Kebutuhan",
     "taggedAt": "2026-12-16T16:31:31.325Z",
     "algoVersion": 2
+  },
+  "harga hebel per kubik ukuran 7 cm": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-hebel-satuan-ukuran-7-cm.md",
+    "matchedTitle": "Tanyakan Ini sebelum Menyetujui Harga Hebel Satuan Ukuran 7 cm",
+    "taggedAt": "2026-12-17T12:09:28.289Z",
+    "algoVersion": 2
+  },
+  "material base a": {
+    "reason": "similar to existing article",
+    "matchedFile": "base-a-dan-base-b.md",
+    "matchedTitle": "Cara Memilih Base A dan Base B yang Sesuai Kebutuhan",
+    "taggedAt": "2026-12-17T12:09:28.316Z",
+    "algoVersion": 2
+  },
+  "tukang las karbit": {
+    "reason": "similar to existing article",
+    "matchedFile": "las-karbit-terdekat-dari-lokasi-saya.md",
+    "matchedTitle": "Las Karbit Terdekat dari Lokasi Saya? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-17T12:09:28.343Z",
+    "algoVersion": 2
   }
 }
