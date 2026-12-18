@@ -3736,5 +3736,12 @@
     "matchedTitle": "Las Karbit Terdekat dari Lokasi Saya? Cek Dulu Hal Ini",
     "taggedAt": "2026-12-17T12:09:28.343Z",
     "algoVersion": 2
+  },
+  "harga batu mangga": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-batu-mangga-per-kubik.md",
+    "matchedTitle": "Cara Menghindari Salah Hitung pada Harga Batu Mangga per Kubik",
+    "taggedAt": "2026-12-18T11:49:31.894Z",
+    "algoVersion": 2
   }
 }
