@@ -3743,5 +3743,19 @@
     "matchedTitle": "Cara Menghindari Salah Hitung pada Harga Batu Mangga per Kubik",
     "taggedAt": "2026-12-18T11:49:31.894Z",
     "algoVersion": 2
+  },
+  "harga batu limestone per m3": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-batu-limestone-per-m2.md",
+    "matchedTitle": "Harga Batu Limestone per m2 untuk Kebutuhan Rumah dan Proyek Kecil",
+    "taggedAt": "2026-12-19T11:17:01.052Z",
+    "algoVersion": 2
+  },
+  "harga besi beton per batang": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-besi-beton-12mm-per-batang.md",
+    "matchedTitle": "Harga Besi Beton 12mm per Batang untuk Rumah Tinggal dan Ruko",
+    "taggedAt": "2026-12-19T11:17:01.060Z",
+    "algoVersion": 2
   }
 }
