@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako 2 Lubang Gratis Ongkir Ke Pagedangan Tangerang"
 date: "2024-07-27"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bata"
 type: "product"

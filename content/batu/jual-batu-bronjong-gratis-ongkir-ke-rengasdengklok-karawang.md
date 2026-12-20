@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Bronjong Gratis Ongkir Ke Rengasdengklok Karawang"
 date: "2024-05-04"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

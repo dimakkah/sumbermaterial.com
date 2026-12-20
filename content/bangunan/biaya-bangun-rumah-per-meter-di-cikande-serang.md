@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Cikande Serang"
 date: "2024-04-19"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bangunan"
 type: "service"

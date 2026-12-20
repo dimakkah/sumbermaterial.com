@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako Beton Gratis Ongkir Ke Cakung Timur Jakarta"
 date: "2024-07-31"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bata"
 type: "product"

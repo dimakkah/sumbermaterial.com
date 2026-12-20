@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Sirtu Free Ongkir Ke Garut"
 date: "2024-07-12"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "info-urugan"
 type: "product"

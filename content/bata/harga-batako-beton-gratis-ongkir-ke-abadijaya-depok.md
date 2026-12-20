@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako Beton Gratis Ongkir Ke Abadijaya Depok"
 date: "2024-08-16"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bata"
 type: "product"

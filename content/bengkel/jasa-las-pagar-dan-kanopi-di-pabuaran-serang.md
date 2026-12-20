@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Pabuaran Serang"
 date: "2024-03-19"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bengkel"
 type: "service"

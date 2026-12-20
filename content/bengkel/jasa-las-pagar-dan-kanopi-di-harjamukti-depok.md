@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Harjamukti Depok"
 date: "2022-11-27"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bengkel"
 type: "service"

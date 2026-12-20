@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Oven Gratis Ongkir Ke Batujaya Karawang"
 date: "2024-09-28"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bata"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Kali Gratis Ongkir Ke Tambelang Bekasi"
 date: "2022-12-19"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Sukatani Purwakarta"
 date: "2022-12-14"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "kusen"
 type: "service"

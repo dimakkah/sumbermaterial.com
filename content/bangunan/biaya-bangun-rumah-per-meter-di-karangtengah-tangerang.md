@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Karangtengah Tangerang"
 date: "2024-09-07"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bangunan"
 type: "service"

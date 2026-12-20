@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Karawang Barat Karawang"
 date: "2022-11-25"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bangunan"
 type: "service"

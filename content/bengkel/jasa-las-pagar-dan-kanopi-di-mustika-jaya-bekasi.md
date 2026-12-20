@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Mustika Jaya Bekasi"
 date: "2024-08-29"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bengkel"
 type: "service"

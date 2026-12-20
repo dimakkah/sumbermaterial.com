@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Kronjo Tangerang"
 date: "2024-02-02"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "besi"
 type: "product"

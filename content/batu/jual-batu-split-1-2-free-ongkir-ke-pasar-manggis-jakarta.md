@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Split 1/2 Free Ongkir Ke Pasar Manggis Jakarta"
 date: "2024-03-31"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

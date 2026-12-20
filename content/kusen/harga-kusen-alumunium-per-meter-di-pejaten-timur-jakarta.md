@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Pejaten Timur Jakarta"
 date: "2024-06-22"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "kusen"
 type: "service"

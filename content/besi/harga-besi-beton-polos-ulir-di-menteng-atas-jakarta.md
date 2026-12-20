@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Polos & Ulir Di Menteng Atas Jakarta"
 date: "2024-05-24"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "besi"
 type: "product"

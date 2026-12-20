@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Kecil Gratis Ongkir Ke Mampang Prapatan Jakarta"
 date: "2024-07-10"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bata"
 type: "product"

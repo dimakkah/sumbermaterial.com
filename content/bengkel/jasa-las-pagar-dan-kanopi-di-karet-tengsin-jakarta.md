@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Karet Tengsin Jakarta"
 date: "2024-10-11"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bengkel"
 type: "service"

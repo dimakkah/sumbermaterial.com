@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K225 Per m3 Di Tegal Parang Jakarta"
 date: "2024-09-05"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix"
 type: "product"

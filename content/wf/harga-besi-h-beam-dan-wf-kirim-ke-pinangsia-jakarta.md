@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Pinangsia Jakarta"
 date: "2024-10-03"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "wf"
 type: "product"

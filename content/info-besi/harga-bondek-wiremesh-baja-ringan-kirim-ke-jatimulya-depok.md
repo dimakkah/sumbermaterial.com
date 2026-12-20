@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Jatimulya Depok"
 date: "2024-09-25"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "info-besi"
 type: "product"

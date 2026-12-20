@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Duren Seribu Depok"
 date: "2024-10-17"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "info-besi"
 type: "product"

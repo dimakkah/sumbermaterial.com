@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Muaragembong Bekasi"
 date: "2024-08-10"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "wf"
 type: "product"

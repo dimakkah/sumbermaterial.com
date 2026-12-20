@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Kelapa Dua Wetan Jakarta"
 date: "2024-08-23"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "wf"
 type: "product"

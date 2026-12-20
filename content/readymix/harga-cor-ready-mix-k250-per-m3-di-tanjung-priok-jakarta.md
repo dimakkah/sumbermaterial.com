@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K250 Per m3 Di Tanjung Priok Jakarta"
 date: "2024-10-12"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix"
 type: "product"

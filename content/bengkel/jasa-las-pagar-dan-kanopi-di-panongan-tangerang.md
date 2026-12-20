@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Panongan Tangerang"
 date: "2024-10-03"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "bengkel"
 type: "service"

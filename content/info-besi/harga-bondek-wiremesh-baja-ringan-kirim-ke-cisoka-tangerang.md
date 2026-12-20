@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Cisoka Tangerang"
 date: "2024-07-31"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "info-besi"
 type: "product"

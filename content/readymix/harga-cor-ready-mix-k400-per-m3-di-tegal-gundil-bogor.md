@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K400 Per m3 Di Tegal Gundil Bogor"
 date: "2024-08-06"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix"
 type: "product"

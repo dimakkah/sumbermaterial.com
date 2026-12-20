@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K250 Per m3 Di Lemahabang Karawang"
 date: "2024-09-28"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix"
 type: "product"

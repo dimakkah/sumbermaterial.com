@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K500 Per m3 Di Harapan Mulya Jakarta"
 date: "2024-10-17"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix"
 type: "product"

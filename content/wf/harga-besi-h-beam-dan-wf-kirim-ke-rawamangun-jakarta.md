@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Rawamangun Jakarta"
 date: "2024-07-26"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "wf"
 type: "product"

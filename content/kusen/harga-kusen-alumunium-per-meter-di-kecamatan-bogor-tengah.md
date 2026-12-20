@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Kecamatan Bogor Tengah"
 date: "2024-08-03"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "kusen"
 type: "service"

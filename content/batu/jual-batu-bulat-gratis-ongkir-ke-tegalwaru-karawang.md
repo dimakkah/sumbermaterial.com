@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Bulat Gratis Ongkir Ke Tegalwaru Karawang"
 date: "2024-06-02"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

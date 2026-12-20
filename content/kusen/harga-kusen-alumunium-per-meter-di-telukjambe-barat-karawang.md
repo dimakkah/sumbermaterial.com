@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Telukjambe Barat Karawang"
 date: "2024-10-09"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "kusen"
 type: "service"

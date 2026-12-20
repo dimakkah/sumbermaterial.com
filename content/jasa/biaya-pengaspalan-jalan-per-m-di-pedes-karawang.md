@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Pedes Karawang"
 date: "2022-12-06"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "jasa"
 type: "service"

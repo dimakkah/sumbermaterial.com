@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Gelora Jakarta"
 date: "2024-05-28"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "besi"
 type: "product"

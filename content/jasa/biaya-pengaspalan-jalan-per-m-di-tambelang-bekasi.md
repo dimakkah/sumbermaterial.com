@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Tambelang Bekasi"
 date: "2024-02-14"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "jasa"
 type: "service"

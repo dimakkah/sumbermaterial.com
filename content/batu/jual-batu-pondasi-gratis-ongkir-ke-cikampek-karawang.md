@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Pondasi Gratis Ongkir Ke Cikampek Karawang"
 date: "2024-05-19"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

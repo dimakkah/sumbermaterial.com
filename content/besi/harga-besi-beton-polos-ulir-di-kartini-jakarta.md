@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Polos &amp; Ulir Di Kartini Jakarta"
 date: "2024-07-27"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "besi"
 type: "product"

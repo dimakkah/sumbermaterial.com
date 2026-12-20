@@ -1,7 +1,7 @@
 ---
 title: "Harga Kusen Alumunium Per Meter Di Tegalwaru Purwakarta"
 date: "2024-08-27"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "kusen"
 type: "service"

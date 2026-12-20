@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Split 2/3 Free Ongkir Ke Kalibaru Depok"
 date: "2024-02-19"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

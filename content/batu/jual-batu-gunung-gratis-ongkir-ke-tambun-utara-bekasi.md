@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Gunung Gratis Ongkir Ke Tambun Utara Bekasi"
 date: "2024-06-06"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

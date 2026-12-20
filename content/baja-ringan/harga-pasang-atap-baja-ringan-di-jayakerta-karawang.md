@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Jayakerta Karawang"
 date: "2022-07-09"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "baja-ringan"
 type: "service"

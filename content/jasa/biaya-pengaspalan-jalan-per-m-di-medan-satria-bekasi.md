@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Medan Satria Bekasi"
 date: "2024-08-12"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "jasa"
 type: "service"

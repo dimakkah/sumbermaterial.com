@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Belah Gratis Ongkir Ke Tambelang Bekasi"
 date: "2024-05-05"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "batu"
 type: "product"

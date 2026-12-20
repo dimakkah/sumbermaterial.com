@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K300 Per m3 Di Banyusari Karawang"
 date: "2024-07-27"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix"
 type: "product"

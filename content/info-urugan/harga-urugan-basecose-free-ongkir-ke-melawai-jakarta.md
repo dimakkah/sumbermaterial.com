@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Melawai Jakarta"
 date: "2024-09-28"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "info-urugan"
 type: "product"

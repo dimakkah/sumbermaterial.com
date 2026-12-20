@@ -1,7 +1,7 @@
 ---
 title: "Jasa Cor Lantai dan Jalan Per Meter Di Majalaya Karawang"
 date: "2022-12-17"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "jasa-cor"
 type: "service"

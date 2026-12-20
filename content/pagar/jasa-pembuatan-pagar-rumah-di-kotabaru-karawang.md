@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Kotabaru Karawang"
 date: "2022-11-30"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "pagar"
 type: "service"

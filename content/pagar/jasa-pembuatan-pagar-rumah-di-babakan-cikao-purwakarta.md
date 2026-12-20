@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Babakan Cikao Purwakarta"
 date: "2022-02-23"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "pagar"
 type: "service"
