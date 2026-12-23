@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Carenang Serang"
 date: "2022-05-21"
-lastmod: "2026-12-20"
+lastmod: "2026-12-23"
 categories: 
   - "baja-ringan"
 type: "service"
@@ -66,7 +66,7 @@ Jika panjang rangka atap 15 meter, lebar 10 meter, *overstack* 0.60 meter, dan k
 
 ### Menghitung Luas Datar
 
-Luas datar = (*overstack* + Panjang) x (Lebar + *overstack*) = (15 + 0.6 + 0.6) x (10 + 0.6 + 0.6) = 16.2 x 11.2 = 181.44 m²
+Luas datar = (*overstack* + Panjang) x (Lebar + *overstack*) = (15 + 0.6 + 0.6) x (10 + 0.6 + 0.6) = 16.2 x 11.2 = 181.44 m² Mitra yang berada di area berbeda juga bisa memesan, termasuk untuk [atap baja ringan di Cikeusal](/baja-ringan/harga-pasang-atap-baja-ringan-di-cikeusal-serang/).
 
 ### Menghitung Luas Miring
 
