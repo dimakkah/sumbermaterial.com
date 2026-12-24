@@ -41,19 +41,73 @@ function removeStaleYears(body, currentYear = new Date().getFullYear()) {
   return { body: lines.join('\n'), removed, years: [...years] };
 }
 
+// ── Tahun berjalan -> "tahun ini": penyebutan tahun sekarang (mis. "terbaru 2026") cepat usang, jadi diganti kata yang tidak pernah basi.
+const MONTHS = 'Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember';
+const MASK = /(\]\([^)]*\))|(https?:\/\/[^\s)"'<]+)|(\b(?:src|href|alt|table|class|id)="[^"]*")|(\/images\/[^\s)"']+)|(\{\{<[\s\S]*?>\}\})/g;
+function neutralizeYearLine(line, year) {
+  const Y = String(year);
+  if (!line.includes(Y)) return { text: line, count: 0 };
+  const heading = /^\s*#{1,6}\s/.test(line) || /<(caption|th)\b/i.test(line);   // judul bagian/tabel: huruf kapital tiap kata
+  const holes = []; const masked = line.replace(MASK, (m) => { holes.push(m); return `\u0000${holes.length - 1}\u0000`; });
+  let count = 0;
+  const ini = (title) => (title ? 'Tahun Ini' : 'tahun ini');
+  let t = masked
+    .replace(new RegExp(`\\b(Tahun|tahun)\\s+${Y}(?:\\s+(?:ini|Ini))?(?![\\d])`, 'g'), (m, w) => { count++; return w === 'Tahun' ? 'Tahun Ini' : 'tahun ini'; })
+    .replace(new RegExp(`\\b(${MONTHS})\\s+${Y}(?![\\d]|[-./,]\\d)`, 'g'), (m, mo) => { count++; return `${mo} ${ini(heading)}`; })
+    .replace(new RegExp(`(?<![\\d.,/-])${Y}(?![\\d]|[-./,]\\d)(?:\\s+(?:ini|Ini)\\b)?`, 'g'), () => { count++; return ini(heading); });
+  t = t.replace(/\u0000(\d+)\u0000/g, (m, i) => holes[Number(i)]);
+  return { text: t, count };
+}
+function neutralizeCurrentYear(text, year = new Date().getFullYear()) {
+  let count = 0; let fence = false;
+  const out = String(text).split('\n').map(line => {
+    if (/^\s*(```|~~~)/.test(line)) fence = !fence;
+    if (fence) return line;
+    const r = neutralizeYearLine(line, year); count += r.count; return r.text;
+  }).join('\n');
+  return { text: out, count };
+}
+
+// ── Header AI yang bocor ke isi: "JUDUL:/DESCRIPTION:/TAGS:/CATEGORIES:" (AI kadang melewatkan ARTIKEL_MULAI atau menaruh header di akhir)
+const META_LINE = /^(JUDUL|DESCRIPTION|TAGS|CATEGORIES)\s*:\s*(.*)$/;
+const YEAR_TAG = /(?<!\d)(19|20)\d{2}(?!\d)/;
+function extractMeta(body) {
+  const out = []; const meta = {}; let removed = 0;
+  for (const line of String(body).split('\n')) {
+    const m = line.trim().match(META_LINE);
+    if (!m) { out.push(line); continue; }
+    removed++;
+    if (m[1] === 'DESCRIPTION' && m[2].trim()) meta.description = m[2].trim();
+    if (m[1] === 'TAGS' && m[2].trim()) meta.tags = m[2].split(',').map(x => x.trim()).filter(x => x && !YEAR_TAG.test(x));
+  }
+  return { body: out.join('\n'), meta, removed };
+}
+/** Deskripsi cadangan (<=155 karakter) dari kalimat pembuka artikel — dipakai bila AI tidak menulis DESCRIPTION. */
+function fallbackDescription(body) {
+  const line = String(body).split('\n').find(l => l.trim() && !/^(#|\{\{<|!\[|<|[-*]\s|\|)/.test(l.trim())) || '';
+  let t = line.replace(/^\*\*[^*]+\*\*\s*[-–—]\s*(?:Mitra(?: Sumber Material)?(?: yang \w+)?\s*,\s*)?/i, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+  if (!t) return '';
+  t = t.charAt(0).toUpperCase() + t.slice(1);
+  let out = '';
+  for (const sn of t.split(/(?<=[.!?])\s+/)) { if ((out + ' ' + sn).trim().length > 155) break; out = (out + ' ' + sn).trim(); }
+  if (!out) out = t.slice(0, 152).replace(/\s+\S*$/, '').replace(/[,;:]$/, '') + '…';
+  return out;
+}
+
 // ── Pembuka rusak: AI membuka isi dengan heading ("## ..."), lalu script menempelkannya ke kalimat pembuka:
 //    "**Judul** - Mitra, ## Judul Bagian"  -> kalimat pembuka dibangun ulang dari paragraf pertama sesudahnya; heading yang menempel dibuang.
 function fixGluedOpening(body) {
   const lines = String(body).split('\n');
   const i = lines.findIndex(l => l.trim());
   if (i < 0) return { body, fixed: false };
-  const m = lines[i].match(/^(\*\*[^*\n]+\*\*\s*[-–—]\s*)([^#\n]*?)\s*,?\s*#{2,6}\s+\S.*$/);
+  const m = lines[i].match(/^(\*\*[^*\n]+\*\*\s*[-–—]\s*)([^#\n]*?)\s*,?\s*(?:#{2,6}\s+\S.*|[jJ][uU][dD][uU][lL]\s*:.*)$/);
   if (!m) return { body, fixed: false };
   const greet = m[2].replace(/[\s,]+$/, '').trim() || 'Mitra';
   let j = i + 1;
   while (j < lines.length && (!lines[j].trim() || /^(\{\{<|!\[|<)/.test(lines[j].trim()))) j++;       // lewati toc/gambar
   if (j >= lines.length || /^(#{1,6}\s|[-*]\s|\d+[.)]\s|\||\[)/.test(lines[j].trim())) return { body, fixed: false };
-  let p = lines[j].trim().replace(/^Mitra(?: Sumber Material)?(?: yang budiman)?\s*,\s*/i, '');
+  let p = lines[j].trim().replace(/^(?:Halo\s+|Hai\s+|Selamat datang,?\s+)?Mitra(?: Sumber Material)?(?: yang \w+)?\s*[,!.]\s*/i, '');
   if (/^[A-Z][a-z]/.test(p)) p = p[0].toLowerCase() + p.slice(1);
   lines[i] = `${m[1]}${greet}, ${p}`;
   lines.splice(j, 1);
@@ -169,9 +223,11 @@ function cleanBody(body) {
   const orig = String(body).replace(/\r\n/g, '\n');
   const info = { marker: hasMarker(orig), faq: 0, moved: false, extrasWords: 0, droppedExtras: false };
   let b = orig.replace(/^(#{2,6})[ \t]+#{2,6}[ \t]+/gm, '$1 ');
+  const em = extractMeta(b); b = em.body; info.meta = em.meta; info.metaRemoved = em.removed;
   const go = fixGluedOpening(b); b = go.body; info.openingFixed = go.fixed;                       // "### ### Judul" -> "### Judul"
   const f = removeFaq(b); b = f.body; info.faq = f.removed;
   b = stripMarkers(b);
+  const ny = neutralizeCurrentYear(b); b = ny.text; info.yearNeutralized = ny.count;
   const sy = removeStaleYears(b); b = sy.body; info.staleYears = sy.years; info.staleRemoved = sy.removed;
   if (info.marker || info.faq) {                                                     // hanya artikel yang pernah "diperpanjang" AI
     const r = relocateClosing(b);
@@ -183,13 +239,35 @@ function cleanBody(body) {
   return { body: b, info };
 }
 
-/** Bersihkan seluruh file .md (front matter dipertahankan). */
+/** Bersihkan seluruh file .md (front matter dipertahankan; description/tags kosong diisi dari header yang bocor). */
 function cleanFile(raw) {
   const m = String(raw).match(/^(---\r?\n[\s\S]*?\r?\n---\r?\n)([\s\S]*)$/);
-  const head = m ? m[1] : '';
+  let head = m ? m[1] : '';
   const body = m ? m[2] : String(raw);
   const r = cleanBody(body);
+  if (head) {
+    const q = (x) => String(x).replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+    if (/^description:\s*""\s*$/m.test(head)) {
+      const d = (r.info.meta && r.info.meta.description) || fallbackDescription(r.body);
+      if (d) { head = head.replace(/^description:\s*""\s*$/m, `description: "${q(d)}"`); r.info.descFilled = true; }
+    }
+    const tl = head.match(/^tags:\s*\[(.*)\]\s*$/m);
+    if (tl && r.info.meta && r.info.meta.tags && r.info.meta.tags.length && (tl[1].match(/"/g) || []).length <= 2) {
+      head = head.replace(/^tags:.*$/m, `tags: [${r.info.meta.tags.map(t => `"${q(t)}"`).join(', ')}]`); r.info.tagsFilled = true;
+    }
+    const cur = new Date().getFullYear();
+    head = head.replace(/^(description:\s*)(".*")\s*$/m, (mm, k, v) => { const n = neutralizeYearLine(v, cur); if (n.count) { r.info.yearNeutralized = (r.info.yearNeutralized || 0) + n.count; r.info.fmYear = true; return k + n.text; } return mm; });
+    head = head.replace(/^tags:\s*\[(.*)\]\s*$/m, (mm, inner) => {
+      const tags = [...inner.matchAll(/"((?:[^"\\]|\\.)*)"/g)].map(x => x[1]);
+      if (!tags.some(t => YEAR_TAG.test(t))) return mm;
+      const seen = new Set(); const fixed = [];
+      for (const t of tags) { const c = t.replace(/\s*(?<!\d)(?:19|20)\d{2}(?!\d)\s*/g, ' ').replace(/\s+/g, ' ').trim(); if (c && !seen.has(c.toLowerCase())) { seen.add(c.toLowerCase()); fixed.push(c); } }
+      r.info.fmYear = true; return `tags: [${fixed.map(t => `"${t}"`).join(', ')}]`;
+    });
+    if (r.info.fmYear) r.info.changed = true;
+    if (r.info.descFilled || r.info.tagsFilled || r.info.metaRemoved) r.info.changed = true;
+  }
   return { text: head + (head && !/^\s*\n/.test(r.body) ? '\n' : '') + r.body.replace(/^\n+/, head ? '\n' : ''), info: r.info };
 }
 
-module.exports = { fixGluedOpening, removeStaleYears, staleYearsIn, cleanBody, cleanFile, removeFaq, relocateClosing, stripMarkers, hasMarker, endsWithClosing, FAQ_HEAD, CLOSING_HEAD, MARKER_LINE };
+module.exports = { neutralizeCurrentYear, neutralizeYearLine, extractMeta, fallbackDescription, fixGluedOpening, removeStaleYears, staleYearsIn, cleanBody, cleanFile, removeFaq, relocateClosing, stripMarkers, hasMarker, endsWithClosing, FAQ_HEAD, CLOSING_HEAD, MARKER_LINE };

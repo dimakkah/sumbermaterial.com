@@ -1568,7 +1568,8 @@ function parseAndSave(raw, keyword, slug, imagePath, greeting, relatedCandidates
     if (inBody) body += line + '\n';
   }
 
-  if (!body.trim()) body = raw;
+  if (!body.trim()) body = raw;                              // AI melewatkan ARTIKEL_MULAI -> pakai seluruh keluaran
+  body = ArticleClean.extractMeta(body).body;                // ...tetapi baris header (JUDUL:/DESCRIPTION:/TAGS:) tidak boleh ikut ke isi
   body = stripTrailingMarkers(body);
   body = ArticleClean.cleanBody(body).body;                 // jaring pengaman: tanpa FAQ/penanda AI, satu penutup di ujung
   body = ensureBrandOpening(body, title, greeting);
@@ -1649,6 +1650,8 @@ function parseAndSave(raw, keyword, slug, imagePath, greeting, relatedCandidates
   const tagToml = tags.map(t => `"${t}"`).join(', ');
 
   const safeTitle = yamlEscape(title);
+  if (!String(desc || '').trim()) desc = ArticleClean.fallbackDescription(body);   // AI tidak menulis DESCRIPTION -> dari kalimat pembuka
+  desc = ArticleClean.neutralizeCurrentYear(desc).text;                              // "terbaru 2026" -> "terbaru tahun ini"
   const safeDesc  = yamlEscape(desc);
   const frontMatter = `---
 title: "${safeTitle}"

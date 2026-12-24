@@ -262,6 +262,7 @@ function auditOne(file, raw, art, boilerFlags) {
   const faqN = AC.removeFaq(body).removed;
   if (faqN) { structPenalty += 5; add('medium', 'ada-faq', `Ada ${faqN} bagian FAQ/"Pertanyaan ..." (ciri artikel buatan AI).`, 'Jalankan "Clean Articles".'); }
   { const c = AC.cleanBody(body); if (c.info.moved) { structPenalty += 5; add('medium', 'penutup-tidak-di-ujung', 'Isi tambahan berada setelah penutup (penutup ganda/di tengah).', 'Jalankan "Clean Articles".'); } }
+  if (AC.extractMeta(body).removed) { structPenalty += 10; add('high', 'header-ai-bocor', 'Baris header AI (JUDUL:/DESCRIPTION:/TAGS:) ikut tertulis di isi artikel.', 'Jalankan "Clean Articles".'); }
   if (AC.fixGluedOpening(body).fixed) { structPenalty += 10; add('high', 'pembuka-rusak', 'Kalimat pembuka terputus: heading ("## ...") menempel di kalimat pembuka.', 'Jalankan "Clean Articles".'); }
   { const sy = AC.removeStaleYears(body); if (sy.removed) { structPenalty += 5; add('medium', 'tahun-usang', `Kalimat menyebut tahun usang (${sy.years.join(', ')}) — terbaca kadaluarsa.`, 'Jalankan "Clean Articles".'); } }
   const score = Math.max(0, round(Object.values(dims).reduce((a, d) => a + d[0], 0) - structPenalty));
