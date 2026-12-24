@@ -3785,5 +3785,19 @@
     "matchedTitle": "Memahami Pasir Bangka untuk Cor sebelum Memesan",
     "taggedAt": "2026-12-22T13:15:16.776Z",
     "algoVersion": 2
+  },
+  "harga besi behel 12 mm per batang": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-besi-behel-16mm-per-batang.md",
+    "matchedTitle": "Harga Besi Behel 16mm per Batang Berdasarkan Jenis dan Ukurannya",
+    "taggedAt": "2026-12-24T12:59:57.524Z",
+    "algoVersion": 2
+  },
+  "jasa tukang las pagar": {
+    "reason": "similar to existing article",
+    "matchedFile": "biaya-las-pagar-patah.md",
+    "matchedTitle": "Biaya Las Pagar Patah dan Cara Menghitung Kebutuhan Material",
+    "taggedAt": "2026-12-24T12:59:57.547Z",
+    "algoVersion": 2
   }
 }
