@@ -3799,5 +3799,19 @@
     "matchedTitle": "Biaya Las Pagar Patah dan Cara Menghitung Kebutuhan Material",
     "taggedAt": "2026-12-24T12:59:57.547Z",
     "algoVersion": 2
+  },
+  "1 bata berapa meter": {
+    "reason": "similar to existing article",
+    "matchedFile": "1-bata-itu-berapa-meter-persegi.md",
+    "matchedTitle": "1 Bata Itu Berapa Meter Persegi? Ini Dasar yang Perlu Dipahami",
+    "taggedAt": "2026-12-25T12:53:29.891Z",
+    "algoVersion": 2
+  },
+  "satuan pembelian pasir": {
+    "reason": "similar to existing article",
+    "matchedFile": "satuan-beli-pasir.md",
+    "matchedTitle": "Satuan Beli Pasir? Cek Dulu Hal Ini",
+    "taggedAt": "2026-12-25T12:53:29.957Z",
+    "algoVersion": 2
   }
 }
