@@ -2,6 +2,12 @@
 const redirectMap = {
 "/blog/harga-hebel-7-cm-per-biji/": "/blog/harga-hebel-7-cm/",
 "/blog/cimangkok-daerah-mana/": "/product/harga-jual-pasir-cimangkok-terbaru/",
+"/blog/harga-besi-8mm-per-batang-2026/": "/blog/harga-besi-8mm-per-batang/",
+"/blog/harga-besi-10-per-batang-2023/": "/blog/harga-besi-10-per-batang/",
+"/blog/harga-besi-beton-2022/": "/blog/harga-besi-beton/",
+"/blog/harga-hebel-2026/": "/blog/harga-hebel/",
+"/blog/harga-hebel-per-kubik-karawang-2026/": "/blog/harga-hebel-per-kubik-karawang/",
+"/blog/harga-pasir-pasang-per-m3-2026/": "/blog/harga-pasir-pasang-per-m3/",
 "/bengkel/borongan-pembuatan-kanopi-baja-ringan-di-pluit-jakarta/?amp": "/baja-ringan/harga-pasang-atap-baja-ringan-di-pluit-jakarta/amp/",
 "/bengkel/harga-kanopi-per-meter-di-kemiri-muka-depok/": "/kanopi/harga-kanopi-per-meter-di-kemiri-muka-depok/",
 "/bengkel/harga-kanopi-per-meter-di-kukusan-depok/?add-to-cart=25966": "/kanopi/harga-kanopi-per-meter-di-kukusan-depok/",
