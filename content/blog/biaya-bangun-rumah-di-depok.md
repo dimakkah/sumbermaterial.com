@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah di Depok dan Faktor yang Memengaruhinya"
 date: "2026-11-30"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -35,7 +35,7 @@ Pemilihan material adalah kunci utama dalam mengendalikan biaya bangun rumah. Ad
 Berikut gambaran estimasi harga per meter persegi (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra):
 
 <table class="table">
-  <caption>Estimasi Biaya Bangun Rumah per Meter Persegi di Depok (2026)</caption>
+  <caption>Estimasi Biaya Bangun Rumah per Meter Persegi di Depok (Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Pekerjaan</th><th>Biaya Estimasi (Rp/m²)</th><th>Keterangan</th></tr>
   </thead>

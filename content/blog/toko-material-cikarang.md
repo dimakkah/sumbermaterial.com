@@ -1,7 +1,7 @@
 ---
 title: "Hal yang Perlu Dipastikan pada Toko Material Cikarang"
 date: "2026-10-06"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -37,12 +37,12 @@ Apa saja material bangunan yang paling banyak dicari di toko material Cikarang? 
 
 ![Tumpukan pasir dan batu di area penyimpanan material](/images/blog/toko-material-cikarang.jpg)
 
-### Estimasi Harga Material Bangunan di Cikarang (2026)
+### Estimasi Harga Material Bangunan di Cikarang (Tahun Ini)
 
-Harga material bangunan di Cikarang bisa bervariasi tergantung pada jenis material, kualitas, dan supplier. Berikut adalah estimasi harga material bangunan per April 2026 (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.):
+Harga material bangunan di Cikarang bisa bervariasi tergantung pada jenis material, kualitas, dan supplier. Berikut adalah estimasi harga material bangunan per April tahun ini (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.):
 
 <table class="table">
-  <caption>Estimasi Harga Material Bangunan Cikarang 2026</caption>
+  <caption>Estimasi Harga Material Bangunan Cikarang Tahun Ini</caption>
   <thead>
     <tr><th>Material</th><th>Satuan</th><th>Harga (Estimasi)</th></tr>
   </thead>

@@ -1,7 +1,7 @@
 ---
 title: "Mengenal Jenis dan Ukuran Nama Lain Batu Split"
 date: "2026-09-19"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -48,7 +48,7 @@ Ukuran batu split sangat memengaruhi kegunaannya. Secara umum, ada beberapa ukur
 | 40/60 mm    | Pondasi bangunan, stabilisasi tanah, material timbunan.                   |
 | 60/80 mm    | Stabilisasi tanah, material timbunan, saluran drainase besar.             |
 
-Harga batu split sendiri bervariasi tergantung ukuran, lokasi, dan penjual. Sebagai gambaran, harga batu split ukuran 5/20 mm di wilayah Jabodetabek berkisar antara Rp 180.000 – Rp 250.000 per ton (estimasi 2026). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Harga batu split sendiri bervariasi tergantung ukuran, lokasi, dan penjual. Sebagai gambaran, harga batu split ukuran 5/20 mm di wilayah Jabodetabek berkisar antara Rp 180.000 – Rp 250.000 per ton (estimasi tahun ini). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Memilih Batu Split yang Tepat untuk Proyek Anda
 

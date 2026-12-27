@@ -1,11 +1,11 @@
 ---
 title: "Harga Batako di Palembang dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-12-03"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batako di Palembang terbaru 2026? Dapatkan penawaran terbaik dari Sumber Material. Konsultasi gratis & pengiriman cepat di Jabodetabek dan sekitarnya!"
+description: "Harga batako di Palembang terbaru tahun ini? Dapatkan penawaran terbaik dari Sumber Material. Konsultasi gratis & pengiriman cepat di Jabodetabek dan sekitarnya!"
 featured_image: "/images/blog/harga-batako-di-palembang.jpg"
 tags: ["harga batako", "batako Palembang", "jual batako", "material bangunan", "Sumber Material"]
 keywords: "harga batako di palembang"

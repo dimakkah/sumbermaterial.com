@@ -1,10 +1,11 @@
 ---
 title: "Sebelum Membandingkan Harga Split 1 2 per Kubik, Cek Dulu Hal Ini"
 date: "2026-12-20"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga split 1 dan 2 per kubik terbaru 2026 untuk proyek Anda. Dapatkan penawaran terbaik, tips perhitungan, dan solusi lengkap material bangunan dari Sumber Material!"
+description: "Harga split 1 dan 2 per kubik terbaru tahun ini untuk proyek Anda. Dapatkan penawaran terbaik, tips perhitungan, dan solusi lengkap material bangunan dari Sumber Material!"
 featured_image: "/images/blog/harga-split-23-per-kubik.jpg"
 tags: ["harga split", "split 1 kubik", "split 2 kubik", "material bangunan", "urug"]
 keywords: "harga split 1 2 per kubik"

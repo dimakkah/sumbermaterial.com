@@ -1,11 +1,11 @@
 ---
 title: "Kenapa Harga Batu Gunung 1 Kubik Bisa Berbeda di Tiap Penjual?"
 date: "2026-11-20"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu gunung 1 kubik terbaru 2026? Dapatkan estimasi biaya, jenis batu gunung, serta tips hemat & penawaran terbaik dari Sumber Material Jabodetabek."
+description: "Harga batu gunung 1 kubik terbaru tahun ini? Dapatkan estimasi biaya, jenis batu gunung, serta tips hemat & penawaran terbaik dari Sumber Material Jabodetabek."
 featured_image: "/images/blog/harga-batu-gunung-1-ret.jpg"
 tags: ["harga batu gunung", "batu gunung per kubik", "jual batu gunung", "supplier batu gunung", "harga material bangunan"]
 keywords: "harga batu gunung 1 kubik"
@@ -24,7 +24,7 @@ Batu gunung adalah material penting dalam berbagai proyek konstruksi, mulai dari
 
 Ada beberapa jenis batu gunung yang umum digunakan dalam konstruksi, masing-masing dengan karakteristik dan harga yang berbeda. Beberapa yang paling sering dicari adalah batu split, batu belah, dan batu sirtu. Batu split biasanya digunakan untuk lapisan pondasi, jalan, atau drainase. Harganya cenderung lebih stabil karena proses produksinya yang relatif standar. Sedangkan batu belah, yang sering dipakai untuk pekerjaan dinding penahan atau pondasi, bisa lebih mahal tergantung tingkat kesulitan pembelahannya. Lalu ada batu sirtu (pasir urug) yang umumnya lebih ekonomis dan digunakan untuk pengurugan.
 
-Untuk memberikan gambaran, harga batu gunung per kubik di wilayah Jabodetabek pada tahun 2026 ini berkisar antara Rp 180.000 hingga Rp 350.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra. Perbedaan harga ini sangat dipengaruhi oleh jenis batu, jarak pengiriman, dan volume pemesanan. Semakin besar volume yang Anda pesan, biasanya semakin baik harga yang bisa Kami tawarkan.
+Untuk memberikan gambaran, harga batu gunung per kubik di wilayah Jabodetabek pada tahun ini berkisar antara Rp 180.000 hingga Rp 350.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra. Perbedaan harga ini sangat dipengaruhi oleh jenis batu, jarak pengiriman, dan volume pemesanan. Semakin besar volume yang Anda pesan, biasanya semakin baik harga yang bisa Kami tawarkan.
 
 ## Jenis Batu Gunung yang Tersedia di Sumber Material
 

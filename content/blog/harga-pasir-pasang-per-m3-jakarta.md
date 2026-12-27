@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasir Pasang per m3 Jakarta Berdasarkan Jenis dan Ukurannya"
 date: "2026-10-14"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -36,7 +36,7 @@ Selain jenis, faktor lain yang memengaruhi harga antara lain:
 - **Permintaan Pasar:** Hukum ekonomi berlaku – saat permintaan tinggi, harga cenderung naik.
 - **Kondisi Cuaca:** Cuaca buruk dapat menghambat proses pengiriman dan meningkatkan biaya.
 
-### Estimasi Harga Pasir Pasang Per M3 Jakarta (2026)
+### Estimasi Harga Pasir Pasang Per M3 Jakarta (Tahun Ini)
 
 Untuk memberikan gambaran, berikut estimasi harga pasir pasang per m3 di Jakarta pada tahun ini:
 

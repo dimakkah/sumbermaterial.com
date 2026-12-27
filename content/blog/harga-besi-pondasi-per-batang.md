@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Pondasi per Batang, Cara Menghitung dan Memesannya"
 date: "2026-10-21"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -26,9 +26,9 @@ Mitra, ada beberapa jenis besi pondasi yang umum digunakan dalam konstruksi. Mas
 
 Selain itu, diameter besi juga memengaruhi harga. Semakin besar diameternya, semakin kuat besi tersebut, dan tentu saja, harganya juga akan lebih mahal. Ukuran yang umum digunakan untuk pondasi rumah antara 8mm hingga 16mm. Ada juga besi beton dengan standar SNI yang berbeda-beda, misalnya besi polos PSI, besi ulir U40, atau U50. Standar ini menunjukkan kekuatan tarik besi tersebut.
 
-## Estimasi Harga Besi Pondasi Per Batang di Tahun 2026
+## Estimasi Harga Besi Pondasi Per Batang di Tahun Ini
 
-Harga besi pondasi per batang bisa sangat bervariasi tergantung beberapa faktor, seperti merek, kualitas, ukuran, dan lokasi pembelian. Untuk memberikan gambaran, berikut ini estimasi harga per batang (per April 2026):
+Harga besi pondasi per batang bisa sangat bervariasi tergantung beberapa faktor, seperti merek, kualitas, ukuran, dan lokasi pembelian. Untuk memberikan gambaran, berikut ini estimasi harga per batang (per April tahun ini):
 
 - **Besi Polos Diameter 8mm:** Mulai dari Rp 30.000 – Rp 40.000 per batang
 - **Besi Polos Diameter 10mm:** Mulai dari Rp 40.000 – Rp 50.000 per batang

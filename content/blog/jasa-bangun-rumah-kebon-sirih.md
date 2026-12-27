@@ -1,11 +1,11 @@
 ---
 title: "Memilih Jasa Bangun Rumah Kebon Sirih yang Sesuai Kebutuhan Proyek"
 date: "2026-10-17"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
-description: "Jasa bangun rumah Kebon Sirih terpercaya dengan estimasi biaya terbaru 2026. Dapatkan kontraktor berpengalaman dan material berkualitas dari Sumber Material."
+description: "Jasa bangun rumah Kebon Sirih terpercaya dengan estimasi biaya terbaru tahun ini. Dapatkan kontraktor berpengalaman dan material berkualitas dari Sumber Material."
 featured_image: "/images/bangunan/jasa-bangun-rumah-minimalis-8.png"
 tags: ["jasa bangun rumah kebon sirih", "kontraktor kebon sirih", "biaya bangun rumah", "renovasi rumah kebon sirih", "sumber material"]
 keywords: "jasa bangun rumah kebon sirih"
@@ -24,7 +24,7 @@ Memang, biaya membangun rumah bisa bervariasi tergantung banyak faktor. Nah, di 
 
 ## Estimasi Biaya Jasa Bangun Rumah Kebon Sirih per Meter Persegi
 
-Sebagai gambaran, biaya jasa bangun rumah di Kebon Sirih per meter persegi pada tahun 2026 berkisar antara Rp 3.500.000 hingga Rp 6.000.000. Rentang harga ini cukup lebar karena dipengaruhi oleh beberapa hal penting. Salah satunya adalah kualitas material yang digunakan. Jika Mitra Sumber Material memilih material standar, biaya akan cenderung lebih rendah. Namun, jika menginginkan material premium dengan kualitas tinggi, tentu biayanya akan lebih tinggi.
+Sebagai gambaran, biaya jasa bangun rumah di Kebon Sirih per meter persegi pada tahun ini berkisar antara Rp 3.500.000 hingga Rp 6.000.000. Rentang harga ini cukup lebar karena dipengaruhi oleh beberapa hal penting. Salah satunya adalah kualitas material yang digunakan. Jika Mitra Sumber Material memilih material standar, biaya akan cenderung lebih rendah. Namun, jika menginginkan material premium dengan kualitas tinggi, tentu biayanya akan lebih tinggi.
 
 Selain material, desain rumah juga berpengaruh signifikan. Rumah dengan desain kompleks, banyak detail arsitektur, atau penggunaan material khusus (seperti batu alam) akan membutuhkan biaya pembangunan yang lebih besar dibandingkan rumah minimalis dengan desain sederhana. Kondisi tanah juga berperan penting. Tanah yang perlu dilakukan pengurugan atau perbaikan akan menambah biaya persiapan lahan.
 
@@ -39,7 +39,7 @@ Kedua, reputasi dan pengalaman kontraktor. Kontraktor yang sudah berpengalaman b
 Ketiga, jenis material bangunan. Seperti yang sudah Kami sebutkan sebelumnya, pilihan material sangat memengaruhi biaya. Berikut adalah tabel perbandingan harga beberapa material bangunan umum:
 
 <table class="table">
-  <caption>Perbandingan Harga Material Bangun Rumah (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Material Bangun Rumah (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Material</th><th>Harga per Unit (Estimasi)</th><th>Keterangan</th></tr>
   </thead>

@@ -1,10 +1,11 @@
 ---
 title: "Harga Besi Beton 12mm per Batang untuk Rumah Tinggal dan Ruko"
 date: "2026-12-12"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi beton 12mm per batang terbaru 2026 dari Sumber Material. Dapatkan penawaran terbaik, konsultasi gratis, dan pengiriman cepat ke Jabodetabek!"
+description: "Harga besi beton 12mm per batang terbaru tahun ini dari Sumber Material. Dapatkan penawaran terbaik, konsultasi gratis, dan pengiriman cepat ke Jabodetabek!"
 featured_image: "/images/besi/jual-besi-beton-ulir-dan-polos-14.png"
 tags: ["harga besi beton", "besi beton 12mm", "jual besi beton", "supplier besi beton", "harga material bangunan"]
 keywords: "harga besi beton 12mm per batang"

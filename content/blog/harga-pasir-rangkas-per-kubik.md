@@ -1,11 +1,11 @@
 ---
 title: "Harga Pasir Rangkas per Kubik dan Perhitungan Kebutuhan Proyek"
 date: "2026-09-22"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir rangkas per kubik terbaru 2026. Dapatkan estimasi biaya, tips menghitung kebutuhan pasir, dan rekomendasi supplier terpercaya di Jabodetabek."
+description: "Harga pasir rangkas per kubik terbaru tahun ini. Dapatkan estimasi biaya, tips menghitung kebutuhan pasir, dan rekomendasi supplier terpercaya di Jabodetabek."
 featured_image: "/images/blog/harga-pasir-pantai-per-kubik.jpg"
 tags: ["harga pasir rangkas", "pasir rangkas per kubik", "jual pasir rangkas", "harga material bangunan", "supplier pasir"]
 keywords: "harga pasir rangkas per kubik"

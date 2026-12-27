@@ -1,11 +1,11 @@
 ---
 title: "Harga Batu Split 2 3 per kg untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-11-27"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu split 2 3 per kg terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material, supplier terpercaya di Jabodetabek. Cek info lengkapnya!"
+description: "Harga batu split 2 3 per kg terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material, supplier terpercaya di Jabodetabek. Cek info lengkapnya!"
 featured_image: "/images/batu/batu-split-cor-koral-10.png"
 tags: ["harga batu split", "batu split 2 3", "jual batu split", "supplier batu split", "harga material bangunan"]
 keywords: "harga batu split 2 3 per kg"

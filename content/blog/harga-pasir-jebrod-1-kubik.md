@@ -1,7 +1,7 @@
 ---
 title: "Mengapa Harga Pasir Jebrod 1 Kubik Perlu Dicek Ulang saat Memesan?"
 date: "2026-10-02"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -34,9 +34,9 @@ Sebagai gambaran, berikut ini beberapa faktor yang perlu Anda perhatikan:
 - **Jarak Pengiriman:** Semakin jauh jarak tempuh, semakin tinggi biaya transportasi.
 - **Kondisi Pasar:** Permintaan dan penawaran di pasar juga bisa mempengaruhi harga.
 
-### Estimasi Harga Pasir Jebrod 1 Kubik di Tahun 2026
+### Estimasi Harga Pasir Jebrod 1 Kubik di Tahun Ini
 
-Oke, sekarang kita masuk ke inti pertanyaan: berapa sih estimasi harga pasir jebrod 1 kubik di tahun 2026 ini?  Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.  Berdasarkan data dan pengalaman Kami, berikut kisaran harga yang mungkin Anda temui:
+Oke, sekarang kita masuk ke inti pertanyaan: berapa sih estimasi harga pasir jebrod 1 kubik di tahun ini?  Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.  Berdasarkan data dan pengalaman Kami, berikut kisaran harga yang mungkin Anda temui:
 
 - **Harga dasar pasir jebrod per kubik:** Mulai dari Rp 350.000 hingga Rp 500.000.
 - **Biaya pengiriman per jarak:** Tergantung jarak tempuh, bisa mulai dari Rp 50.000 hingga Rp 200.000 per rit.

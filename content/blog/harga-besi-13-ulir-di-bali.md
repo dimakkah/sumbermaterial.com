@@ -1,11 +1,11 @@
 ---
 title: "Harga Besi 13 Ulir di Bali Berdasarkan Jenis dan Ukurannya"
 date: "2026-11-02"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 13 ulir di Bali terbaru 2026. Dapatkan penawaran terbaik, informasi ukuran, dan layanan pengiriman langsung ke lokasi proyek Anda dari Sumber Material!"
+description: "Harga besi 13 ulir di Bali terbaru tahun ini. Dapatkan penawaran terbaik, informasi ukuran, dan layanan pengiriman langsung ke lokasi proyek Anda dari Sumber Material!"
 featured_image: "/images/blog/harga-besi-8-di-bali.jpg"
 tags: ["harga besi 13", "besi ulir bali", "jual besi 13", "harga besi bangunan", "supplier besi bali"]
 keywords: "harga besi 13 ulir di bali"
@@ -39,7 +39,7 @@ Besi 13 ulir tersedia dalam berbagai panjang, umumnya 8 meter atau 12 meter. Mat
 
 ![Besi 13 Ulir](/images/blog/harga-besi-8-di-bali.jpg)
 
-Sebagai gambaran, harga besi 13 ulir di Bali pada awal tahun 2026 ini berkisar antara Rp 10.000 – Rp 12.000 per kilogram (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra). Untuk proyek yang membutuhkan volume besar, Kami sarankan untuk segera menghubungi Kami agar bisa mendapatkan harga khusus.
+Sebagai gambaran, harga besi 13 ulir di Bali pada awal tahun ini berkisar antara Rp 10.000 – Rp 12.000 per kilogram (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra). Untuk proyek yang membutuhkan volume besar, Kami sarankan untuk segera menghubungi Kami agar bisa mendapatkan harga khusus.
 
 ## Pesan Besi 13 Ulir Sekarang – Prosesnya Mudah dan Cepat!
 

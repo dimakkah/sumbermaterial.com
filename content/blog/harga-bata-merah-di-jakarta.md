@@ -1,11 +1,11 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Bata Merah di Jakarta"
 date: "2026-09-30"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga bata merah di jakarta terbaru 2026? Dapatkan info lengkap, tips memilih kualitas terbaik, dan estimasi biaya bangunan dari Sumber Material."
+description: "Harga bata merah di jakarta terbaru tahun ini? Dapatkan info lengkap, tips memilih kualitas terbaik, dan estimasi biaya bangunan dari Sumber Material."
 featured_image: "/images/bata/bata-merah-oven-20.png"
 tags: ["harga bata merah", "bata merah jakarta", "material bangunan", "harga material bangunan", "jual bata merah"]
 keywords: "harga bata merah di jakarta"
@@ -22,7 +22,7 @@ draft: false
 
 Harga bata merah di Jakarta bervariasi tergantung beberapa faktor. Kualitas bata, ukuran, lokasi pemasok, dan volume pembelian menjadi penentu utama. Biasanya, Anda akan menemukan dua jenis bata merah yang umum: bata merah biasa dan bata merah jumbo. Bata merah jumbo tentu saja lebih efisien karena ukurannya lebih besar, sehingga bisa menghemat waktu dan biaya pemasangan.
 
-Sebagai gambaran, berikut ini estimasi harga bata merah per buah di Jakarta (per Oktober 2026):
+Sebagai gambaran, berikut ini estimasi harga bata merah per buah di Jakarta (per Oktober tahun ini):
 
 - **Bata Merah Standar:** Mulai dari Rp 400 – Rp 600 per buah
 - **Bata Merah Jumbo:** Mulai dari Rp 800 – Rp 1.200 per buah

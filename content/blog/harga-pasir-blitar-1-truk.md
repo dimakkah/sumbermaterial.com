@@ -1,11 +1,11 @@
 ---
 title: "Panduan Singkat Membaca Harga Pasir Blitar 1 Truk"
 date: "2026-11-15"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir Blitar 1 truk terbaru 2026? Dapatkan estimasi biaya, tips memilih kualitas, dan penawaran terbaik dari Sumber Material untuk proyek Anda."
+description: "Harga pasir Blitar 1 truk terbaru tahun ini? Dapatkan estimasi biaya, tips memilih kualitas, dan penawaran terbaik dari Sumber Material untuk proyek Anda."
 featured_image: "/images/blog/harga-pasir-blitar-1-truk.jpg"
 tags: ["harga pasir blitar", "pasir blitar", "harga pasir truk", "jual pasir blitar", "supplier pasir blitar"]
 keywords: "harga pasir blitar 1 truk"

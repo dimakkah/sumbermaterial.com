@@ -1,11 +1,11 @@
 ---
 title: "Harga Pasir Cimalaka 1 Truk, Apa yang Sudah dan Belum Termasuk?"
 date: "2026-10-29"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir cimalaka 1 truk terbaru 2026 dari Sumber Material. Dapatkan penawaran terbaik, kualitas terjamin, dan pengiriman cepat ke Jabodetabek. Konsultasi gratis!"
+description: "Harga pasir cimalaka 1 truk terbaru tahun ini dari Sumber Material. Dapatkan penawaran terbaik, kualitas terjamin, dan pengiriman cepat ke Jabodetabek. Konsultasi gratis!"
 featured_image: "/images/blog/pasir-cimalaka-sumedang.jpg"
 tags: ["harga pasir cimalaka", "pasir cimalaka 1 truk", "jual pasir cimalaka", "material bangunan cimalaka", "harga pasir bangunan"]
 keywords: "harga pasir cimalaka 1 truk"

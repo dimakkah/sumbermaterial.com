@@ -1,7 +1,7 @@
 ---
 title: "Apa Saja yang Menentukan Harga Batu Split 1/2 Colt?"
 date: "2026-10-13"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -32,7 +32,7 @@ Harga batu split 1/2 colt tidaklah statis, melainkan dipengaruhi oleh beberapa f
 - **Kondisi Pasar:** Fluktuasi harga bahan bakar dan kondisi ekonomi secara umum dapat memengaruhi harga batu split.
 - **Supplier:** Setiap supplier memiliki kebijakan harga yang berbeda. Membandingkan harga dari beberapa supplier akan membantu Anda mendapatkan penawaran terbaik.
 
-### Estimasi Harga Batu Split 1/2 Colt di Jabodetabek (2026)
+### Estimasi Harga Batu Split 1/2 Colt di Jabodetabek (Tahun Ini)
 
 Sebagai gambaran, berikut estimasi harga batu split 1/2 colt di wilayah Jabodetabek dan sekitarnya:
 

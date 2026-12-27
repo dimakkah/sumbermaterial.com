@@ -1,10 +1,11 @@
 ---
 title: "Kenapa Harga Pasir Rangkas 1 Truk Bisa Berbeda di Tiap Penjual?"
 date: "2026-12-16"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir rangkas 1 truk terbaru 2026 untuk proyek Jabodetabek. Dapatkan penawaran terbaik, kualitas terjamin, & pengiriman cepat dari Sumber Material."
+description: "Harga pasir rangkas 1 truk terbaru tahun ini untuk proyek Jabodetabek. Dapatkan penawaran terbaik, kualitas terjamin, & pengiriman cepat dari Sumber Material."
 featured_image: "/images/blog/harga-pasir-rangkas-1-engkel.jpg"
 tags: ["harga pasir rangkas", "pasir rangkas 1 truk", "jual pasir rangkas", "supplier pasir rangkas", "material bangunan"]
 keywords: "harga pasir rangkas 1 truk"

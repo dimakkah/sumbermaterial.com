@@ -1,11 +1,11 @@
 ---
 title: "Cek Harga Batu Gunung 1 Ret sebelum Menyusun Anggaran"
 date: "2026-11-19"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu gunung 1 ret terbaru 2026? Dapatkan info update ukuran, jenis, dan tips membeli batu gunung 1 ret terbaik untuk proyek Anda. Hubungi Sumber Material!"
+description: "Harga batu gunung 1 ret terbaru tahun ini? Dapatkan info update ukuran, jenis, dan tips membeli batu gunung 1 ret terbaik untuk proyek Anda. Hubungi Sumber Material!"
 featured_image: "/images/blog/harga-batu-gunung-1-ret.jpg"
 tags: ["harga batu gunung", "batu gunung 1 ret", "material konstruksi", "harga material bangunan", "jual batu gunung"]
 keywords: "harga batu gunung 1 ret"

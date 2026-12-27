@@ -1,7 +1,7 @@
 ---
 title: "Cara Memilih Jual Urugan Terdekat yang Sesuai Kebutuhan"
 date: "2026-10-20"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -47,7 +47,7 @@ Harga urugan bisa bervariasi tergantung beberapa faktor, antara lain:
 - **Kualitas Urugan:** Urugan berkualitas tinggi dengan kandungan material yang baik tentu akan lebih mahal.
 - **Kondisi Pasar:** Harga material bangunan fluktuatif dan bisa berubah sewaktu-waktu sesuai dengan kondisi pasar.
 
-Sebagai gambaran, berikut estimasi harga urugan per meter kubik (m3) di Jabodetabek pada tahun 2026 (perlu diingat, harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra):
+Sebagai gambaran, berikut estimasi harga urugan per meter kubik (m3) di Jabodetabek pada tahun ini (perlu diingat, harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra):
 
 ![Perbandingan Harga Urugan Per M3 di Jabodetabek](/images/blog/jual-urugan-terdekat.jpg)
 

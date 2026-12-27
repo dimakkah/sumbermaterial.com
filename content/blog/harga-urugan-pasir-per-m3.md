@@ -1,11 +1,11 @@
 ---
 title: "Cara Membandingkan Harga Urugan Pasir per m3 dari Beberapa Penjual"
 date: "2026-11-02"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga urugan pasir per m3 terbaru 2026? Dapatkan estimasi biaya, tips memilih jenis pasir urugan yang tepat, dan layanan pengiriman pasir urug terpercaya dari Sumber Material."
+description: "Harga urugan pasir per m3 terbaru tahun ini? Dapatkan estimasi biaya, tips memilih jenis pasir urugan yang tepat, dan layanan pengiriman pasir urug terpercaya dari Sumber Material."
 featured_image: "/images/blog/harga-urugan-pasir-bawah-pondasi-per-m3.jpg"
 tags: ["harga urugan pasir", "urugan pasir per m3", "pasir urug", "jasa urug pasir", "biaya urugan pasir"]
 keywords: "harga urugan pasir per m3"

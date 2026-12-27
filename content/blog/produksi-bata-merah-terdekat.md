@@ -1,7 +1,7 @@
 ---
 title: "Produksi Bata Merah Terdekat untuk Renovasi dan Bangunan Baru"
 date: "2026-09-28"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -47,7 +47,7 @@ Selain jenisnya, ukuran bata merah juga bervariasi. Ukuran standar bata merah ad
 
 Anda sebagai Mitra Sumber Material perlu mempertimbangkan kebutuhan proyek Anda sebelum memilih jenis dan ukuran bata merah. Jika Anda membangun dinding yang membutuhkan kekuatan ekstra, bata merah press mungkin menjadi pilihan yang lebih baik.
 
-## Estimasi Harga Bata Merah Terdekat di Jabodetabek (2026)
+## Estimasi Harga Bata Merah Terdekat di Jabodetabek (Tahun Ini)
 
 Harga bata merah di Jabodetabek bervariasi tergantung pada jenis, ukuran, dan lokasi produsen. Secara umum, harga bata merah biasa berkisar antara Rp 400.000 – Rp 600.000 per 1000 buah. Sedangkan harga bata merah press bisa mencapai Rp 700.000 – Rp 900.000 per 1000 buah.
 

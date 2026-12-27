@@ -1,11 +1,11 @@
 ---
 title: "Harga Pasir 1 Kubik di Lampung dan Faktor yang Memengaruhinya"
 date: "2026-11-04"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir 1 kubik di Lampung bervariasi. Dapatkan update terbaru 2026, tips memilih kualitas, dan layanan pengiriman langsung ke proyek Anda dari Sumber Material!"
+description: "Harga pasir 1 kubik di Lampung bervariasi. Dapatkan update terbaru tahun ini, tips memilih kualitas, dan layanan pengiriman langsung ke proyek Anda dari Sumber Material!"
 featured_image: "/images/jual-pasir-lampung.jpg"
 tags: ["harga pasir lampung", "pasir kubik", "jual pasir lampung", "harga material bangunan lampung", "sumber material"]
 keywords: "harga pasir 1 kubik di lampung"

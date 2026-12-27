@@ -1,11 +1,11 @@
 ---
 title: "Tanyakan Ini sebelum Menyetujui Harga Pasir 1 Rit Lampung"
 date: "2026-11-02"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir 1 rit Lampung terbaru 2026? Dapatkan penawaran terbaik dari Sumber Material! Jasa urug, sewa alat berat, hingga pengiriman langsung ke lokasi proyek Jabodetabek."
+description: "Harga pasir 1 rit Lampung terbaru tahun ini? Dapatkan penawaran terbaik dari Sumber Material! Jasa urug, sewa alat berat, hingga pengiriman langsung ke lokasi proyek Jabodetabek."
 featured_image: "/images/info/jual-pasir-lampung.jpg"
 tags: ["harga pasir lampung", "pasir urug", "sewa alat berat", "jasa urug jabodetabek", "material bangunan"]
 keywords: "harga pasir 1 rit lampung"

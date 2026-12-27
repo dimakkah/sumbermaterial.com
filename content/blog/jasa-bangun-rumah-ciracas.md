@@ -1,7 +1,7 @@
 ---
 title: "Jasa Bangun Rumah Ciracas untuk Renovasi dan Bangunan Baru"
 date: "2026-10-08"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -22,7 +22,7 @@ draft: false
 
 Biaya bangun rumah itu macam-macam, tergantung banyak faktor. Lokasi Ciracas sendiri punya karakteristiknya sendiri yang mempengaruhi harga. Misalnya, harga tanah di Ciracas Timur bisa beda dengan Ciracas Pasar. Kemudian, desain rumah juga berpengaruh besar. Rumah minimalis modern tentu beda biayanya dengan rumah tradisional.
 
-Secara umum, di tahun 2026 ini, estimasi biaya bangun rumah di Ciracas berkisar antara Rp3.500.000 hingga Rp6.000.000 per meter persegi. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Secara umum, di tahun ini, estimasi biaya bangun rumah di Ciracas berkisar antara Rp3.500.000 hingga Rp6.000.000 per meter persegi. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Faktor lain yang memengaruhi biaya adalah:
 

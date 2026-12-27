@@ -1,11 +1,11 @@
 ---
 title: "Harga Batu Split 1/2 per m3 dan Perhitungan Kebutuhan Proyek"
 date: "2026-10-16"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu split 1/2 per m3 terbaru 2026. Dapatkan informasi lengkap, faktor penentu harga, tips hemat, dan estimasi biaya proyek Anda."
+description: "Harga batu split 1/2 per m3 terbaru tahun ini. Dapatkan informasi lengkap, faktor penentu harga, tips hemat, dan estimasi biaya proyek Anda."
 featured_image: "/images/batu/batu-split-cor-koral-35.png"
 tags: ["harga batu split", "batu split 1/2", "harga material bangunan", "pasir batu", "agregate"]
 keywords: "harga batu split 1/2 per m3"
@@ -34,11 +34,11 @@ Ketiga, **permintaan dan penawaran**. Seperti hukum ekonomi pada umumnya, ketika
 
 Terakhir, **kualitas batu split**. Batu split yang berkualitas baik, dengan kandungan lumpur dan kotoran yang minimal, tentu saja akan lebih mahal daripada yang kualitasnya kurang baik.
 
-## Estimasi Harga Batu Split 1/2 Per M3 di Tahun 2026
+## Estimasi Harga Batu Split 1/2 Per M3 di Tahun Ini
 
 Sekarang, mari kita bahas estimasi harga batu split 1/2 per m3. Perlu diingat, harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
-Berdasarkan data terkini dan perkiraan tren pasar, harga batu split 1/2 per m3 di wilayah Jabodetabek dan sekitarnya pada tahun 2026 berkisar antara Rp 350.000,- hingga Rp 500.000,-.  Rentang ini sangat dipengaruhi oleh faktor-faktor yang sudah Kami bahas sebelumnya.
+Berdasarkan data terkini dan perkiraan tren pasar, harga batu split 1/2 per m3 di wilayah Jabodetabek dan sekitarnya pada tahun ini berkisar antara Rp 350.000,- hingga Rp 500.000,-.  Rentang ini sangat dipengaruhi oleh faktor-faktor yang sudah Kami bahas sebelumnya.
 
 Untuk memberikan gambaran yang lebih jelas, berikut adalah perkiraan biaya total untuk beberapa kebutuhan umum:
 

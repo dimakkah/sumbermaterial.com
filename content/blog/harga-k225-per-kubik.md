@@ -1,7 +1,7 @@
 ---
 title: "Cara Membandingkan Harga K225 per Kubik dari Beberapa Penjual"
 date: "2026-10-16"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -32,7 +32,7 @@ Selain itu, volume pemesanan juga bisa memengaruhi harga. Biasanya, semakin besa
 
 ## Estimasi Harga K225 Per Kubik di Tahun Ini
 
-Oke, sekarang kita masuk ke inti pembahasannya—estimasi harga. Harga k225 per kubik di tahun ini (2026) berkisar antara Rp 850.000 hingga Rp 1.200.000 per kubik, tergantung faktor-faktor yang sudah Kami sebutkan tadi. Harga ini sudah termasuk biaya pembuatan dan pengiriman di wilayah Jabodetabek.
+Oke, sekarang kita masuk ke inti pembahasannya—estimasi harga. Harga k225 per kubik di tahun ini (tahun ini) berkisar antara Rp 850.000 hingga Rp 1.200.000 per kubik, tergantung faktor-faktor yang sudah Kami sebutkan tadi. Harga ini sudah termasuk biaya pembuatan dan pengiriman di wilayah Jabodetabek.
 
 Berikut contoh perhitungan sederhana untuk memperjelas:
 

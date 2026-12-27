@@ -1,10 +1,11 @@
 ---
 title: "Harga Limestone per Truk dan Cara Mencocokkannya dengan Kebutuhan"
 date: "2026-12-20"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga limestone per truk terbaru 2026. Dapatkan penawaran terbaik, konsultasi gratis, dan pengiriman cepat ke Jabodetabek dari Sumber Material."
+description: "Harga limestone per truk terbaru tahun ini. Dapatkan penawaran terbaik, konsultasi gratis, dan pengiriman cepat ke Jabodetabek dari Sumber Material."
 featured_image: "/images/blog/harga-limestone-per-truk.jpg"
 tags: ["harga limestone", "batu limestone", "limestone per truk", "material bangunan", "sumber material"]
 keywords: "harga limestone per truk"

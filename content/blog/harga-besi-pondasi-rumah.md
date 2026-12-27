@@ -1,11 +1,11 @@
 ---
 title: "Harga Besi Pondasi Rumah untuk Rumah Tinggal dan Ruko"
 date: "2026-11-18"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi pondasi rumah terbaru 2026? Dapatkan estimasi biaya, tips memilih jenis besi yang tepat, dan penawaran terbaik dari Sumber Material, Jabodetabek."
+description: "Harga besi pondasi rumah terbaru tahun ini? Dapatkan estimasi biaya, tips memilih jenis besi yang tepat, dan penawaran terbaik dari Sumber Material, Jabodetabek."
 featured_image: "/images/blog/harga-besi-kuda-kuda-rumah.jpg"
 tags: ["harga besi pondasi", "besi pondasi rumah", "harga besi beton", "material bangunan", "Sumber Material"]
 keywords: "harga besi pondasi rumah"

@@ -1,11 +1,11 @@
 ---
 title: "Memahami Harga Besi Satu Batang sebelum Memesan"
 date: "2026-10-02"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi satu batang terbaru 2026? Dapatkan informasi lengkap, jenis besi, tips memilih, dan estimasi biaya untuk proyek Anda di sini!"
+description: "Harga besi satu batang terbaru tahun ini? Dapatkan informasi lengkap, jenis besi, tips memilih, dan estimasi biaya untuk proyek Anda di sini!"
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi", "besi beton", "besi bangunan", "jual besi", "material bangunan"]
 keywords: "harga besi satu batang"

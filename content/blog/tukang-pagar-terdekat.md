@@ -1,7 +1,7 @@
 ---
 title: "Tukang Pagar Terdekat dan Hal yang Perlu Disiapkan sebelum Memesan"
 date: "2026-09-25"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -32,10 +32,10 @@ Selain besi dan kayu, ada juga opsi material lain seperti batako, batubata ringa
 
 Biaya pemasangan pagar itu bervariasi, tergantung pada beberapa faktor. Yang pertama, tentu saja, adalah jenis material yang Anda pilih. Pagar besi biasanya lebih mahal daripada pagar kayu atau batako. Kemudian, ada juga faktor desain pagar. Pagar dengan desain yang rumit tentu akan lebih mahal daripada pagar sederhana.
 
-Selain itu, panjang pagar juga berpengaruh. Semakin panjang pagar yang akan dipasang, semakin besar biayanya. Nah, untuk memberikan gambaran, berikut ini perkiraan kasar biaya pemasangan pagar per meter persegi (per Mei 2026, harga bisa berubah):
+Selain itu, panjang pagar juga berpengaruh. Semakin panjang pagar yang akan dipasang, semakin besar biayanya. Nah, untuk memberikan gambaran, berikut ini perkiraan kasar biaya pemasangan pagar per meter persegi (per Mei tahun ini, harga bisa berubah):
 
 <table class="table">
-  <caption>Estimasi Biaya Pemasangan Pagar Per Meter Persegi (Mei 2026)</caption>
+  <caption>Estimasi Biaya Pemasangan Pagar Per Meter Persegi (Mei Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Pagar</th><th>Estimasi Biaya (Rp/m2)</th></tr>
   </thead>

@@ -1,10 +1,11 @@
 ---
 title: "Harga Brangkal 1 Colt dan Cara Menghitung Kebutuhan Material"
 date: "2026-12-16"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga brangkal 1 colt terbaru 2026? Dapatkan update harga, tips memilih kualitas terbaik, dan solusi pengiriman langsung ke lokasi proyek Anda di Jabodetabek!"
+description: "Harga brangkal 1 colt terbaru tahun ini? Dapatkan update harga, tips memilih kualitas terbaik, dan solusi pengiriman langsung ke lokasi proyek Anda di Jabodetabek!"
 featured_image: "/images/blog/harga-brangkal-1-colt.jpg"
 tags: ["harga brangkal", "brangkal 1 colt", "harga sirtu", "material urug", "jasa urug jabodetabek"]
 keywords: "harga brangkal 1 colt"

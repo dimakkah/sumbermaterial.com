@@ -1,11 +1,11 @@
 ---
 title: "Memahami Harga Urugan Pasir Bawah Pondasi per m3 sebelum Memesan"
 date: "2026-10-23"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga urugan pasir bawah pondasi per m3 terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material, Jabodetabek & sekitarnya. Pengiriman langsung ke lokasi proyek!"
+description: "Harga urugan pasir bawah pondasi per m3 terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material, Jabodetabek & sekitarnya. Pengiriman langsung ke lokasi proyek!"
 featured_image: "/images/blog/harga-urugan-pasir-bawah-pondasi-per-m3.jpg"
 tags: ["harga urugan pasir", "urugan pondasi", "pasir urug", "harga pasir urug", "jasa urug pasir"]
 keywords: "harga urugan pasir bawah pondasi per m3"

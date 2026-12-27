@@ -1,7 +1,7 @@
 ---
 title: "Cara Memeriksa Kualitas dari Toko Material Sunter"
 date: "2026-10-14"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -37,7 +37,7 @@ Sebagai contoh, untuk pembangunan dinding, Anda bisa memilih antara bata merah, 
 <table class="table">
   <caption>Perbandingan Material Dinding</caption>
   <thead>
-    <tr><th>Material</th><th>Kelebihan</th><th>Kekurangan</th><th>Estimasi Harga/Unit (2026)</th></tr>
+    <tr><th>Material</th><th>Kelebihan</th><th>Kekurangan</th><th>Estimasi Harga/Unit (Tahun Ini)</th></tr>
   </thead>
   <tbody>
     <tr><td>Bata Merah</td><td>Kuat, tahan lama, isolasi suara baik</td><td>Berat, butuh plester tebal, proses pemasangan lama</td><td>Rp 800 - Rp 1.200</td></tr>

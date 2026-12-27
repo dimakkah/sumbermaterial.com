@@ -1,11 +1,11 @@
 ---
 title: "Cek Harga Batu Gunung per Kubik sebelum Menyusun Anggaran"
 date: "2026-09-18"
-lastmod: "2026-12-12"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu gunung per kubik terbaru 2026? Pelajari faktor harga, tips negosiasi, dan perbandingan jenis batu gunung untuk proyek Anda. Dapatkan penawaran terbaik!"
+description: "Harga batu gunung per kubik terbaru tahun ini? Pelajari faktor harga, tips negosiasi, dan perbandingan jenis batu gunung untuk proyek Anda. Dapatkan penawaran terbaik!"
 featured_image: "/images/blog/harga-batu-belah-per-kubik.jpg"
 tags: ["harga batu gunung", "batu gunung per kubik", "jual batu gunung", "material konstruksi", "harga material bangunan"]
 keywords: "harga batu gunung per kubik"

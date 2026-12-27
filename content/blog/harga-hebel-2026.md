@@ -1,11 +1,11 @@
 ---
 title: "Pertanyaan Seputar Harga Hebel yang Sering Muncul"
 date: "2026-10-29"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga hebel 2026 terbaru per m3 dan per blok. Dapatkan penawaran terbaik dari Sumber Material untuk proyek Anda di Jabodetabek!"
+description: "Harga hebel tahun ini terbaru per m3 dan per blok. Dapatkan penawaran terbaik dari Sumber Material untuk proyek Anda di Jabodetabek!"
 featured_image: "/images/blog/harga-hebel-2026.jpg"
 tags: ["harga hebel", "hebel", "bata ringan", "material bangunan", "Jabodetabek"]
 keywords: "harga hebel 2026"
@@ -14,7 +14,7 @@ toc: false
 draft: false
 ---
 
-**Pertanyaan Seputar Harga Hebel yang Sering Muncul** - Mitra Sumber Material di mana pun berada, sedang merencanakan pembangunan atau renovasi? Pasti Anda sudah mempertimbangkan penggunaan hebel atau bata ringan sebagai material dinding. Selain ringan dan mudah dipasang, hebel juga menawarkan insulasi yang baik, membuat ruangan lebih nyaman dan hemat energi. Nah, banyak yang bertanya-tanya, berapa ya harga hebel terbaru di tahun 2026 ini? Kami di Sumber Material siap membantu Anda mendapatkan material berkualitas dengan harga yang kompetitif, serta memastikan pengiriman tepat waktu ke lokasi proyek Anda.
+**Pertanyaan Seputar Harga Hebel yang Sering Muncul** - Mitra Sumber Material di mana pun berada, sedang merencanakan pembangunan atau renovasi? Pasti Anda sudah mempertimbangkan penggunaan hebel atau bata ringan sebagai material dinding. Selain ringan dan mudah dipasang, hebel juga menawarkan insulasi yang baik, membuat ruangan lebih nyaman dan hemat energi. Nah, banyak yang bertanya-tanya, berapa ya harga hebel terbaru di tahun ini? Kami di Sumber Material siap membantu Anda mendapatkan material berkualitas dengan harga yang kompetitif, serta memastikan pengiriman tepat waktu ke lokasi proyek Anda.
 
 {{< toc >}}
 

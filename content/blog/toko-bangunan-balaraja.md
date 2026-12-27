@@ -1,7 +1,7 @@
 ---
 title: "Panduan Memesan dari Toko Bangunan Balaraja"
 date: "2026-10-19"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -55,10 +55,10 @@ Jasa sewa alat berat ini akan sangat membantu Anda dalam mempercepat proses kons
 
 ## Perbandingan Harga Material Bangunan di Balaraja (Estimasi)
 
-Untuk memberikan gambaran, berikut adalah estimasi harga beberapa material bangunan di wilayah Balaraja (harga per Oktober 2026, dapat berubah sewaktu-waktu):
+Untuk memberikan gambaran, berikut adalah estimasi harga beberapa material bangunan di wilayah Balaraja (harga per Oktober tahun ini, dapat berubah sewaktu-waktu):
 
 <table class="table">
-  <caption>Estimasi Harga Material Bangunan (Oktober 2026)</caption>
+  <caption>Estimasi Harga Material Bangunan (Oktober Tahun Ini)</caption>
   <thead>
     <tr><th>Material</th><th>Harga Per Unit</th><th>Keterangan</th></tr>
   </thead>

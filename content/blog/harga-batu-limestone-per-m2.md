@@ -1,6 +1,7 @@
 ---
 title: "Harga Batu Limestone per m2 untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-12-18"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -35,7 +36,7 @@ Kami di Sumber Material menyediakan berbagai pilihan batu limestone dengan kuali
 
 ![Batu Limestone Palimanan Terpasang di Dinding Eksterior](/images/info-urugan/Limestone-batu-kapur.jpg)
 
-Sebagai gambaran, estimasi harga batu limestone per m2 (per Maret 2026) adalah sebagai berikut:
+Sebagai gambaran, estimasi harga batu limestone per m2 (per Maret tahun ini) adalah sebagai berikut:
 
 <table class="table">
   <caption>Estimasi Harga Batu Limestone Per M2 (Estimasi)</caption>

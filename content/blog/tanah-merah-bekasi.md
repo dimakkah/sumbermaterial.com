@@ -1,7 +1,7 @@
 ---
 title: "Tanah Merah Bekasi, Kelebihan dan Kekurangannya"
 date: "2026-10-05"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -35,7 +35,7 @@ Harga tanah merah Bekasi bisa sangat fluktuatif. Beberapa faktor utama yang memp
 - **Volume Pemesanan:**  Biasanya, semakin besar volume pesanan, harga per truk akan semakin murah. Supplier biasanya memberikan diskon untuk pembelian dalam jumlah besar.
 - **Kondisi Cuaca:** Saat musim hujan, harga tanah merah cenderung naik karena kesulitan dalam penggalian dan pengiriman.
 
-Sebagai gambaran, harga tanah merah di Bekasi pada tahun ini (2026) berkisar antara Rp 300.000 hingga Rp 500.000 per truk (kapasitas 6-8 m3). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga tanah merah di Bekasi pada tahun ini (tahun ini) berkisar antara Rp 300.000 hingga Rp 500.000 per truk (kapasitas 6-8 m3). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Tips Memilih Tanah Merah Berkualitas untuk Proyek Anda
 

@@ -1,11 +1,11 @@
 ---
 title: "Harga Besi 16 Polos per Batang dan Perhitungan Kebutuhan Proyek"
 date: "2026-10-28"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 16 polos per batang terbaru 2026 di Jabodetabek. Dapatkan penawaran terbaik dari Sumber Material, pengiriman langsung ke lokasi proyek Anda."
+description: "Harga besi 16 polos per batang terbaru tahun ini di Jabodetabek. Dapatkan penawaran terbaik dari Sumber Material, pengiriman langsung ke lokasi proyek Anda."
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi 16", "besi polos", "material bangunan", "harga besi jabodetabek", "jual besi"]
 keywords: "harga besi 16 polos per batang"

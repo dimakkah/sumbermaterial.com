@@ -1,13 +1,13 @@
 ---
 title: "Berapa Harga Batako per Biji? Penjelasan dan Contohnya"
 date: "2026-11-01"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Berapa harga batako per biji terbaru 2026? Temukan panduan lengkap ukuran, jenis, & tips hemat biaya untuk proyek Anda. Dapatkan penawaran terbaik dari Sumber Material!"
+description: "Berapa harga batako per biji terbaru tahun ini? Temukan panduan lengkap ukuran, jenis, & tips hemat biaya untuk proyek Anda. Dapatkan penawaran terbaik dari Sumber Material!"
 featured_image: "/images/blog/harga-batako-per-biji-2026.jpg"
-tags: ["harga batako", "batako per biji", "harga batako 2026", "jual batako", "batako murah"]
+tags: ["harga batako", "batako per biji", "jual batako", "batako murah"]
 keywords: "berapa harga batako per biji"
 author: "Ibnu Koesnady"
 toc: false

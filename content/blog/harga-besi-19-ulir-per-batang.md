@@ -1,11 +1,11 @@
 ---
 title: "Cek Harga Besi 19 Ulir per Batang sebelum Menyusun Anggaran"
 date: "2026-10-26"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 19 ulir per batang terbaru 2026? Kami punya solusinya! Dapatkan penawaran terbaik untuk besi beton berkualitas, pengiriman cepat Jabodetabek."
+description: "Harga besi 19 ulir per batang terbaru tahun ini? Kami punya solusinya! Dapatkan penawaran terbaik untuk besi beton berkualitas, pengiriman cepat Jabodetabek."
 featured_image: "/images/blog/harga-besi-1-batang.jpg"
 tags: ["harga besi", "besi 19", "besi ulir", "material bangunan", "harga besi beton"]
 keywords: "harga besi 19 ulir per batang"

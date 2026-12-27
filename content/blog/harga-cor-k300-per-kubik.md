@@ -1,7 +1,7 @@
 ---
 title: "Kenapa Harga Cor K300 per Kubik Bisa Berbeda di Tiap Penjual?"
 date: "2026-10-16"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -24,9 +24,9 @@ Mitra, harga cor K300 per kubik itu sendiri bisa bervariasi cukup signifikan. Na
 
 Penting juga untuk diingat bahwa mutu beton K300 itu sendiri menunjukkan kekuatan material. Semakin tinggi mutu beton (misalnya K350 atau K400), biasanya harganya juga akan lebih mahal. Jadi, pastikan Anda memilih mutu beton yang sesuai dengan kebutuhan proyek Anda, jangan sampai kelebihan atau kekurangan.
 
-## Estimasi Harga Cor K300 Per Kubik di Jabodetabek (2026)
+## Estimasi Harga Cor K300 Per Kubik di Jabodetabek (Tahun Ini)
 
-Sekarang, mari kita bahas perkiraan harga. Untuk tahun 2026, estimasi harga cor K300 per kubik di wilayah Jabodetabek berkisar antara Rp 850.000 hingga Rp 1.200.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sekarang, mari kita bahas perkiraan harga. Untuk tahun ini, estimasi harga cor K300 per kubik di wilayah Jabodetabek berkisar antara Rp 850.000 hingga Rp 1.200.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Perlu diingat bahwa harga ini biasanya sudah termasuk biaya campuran, pengiriman, dan pengecoran di lokasi proyek. Namun, ada baiknya untuk selalu menanyakan secara detail apa saja yang termasuk dalam harga tersebut agar tidak ada biaya tersembunyi di kemudian hari.
 
@@ -34,10 +34,10 @@ Perlu diingat bahwa harga ini biasanya sudah termasuk biaya campuran, pengiriman
 
 ## Perbedaan Harga Cor K300 dengan Mutu Beton Lain
 
-Penting untuk memahami bagaimana harga cor K300 dibandingkan dengan mutu beton lainnya. Berikut adalah perbandingan estimasi harga per kubik di tahun 2026:
+Penting untuk memahami bagaimana harga cor K300 dibandingkan dengan mutu beton lainnya. Berikut adalah perbandingan estimasi harga per kubik di tahun ini:
 
 <table class="table">
-  <caption>Perbandingan Harga Cor Beton Per Kubik (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Cor Beton Per Kubik (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Mutu Beton</th><th>Harga Per Kubik (Estimasi)</th><th>Kegunaan Umum</th></tr>
   </thead>

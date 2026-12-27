@@ -1,11 +1,11 @@
 ---
 title: "Hal yang Memengaruhi Harga Pasir per Kubik di Jakarta di Lapangan"
 date: "2026-11-26"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir per kubik di Jakarta 2026 bervariasi. Dapatkan estimasi terkini, tips memilih jenis pasir yang tepat, dan layanan pengiriman cepat dari Sumber Material."
+description: "Harga pasir per kubik di Jakarta tahun ini bervariasi. Dapatkan estimasi terkini, tips memilih jenis pasir yang tepat, dan layanan pengiriman cepat dari Sumber Material."
 featured_image: "/images/blog/harga-pasir-pantai-per-kubik.jpg"
 tags: ["harga pasir", "pasir kubik", "harga pasir jakarta", "jual pasir", "material bangunan jakarta"]
 keywords: "harga pasir per kubik di jakarta"

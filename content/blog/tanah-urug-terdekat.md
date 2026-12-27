@@ -1,7 +1,7 @@
 ---
 title: "Tanda Tanah Urug Terdekat yang Dapat Dipercaya"
 date: "2026-09-22"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -35,10 +35,10 @@ Ada beberapa jenis tanah urug yang umum digunakan, masing-masing memiliki kelebi
 
 ### Estimasi Harga Tanah Urug Terdekat di Jabodetabek
 
-Harga tanah urug bervariasi tergantung pada jenis tanah, volume yang dibutuhkan, dan lokasi pengiriman. Sebagai gambaran, berikut estimasi harga tanah urug di wilayah Jabodetabek (per Oktober 2026):
+Harga tanah urug bervariasi tergantung pada jenis tanah, volume yang dibutuhkan, dan lokasi pengiriman. Sebagai gambaran, berikut estimasi harga tanah urug di wilayah Jabodetabek (per Oktober tahun ini):
 
 <table class="table">
-  <caption>Estimasi Harga Tanah Urug Jabodetabek (2026)</caption>
+  <caption>Estimasi Harga Tanah Urug Jabodetabek (Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Tanah Urug</th><th>Harga per Kubik (Rp)</th><th>Keterangan</th></tr>
   </thead>

@@ -1,11 +1,11 @@
 ---
 title: "Harga Kesik 1 Truk, Cara Menghitung dan Memesannya"
 date: "2026-11-25"
-lastmod: "2026-12-12"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga kesik 1 truk terbaru 2026? Dapatkan penawaran terbaik dari Sumber Material untuk kebutuhan urug proyek Anda di Jabodetabek dan sekitarnya. Pesan mudah & cepat!"
+description: "Harga kesik 1 truk terbaru tahun ini? Dapatkan penawaran terbaik dari Sumber Material untuk kebutuhan urug proyek Anda di Jabodetabek dan sekitarnya. Pesan mudah & cepat!"
 featured_image: "/images/blog/harga-kesik-1-truk.jpg"
 tags: ["harga kesik", "kesik 1 truk", "material urug", "harga material bangunan", "Sumber Material"]
 keywords: "harga kesik 1 truk"

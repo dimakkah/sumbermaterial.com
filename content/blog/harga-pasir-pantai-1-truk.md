@@ -1,7 +1,7 @@
 ---
 title: "Sebelum Membandingkan Harga Pasir Pantai 1 Truk, Cek Dulu Hal Ini"
 date: "2026-11-07"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -30,7 +30,7 @@ Kami di Sumber Material menyediakan pasir pantai dengan berbagai ukuran dan mutu
 - **Pasir Pantai Sedang:** Ideal untuk campuran beton ringan, lantai kerja, dan pengurugan.
 - **Pasir Pantai Kasar:** Cocok untuk campuran beton struktur, pondasi, dan pekerjaan yang membutuhkan kekuatan ekstra.
 
-Satu truk pasir pantai umumnya memiliki kapasitas sekitar 6-8 kubik, namun ini bisa bervariasi tergantung jenis truk yang digunakan. Harga pasir pantai 1 truk bervariasi tergantung kualitas dan jarak pengiriman. Sebagai gambaran kasar, harga berkisar antara Rp 300.000 – Rp 500.000 per truk (estimasi 2026). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Satu truk pasir pantai umumnya memiliki kapasitas sekitar 6-8 kubik, namun ini bisa bervariasi tergantung jenis truk yang digunakan. Harga pasir pantai 1 truk bervariasi tergantung kualitas dan jarak pengiriman. Sebagai gambaran kasar, harga berkisar antara Rp 300.000 – Rp 500.000 per truk (estimasi tahun ini). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ![Truk pengangkut pasir pantai](/images/blog/harga-pasir-pantai-per-kubik.jpg)
 

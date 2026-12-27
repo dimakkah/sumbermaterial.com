@@ -1,11 +1,11 @@
 ---
 title: "Harga Batu Besar untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-10-22"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu besar per kubik terbaru 2026 untuk proyek Jabodetabek. Dapatkan estimasi biaya & pemesanan mudah via WhatsApp. Kami bantu hitungkan!"
+description: "Harga batu besar per kubik terbaru tahun ini untuk proyek Jabodetabek. Dapatkan estimasi biaya & pemesanan mudah via WhatsApp. Kami bantu hitungkan!"
 featured_image: "/images/blog/harga-batu-besar.jpg"
 tags: ["harga batu besar", "batu besar per kubik", "jual batu besar", "harga material bangunan", "sumber material"]
 keywords: "harga batu besar"

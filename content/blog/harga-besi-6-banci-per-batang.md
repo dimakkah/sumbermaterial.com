@@ -1,11 +1,11 @@
 ---
 title: "Panduan Singkat Membaca Harga Besi 6 Banci per Batang"
 date: "2026-10-07"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 6 banci per batang terbaru 2026. Panduan lengkap perhitungan kebutuhan besi untuk konstruksi, tips memilih kualitas terbaik, dan estimasi biaya."
+description: "Harga besi 6 banci per batang terbaru tahun ini. Panduan lengkap perhitungan kebutuhan besi untuk konstruksi, tips memilih kualitas terbaik, dan estimasi biaya."
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi 6 banci", "besi 6 banci per batang", "harga besi konstruksi", "jual besi", "material bangunan"]
 keywords: "harga besi 6 banci per batang"
@@ -34,7 +34,7 @@ Harga besi 6 banci per batang itu dinamis, alias bisa berubah sewaktu-waktu. Beb
 - **Kebijakan Pemerintah:** Kebijakan impor-ekspor, tarif, dan pajak bisa berdampak pada harga besi di pasar domestik.
 - **Lokasi Geografis:** Harga besi bisa berbeda-beda di setiap daerah karena biaya transportasi dan kondisi pasar lokal.
 
-Untuk gambaran, harga besi 6 banci per batang di tahun 2026 ini berkisar antara Rp7.500 – Rp9.000 per batang (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra).
+Untuk gambaran, harga besi 6 banci per batang di tahun ini berkisar antara Rp7.500 – Rp9.000 per batang (harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra).
 
 ### Memilih Kualitas Besi 6 Banci yang Tepat
 

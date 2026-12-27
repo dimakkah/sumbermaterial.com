@@ -1,7 +1,7 @@
 ---
 title: "Las Besi Terdekat dan Cara Mengatur Pengiriman Material"
 date: "2026-10-18"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -60,7 +60,7 @@ Sebagai contoh, jika Anda ingin membuat pagar besi dengan desain rumit, teknik T
 
 Harga jasa las besi bervariasi tergantung pada beberapa faktor, seperti jenis material, tingkat kesulitan pekerjaan, dan lokasi. Secara umum, Anda bisa memperkirakan biaya berdasarkan meteran atau per titik las.
 
-Harga estimasi jasa las besi di wilayah Jabodetabek pada tahun 2026 berkisar antara Rp 30.000 hingga Rp 150.000 per meter, tergantung pada kompleksitas pekerjaan. Untuk jasa las per titik, harganya bisa berkisar antara Rp 10.000 hingga Rp 50.000, tergantung pada ukuran dan ketebalan material. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Harga estimasi jasa las besi di wilayah Jabodetabek pada tahun ini berkisar antara Rp 30.000 hingga Rp 150.000 per meter, tergantung pada kompleksitas pekerjaan. Untuk jasa las per titik, harganya bisa berkisar antara Rp 10.000 hingga Rp 50.000, tergantung pada ukuran dan ketebalan material. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Loh, kenapa ada perbedaan harga? Nah, semakin rumit desainnya, semakin tebal materialnya, dan semakin sulit akses ke area yang dilas, biasanya biayanya juga akan lebih tinggi.
 

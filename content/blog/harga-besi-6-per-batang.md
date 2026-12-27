@@ -1,10 +1,11 @@
 ---
 title: "Cara Menghindari Salah Hitung pada Harga Besi 6 per Batang"
 date: "2026-12-19"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 6 per batang terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material Jabodetabek, plus tips memilih besi yang tepat untuk proyek Anda."
+description: "Harga besi 6 per batang terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material Jabodetabek, plus tips memilih besi yang tepat untuk proyek Anda."
 featured_image: "/images/blog/harga-besi-1-batang.jpg"
 tags: ["harga besi 6", "besi 6", "jual besi 6", "harga besi per batang", "supplier besi"]
 keywords: "harga besi 6 per batang"

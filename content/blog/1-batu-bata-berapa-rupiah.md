@@ -1,7 +1,7 @@
 ---
 title: "1 Batu Bata Berapa Rupiah? Jawaban Singkat dan Contoh Hitungannya"
 date: "2026-11-10"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -33,7 +33,7 @@ Sumber Material menyediakan berbagai jenis batu bata dengan kualitas terjamin. K
 Berikut contoh estimasi harga batu bata per buah (harga dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra):
 
 <table class="table">
-  <caption>Estimasi Harga Batu Bata Per Buah (2026)</caption>
+  <caption>Estimasi Harga Batu Bata Per Buah (Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Batu Bata</th><th>Ukuran</th><th>Harga Per Buah (Estimasi)</th><th>Catatan</th></tr>
   </thead>

@@ -1,7 +1,7 @@
 ---
 title: "Daftar Periksa saat Memilih Jual Pasir Besi Terdekat"
 date: "2026-10-18"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -56,7 +56,7 @@ Kami di Sumber Material memahami betul pentingnya mendapatkan pasir besi berkual
 
 ## Estimasi Biaya Pasir Besi dan Faktor yang Mempengaruhinya
 
-Harga pasir besi bisa bervariasi tergantung pada beberapa faktor, seperti jenis pasir besi, jarak pengiriman, dan volume pembelian. Sebagai gambaran, harga pasir besi di Jabodetabek pada tahun 2026 berkisar antara Rp 150.000 hingga Rp 300.000 per meter kubik. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Harga pasir besi bisa bervariasi tergantung pada beberapa faktor, seperti jenis pasir besi, jarak pengiriman, dan volume pembelian. Sebagai gambaran, harga pasir besi di Jabodetabek pada tahun ini berkisar antara Rp 150.000 hingga Rp 300.000 per meter kubik. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Faktor-faktor yang dapat memengaruhi harga pasir besi antara lain:
 

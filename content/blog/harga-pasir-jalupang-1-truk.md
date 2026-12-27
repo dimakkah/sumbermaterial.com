@@ -1,7 +1,7 @@
 ---
 title: "Pertanyaan Seputar Harga Pasir Jalupang 1 Truk yang Sering Muncul"
 date: "2026-10-17"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -26,7 +26,7 @@ Mitra Sumber Material, pasir jalupang adalah jenis pasir yang berasal dari pengu
 
 Harga pasir jalupang 1 truk bisa bervariasi tergantung beberapa faktor. Pertama, **lokasi geografis**. Semakin jauh lokasi pengiriman dari sumber pasir, tentu saja biaya transportasi akan menambah harga jual. Kedua, **kualitas pasir**. Pasir jalupang yang lolos uji mutu dan memiliki kandungan lumpur yang rendah biasanya dihargai lebih mahal. Ketiga, **permintaan pasar**. Saat musim konstruksi sedang ramai-ramainya, harga pasir cenderung naik karena permintaan yang tinggi. Keempat, **ukuran truk yang digunakan**. Biasanya, truk yang digunakan untuk mengangkut pasir jalupang memiliki kapasitas antara 6-8 kubik.
 
-Sebagai gambaran, harga pasir jalupang 1 truk di wilayah Jabodetabek pada tahun 2026 berkisar antara Rp 350.000 – Rp 500.000 per truk (untuk kapasitas 6-8 kubik). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga pasir jalupang 1 truk di wilayah Jabodetabek pada tahun ini berkisar antara Rp 350.000 – Rp 500.000 per truk (untuk kapasitas 6-8 kubik). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ### Memilih Pemasok Pasir Jalupang yang Terpercaya
 

@@ -1,11 +1,11 @@
 ---
 title: "Cara Menghindari Salah Hitung pada Harga Besi 10 Banci per Batang"
 date: "2026-11-21"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 10 banci per batang terbaru 2026? Dapatkan info lengkap, tips memilih kualitas, dan penawaran terbaik dari Sumber Material untuk proyek Anda."
+description: "Harga besi 10 banci per batang terbaru tahun ini? Dapatkan info lengkap, tips memilih kualitas, dan penawaran terbaik dari Sumber Material untuk proyek Anda."
 featured_image: "/images/blog/harga-besi-perbatang.jpg"
 tags: ["harga besi", "besi 10 banci", "harga besi per batang", "material bangunan", "Jabodetabek"]
 keywords: "harga besi 10 banci per batang"

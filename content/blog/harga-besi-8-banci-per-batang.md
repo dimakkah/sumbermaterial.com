@@ -1,11 +1,11 @@
 ---
 title: "Harga Besi 8 Banci per Batang untuk Rumah Tinggal dan Ruko"
 date: "2026-12-09"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 8 banci per batang terbaru 2026 di Jabodetabek. Dapatkan penawaran terbaik, pengiriman cepat, dan konsultasi gratis dari Sumber Material!"
+description: "Harga besi 8 banci per batang terbaru tahun ini di Jabodetabek. Dapatkan penawaran terbaik, pengiriman cepat, dan konsultasi gratis dari Sumber Material!"
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi 8 banci", "besi banci", "harga besi beton", "jual besi beton", "supplier besi Jabodetabek"]
 keywords: "harga besi 8 banci per batang"

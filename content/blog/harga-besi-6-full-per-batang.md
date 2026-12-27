@@ -1,11 +1,11 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Besi 6 Full per Batang"
 date: "2026-10-31"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 6 full per batang terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material, lengkap dengan tips perhitungan kebutuhan besi untuk proyek Anda."
+description: "Harga besi 6 full per batang terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material, lengkap dengan tips perhitungan kebutuhan besi untuk proyek Anda."
 featured_image: "/images/blog/harga-besi-perbatang.jpg"
 tags: ["harga besi", "besi 6 full", "harga besi per batang", "jual besi", "material bangunan"]
 keywords: "harga besi 6 full per batang"

@@ -1,11 +1,11 @@
 ---
 title: "Harga Hebel per Kubik Karawang Berdasarkan Jenis dan Ukurannya"
 date: "2026-11-23"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga hebel per kubik Karawang 2026 berapa? Dapatkan update terbaru, tips memilih kualitas terbaik, dan penawaran paling hemat dari Sumber Material."
+description: "Harga hebel per kubik Karawang tahun ini berapa? Dapatkan update terbaru, tips memilih kualitas terbaik, dan penawaran paling hemat dari Sumber Material."
 featured_image: "/images/blog/pabrik-hebel-karawang.jpg"
 tags: ["harga hebel karawang", "hebel per kubik", "beli hebel", "material bangunan karawang", "sumber material"]
 keywords: "harga hebel per kubik karawang 2026"

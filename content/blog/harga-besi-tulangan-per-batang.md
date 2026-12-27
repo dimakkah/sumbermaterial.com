@@ -1,11 +1,11 @@
 ---
 title: "Apa Saja yang Menentukan Harga Besi Tulangan per Batang?"
 date: "2026-11-12"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi tulangan per batang terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material untuk proyek konstruksi Anda di Jabodetabek dan sekitarnya!"
+description: "Harga besi tulangan per batang terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material untuk proyek konstruksi Anda di Jabodetabek dan sekitarnya!"
 featured_image: "/images/blog/harga-besi-perbatang.jpg"
 tags: ["harga besi tulangan", "besi beton", "jual besi tulangan", "harga besi per batang", "supplier besi beton"]
 keywords: "harga besi tulangan per batang"

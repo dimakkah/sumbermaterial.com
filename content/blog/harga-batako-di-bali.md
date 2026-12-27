@@ -1,11 +1,11 @@
 ---
 title: "Harga Batako di Bali dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-11-07"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batako di Bali terbaru 2026? Sumber Material bantu Anda memilih batako berkualitas dengan harga terjangkau. Dapatkan penawaran terbaik untuk proyek Anda!"
+description: "Harga batako di Bali terbaru tahun ini? Sumber Material bantu Anda memilih batako berkualitas dengan harga terjangkau. Dapatkan penawaran terbaik untuk proyek Anda!"
 featured_image: "/images/blog/harga-batako-di-bali.jpg"
 tags: ["harga batako bali", "batako bali", "jual batako bali", "harga batako per buah", "batako murah bali"]
 keywords: "harga batako di bali"

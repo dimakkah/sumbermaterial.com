@@ -1,11 +1,11 @@
 ---
 title: "Harga Batu Padas 1 Kubik, Cara Menghitung dan Memesannya"
 date: "2026-10-26"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu padas 1 kubik terbaru 2026 untuk renovasi rumah atau proyek konstruksi Anda. Dapatkan penawaran terbaik dari Sumber Material Jabodetabek!"
+description: "Harga batu padas 1 kubik terbaru tahun ini untuk renovasi rumah atau proyek konstruksi Anda. Dapatkan penawaran terbaik dari Sumber Material Jabodetabek!"
 featured_image: "/images/admin/featured-image.png"
 tags: ["harga batu padas", "batu padas 1 kubik", "jual batu padas", "material bangunan", "renovasi rumah"]
 keywords: "harga batu padas 1 kubik"

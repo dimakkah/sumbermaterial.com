@@ -1,10 +1,11 @@
 ---
 title: "Cek Harga Batu Pondasi 1 Colt sebelum Menyusun Anggaran"
 date: "2026-12-21"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu pondasi 1 colt terbaru 2026 untuk proyek Anda di Jabodetabek. Dapatkan estimasi biaya, tips memilih kualitas terbaik, dan penawaran khusus dari Sumber Material!"
+description: "Harga batu pondasi 1 colt terbaru tahun ini untuk proyek Anda di Jabodetabek. Dapatkan estimasi biaya, tips memilih kualitas terbaik, dan penawaran khusus dari Sumber Material!"
 featured_image: "/images/batu/batu-kali-pondasi-39.png"
 tags: ["harga batu pondasi", "batu pondasi 1 colt", "material bangunan", "jasa urug", "kontraktor jabodetabek"]
 keywords: "harga batu pondasi 1 colt"

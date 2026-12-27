@@ -1,7 +1,7 @@
 ---
 title: "Cara Membandingkan Harga Besi 1 Batang dari Beberapa Penjual"
 date: "2026-10-20"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -42,14 +42,14 @@ Lalu, apa aja sih yang bikin harga besi 1 batang bisa naik turun? Ada beberapa f
 - **Biaya Produksi dan Distribusi:** Biaya energi, upah tenaga kerja, dan biaya transportasi juga ikut menentukan harga besi. Semakin tinggi biaya-biaya ini, semakin mahal harga besi.
 - **Kebijakan Pemerintah:** Kebijakan pemerintah terkait impor dan ekspor besi juga bisa mempengaruhi harga.
 
-## Estimasi Harga Besi 1 Batang Terbaru di Jabodetabek (2026)
+## Estimasi Harga Besi 1 Batang Terbaru di Jabodetabek (Tahun Ini)
 
-Oke, sekarang kita masuk ke inti pembahasannya: berapa sih estimasi harga besi 1 batang di Jabodetabek per tahun 2026? Perlu diingat, harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Oke, sekarang kita masuk ke inti pembahasannya: berapa sih estimasi harga besi 1 batang di Jabodetabek per tahun ini? Perlu diingat, harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Berikut perkiraan harga beberapa jenis besi yang sering dicari:
 
 <table class="table">
-  <caption>Estimasi Harga Besi Per Batang (Jabodetabek, 2026)</caption>
+  <caption>Estimasi Harga Besi Per Batang (Jabodetabek, Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Besi</th><th>Diameter/Ukuran</th><th>Harga Per Batang (Estimasi)</th><th>Satuan</th></tr>
   </thead>

@@ -1,11 +1,11 @@
 ---
 title: "Pertanyaan Seputar Harga Besi Kuda Kuda Rumah yang Sering Muncul"
 date: "2026-11-03"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi kuda-kuda rumah terbaru 2026? Kami bantu hitung kebutuhan, bandingkan jenis besi, dan dapatkan penawaran terbaik untuk proyek Anda. Hubungi Kami!"
+description: "Harga besi kuda-kuda rumah terbaru tahun ini? Kami bantu hitung kebutuhan, bandingkan jenis besi, dan dapatkan penawaran terbaik untuk proyek Anda. Hubungi Kami!"
 featured_image: "/images/blog/harga-besi-kuda-kuda-rumah.jpg"
 tags: ["harga besi kuda kuda", "besi beton", "besi hollow", "kuda kuda baja ringan", "harga material bangunan"]
 keywords: "harga besi kuda kuda rumah"

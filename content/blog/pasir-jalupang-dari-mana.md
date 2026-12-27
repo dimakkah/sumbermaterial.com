@@ -1,7 +1,7 @@
 ---
 title: "Pasir Jalupang dari Mana? Jawabannya dan Contoh Penerapannya"
 date: "2026-09-20"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -47,12 +47,12 @@ Sekarang, mari kita bahas perkiraan harga. Harga pasir jalupang bervariasi terga
 - **Volume Pembelian:** Semakin besar volume yang Anda pesan, biasanya harganya akan lebih murah.
 - **Kondisi Pasar:** Fluktuasi harga bahan bangunan juga akan memengaruhi harga pasir jalupang.
 
-Sebagai gambaran, harga pasir jalupang di wilayah Jabodetabek pada tahun 2026 berkisar antara Rp 180.000 hingga Rp 350.000 per rit (sekitar 6-8 kubik). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga pasir jalupang di wilayah Jabodetabek pada tahun ini berkisar antara Rp 180.000 hingga Rp 350.000 per rit (sekitar 6-8 kubik). Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Berikut ini tabel perbandingan perkiraan harga berdasarkan jenis pasir (harga per kubik, estimasi Jabodetabek):
 
 <table class="table">
-  <caption>Perbandingan Harga Pasir Jalupang (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Pasir Jalupang (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Pasir</th><th>Harga Per Kubik (Rp)</th></tr>
   </thead>

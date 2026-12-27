@@ -1,11 +1,11 @@
 ---
 title: "Harga Batako Bolong dan Cara Mencocokkannya dengan Kebutuhan"
 date: "2026-10-01"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batako bolong terbaru 2026. Panduan memilih batako bolong berkualitas, ukuran standar, dan estimasi biaya proyek Anda. Dapatkan penawaran terbaik!"
+description: "Harga batako bolong terbaru tahun ini. Panduan memilih batako bolong berkualitas, ukuran standar, dan estimasi biaya proyek Anda. Dapatkan penawaran terbaik!"
 featured_image: "/images/blog/harga-batako-bolong.jpg"
 tags: ["harga batako bolong", "batako", "bahan bangunan", "harga batako", "jual batako"]
 keywords: "harga batako bolong"
@@ -32,7 +32,7 @@ Harga batako bolong bisa bervariasi tergantung beberapa faktor. Yang paling utam
 
 Selain itu, volume pembelian juga berpengaruh. Semakin banyak Anda membeli, biasanya akan mendapatkan harga yang lebih murah.  Anda juga perlu mempertimbangkan biaya pengiriman. Jika Anda memesan dari jarak yang jauh, biaya pengiriman bisa menjadi komponen biaya yang signifikan.
 
-Sebagai gambaran, harga batako bolong per buah di wilayah Jabodetabek saat ini (awal 2026) berkisar antara Rp 3.000 hingga Rp 6.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga batako bolong per buah di wilayah Jabodetabek saat ini (awal tahun ini) berkisar antara Rp 3.000 hingga Rp 6.000. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Perbandingan Batako Bolong dengan Material Dinding Lain
 

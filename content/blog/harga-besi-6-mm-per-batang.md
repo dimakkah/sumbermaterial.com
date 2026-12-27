@@ -1,10 +1,11 @@
 ---
 title: "Hal yang Memengaruhi Harga Besi 6 mm per Batang di Lapangan"
 date: "2026-12-18"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 6mm per batang terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material, lengkap dengan tips hemat biaya dan konsultasi gratis."
+description: "Harga besi 6mm per batang terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material, lengkap dengan tips hemat biaya dan konsultasi gratis."
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi 6mm", "besi 6mm per batang", "harga besi bangunan", "supplier besi", "jual besi"]
 keywords: "harga besi 6 mm per batang"

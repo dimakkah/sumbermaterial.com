@@ -1,11 +1,11 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Batu Pondasi 1 Truk di Cirebon"
 date: "2026-11-17"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu pondasi 1 truk di Cirebon terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material untuk proyek Anda. Konsultasi gratis!"
+description: "Harga batu pondasi 1 truk di Cirebon terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material untuk proyek Anda. Konsultasi gratis!"
 featured_image: "/images/batu/batu-kali-pondasi-23.png"
 tags: ["harga batu pondasi", "batu pondasi cirebon", "material bangunan cirebon", "harga truk pasir cirebon", "sumber material"]
 keywords: "harga batu pondasi 1 truk di cirebon"

@@ -1,7 +1,7 @@
 ---
 title: "Kapan Kusen Aluminium Karawang Cocok Dipakai?"
 date: "2026-09-10"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -52,7 +52,7 @@ Untuk membantu Anda memahami perbedaan secara lebih jelas, berikut tabel perband
   </tbody>
 </table>
 
-## Estimasi Harga Kusen Aluminium di Karawang (2026)
+## Estimasi Harga Kusen Aluminium di Karawang (Tahun Ini)
 
 Harga kusen aluminium di Karawang sangat bervariasi, tergantung pada jenis aluminium, ukuran, desain, dan penyedia jasa. Namun, sebagai gambaran, berikut perkiraan harga per meter persegi:
 

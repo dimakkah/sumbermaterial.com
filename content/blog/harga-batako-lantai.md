@@ -1,13 +1,13 @@
 ---
 title: "Apa Saja yang Menentukan Harga Batako Lantai?"
 date: "2026-12-03"
-lastmod: "2026-12-12"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batako lantai terbaru 2026? Dapatkan penawaran terbaik dari Sumber Material untuk batako lantai berkualitas tinggi, berbagai ukuran, dan pengiriman cepat di Jabodetabek."
+description: "Harga batako lantai terbaru tahun ini? Dapatkan penawaran terbaik dari Sumber Material untuk batako lantai berkualitas tinggi, berbagai ukuran, dan pengiriman cepat di Jabodetabek."
 featured_image: "/images/blog/harga-batako-lantai.jpg"
-tags: ["harga batako lantai", "batako lantai", "jual batako", "harga batako 2026", "batako murah"]
+tags: ["harga batako lantai", "batako lantai", "jual batako", "harga batako", "batako murah"]
 keywords: "harga batako lantai"
 author: "Ibnu Koesnady"
 toc: false

@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasir Sumedang 1 Truk untuk Kebutuhan Rumah dan Proyek Kecil"
 date: "2026-10-03"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -37,10 +37,10 @@ Sekarang kita masuk ke inti pembahasan: berapa sih harga pasir Sumedang 1 truk d
 - **Volume Pemesanan:** Pemesanan dalam jumlah besar biasanya akan mendapatkan harga yang lebih kompetitif.
 - **Kondisi Pasar:** Harga material bangunan cenderung mengikuti dinamika pasar, seperti perubahan harga bahan bakar dan inflasi.
 
-Sebagai gambaran, berikut ini estimasi harga pasir Sumedang 1 truk (kapasitas sekitar 8-12 m3) di wilayah Jabodetabek pada tahun 2026:
+Sebagai gambaran, berikut ini estimasi harga pasir Sumedang 1 truk (kapasitas sekitar 8-12 m3) di wilayah Jabodetabek pada tahun ini:
 
 <table class="table">
-  <caption>Estimasi Harga Pasir Sumedang 1 Truk (2026)</caption>
+  <caption>Estimasi Harga Pasir Sumedang 1 Truk (Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Pasir</th><th>Harga per Truk (Estimasi)</th><th>Keterangan</th></tr>
   </thead>

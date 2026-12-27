@@ -1,7 +1,7 @@
 ---
 title: "Panduan Memakai Jasa Ngecor Lantai per m2 Langkah demi Langkah"
 date: "2026-10-20"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -28,7 +28,7 @@ Kedua, **ketebalan lantai cor**. Semakin tebal lantai cor, tentu saja semakin ba
 
 Ketiga, **kondisi lokasi dan aksesibilitas**. Jika lokasi proyek sulit dijangkau, misalnya berada di gang sempit atau jauh dari jalan utama, biaya transportasi material akan meningkat. Hal ini tentu saja akan berpengaruh pada total biaya jasa ngecor.
 
-## Estimasi Biaya Jasa Ngecor Lantai Per M2 di Jabodetabek (2026)
+## Estimasi Biaya Jasa Ngecor Lantai Per M2 di Jabodetabek (Tahun Ini)
 
 Lalu, berapa sebenarnya kisaran biaya jasa ngecor lantai per m2 di Jabodetabek? Sebagai gambaran, berikut adalah estimasi biaya berdasarkan jenis beton dan ketebalan lantai (per m2, biaya termasuk material dan tenaga kerja):
 

@@ -1,11 +1,11 @@
 ---
 title: "Cara Menghindari Salah Hitung pada Harga Batu Bangunan"
 date: "2026-10-15"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
-description: "Harga batu bangunan terbaru 2026? Temukan panduan lengkap memilih jenis batu bangunan yang sesuai kebutuhan proyek Anda, mulai dari batu kali hingga batu split!"
+description: "Harga batu bangunan terbaru tahun ini? Temukan panduan lengkap memilih jenis batu bangunan yang sesuai kebutuhan proyek Anda, mulai dari batu kali hingga batu split!"
 featured_image: "/images/blog/harga-batu-bangunan.jpg"
 tags: ["harga batu bangunan", "jenis batu bangunan", "bahan bangunan", "harga material konstruksi", "batu split"]
 keywords: "harga batu bangunan"
@@ -29,7 +29,7 @@ Mitra, harga batu bangunan itu dinamis. Ada beberapa faktor utama yang mempengar
 Selain itu, **lokasi geografis** dan **permintaan pasar** juga berpengaruh. Harga batu bangunan di daerah yang sulit dijangkau atau saat musim pembangunan biasanya lebih mahal. Terakhir, jangan lupakan **biaya transportasi** yang bisa menambah beban biaya keseluruhan. Nah, untuk membantu Anda lebih memahami perkiraan harga, berikut ini tabel perbandingan harga beberapa jenis batu bangunan yang populer (harga bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra):
 
 <table class="table">
-  <caption>Perbandingan Harga Batu Bangunan (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Batu Bangunan (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Batu</th><th>Ukuran Umum</th><th>Harga per Kubik (Estimasi)</th><th>Keterangan</th></tr>
   </thead>

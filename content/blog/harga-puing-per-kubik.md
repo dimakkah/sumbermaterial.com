@@ -1,7 +1,7 @@
 ---
 title: "Kenapa Harga Puing per Kubik Bisa Berbeda di Tiap Penjual?"
 date: "2026-09-17"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -32,11 +32,11 @@ Harga puing per kubik itu nggak paten, ada beberapa hal yang mempengaruhinya. Na
 - **Aksesibilitas Lokasi:** Apakah lokasi proyek mudah dijangkau oleh truk pengangkut puing? Jika aksesnya sulit, misalnya jalan sempit atau banyak halangan, biaya angkut bisa jadi lebih mahal karena membutuhkan waktu dan tenaga ekstra.
 - **Penyedia Jasa:** Setiap penyedia jasa angkut puing memiliki kebijakan harga yang berbeda-beda. Ada yang menawarkan harga lebih murah, tapi kualitas pelayanannya mungkin kurang memuaskan.
 
-### Estimasi Harga Puing Per Kubik di Jabodetabek (2026)
+### Estimasi Harga Puing Per Kubik di Jabodetabek (Tahun Ini)
 
 Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
-Secara umum, harga puing per kubik di Jabodetabek pada tahun 2026 berkisar antara Rp 150.000 – Rp 400.000. Estimasi ini sudah termasuk biaya angkut dan pembuangan di TPA yang legal. Berikut rinciannya:
+Secara umum, harga puing per kubik di Jabodetabek pada tahun ini berkisar antara Rp 150.000 – Rp 400.000. Estimasi ini sudah termasuk biaya angkut dan pembuangan di TPA yang legal. Berikut rinciannya:
 
 | Jenis Puing  | Estimasi Harga Per Kubik (Rp) |
 |--------------|-------------------------------|

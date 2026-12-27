@@ -1,7 +1,7 @@
 ---
 title: "Sebelum Membandingkan Harga Makadam per Truk, Cek Dulu Hal Ini"
 date: "2026-09-27"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -28,9 +28,9 @@ Mitra Sumber Material, makadam sendiri memiliki beberapa jenis yang berbeda, mas
 
 Harga makadam per truk juga akan dipengaruhi oleh jenis batuannya. Makadam yang berasal dari batu pecah (split) biasanya lebih murah dibandingkan makadam yang berasal dari batu sungai (rounded aggregate). Selain itu, jarak lokasi sumber material dengan lokasi proyek Anda juga akan memengaruhi biaya pengiriman, yang pada akhirnya memengaruhi harga total per truk.
 
-## Estimasi Harga Makadam Per Truk di Jabodetabek (2026)
+## Estimasi Harga Makadam Per Truk di Jabodetabek (Tahun Ini)
 
-Untuk memberikan gambaran, berikut ini estimasi harga makadam per truk di wilayah Jabodetabek pada tahun 2026. Perlu diingat bahwa harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Untuk memberikan gambaran, berikut ini estimasi harga makadam per truk di wilayah Jabodetabek pada tahun ini. Perlu diingat bahwa harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 | Jenis Makadam | Kapasitas Truk (m³) | Estimasi Harga Per Truk (Rp) |
 |---|---|---|

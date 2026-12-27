@@ -1,11 +1,11 @@
 ---
 title: "Harga Pasir Rangkas 1 Engkel, Apa yang Sudah dan Belum Termasuk?"
 date: "2026-12-06"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir rangkas 1 engkel terbaru 2026? Dapatkan update harga, tips memilih kualitas terbaik, dan solusi pengiriman cepat dari Sumber Material Jabodetabek!"
+description: "Harga pasir rangkas 1 engkel terbaru tahun ini? Dapatkan update harga, tips memilih kualitas terbaik, dan solusi pengiriman cepat dari Sumber Material Jabodetabek!"
 featured_image: "/images/blog/harga-pasir-rangkas-1-engkel.jpg"
 tags: ["harga pasir rangkas", "pasir rangkas 1 engkel", "supplier pasir rangkas", "jual pasir rangkas", "harga pasir bangunan"]
 keywords: "harga pasir rangkas 1 engkel"

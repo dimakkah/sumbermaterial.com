@@ -1,11 +1,11 @@
 ---
 title: "Harga Pasir 1 Kubik Berapa? Begini Penjelasannya"
 date: "2026-11-24"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga pasir 1 kubik berapa di tahun 2026? Dapatkan update terbaru, tips memilih jenis pasir yang tepat, dan cara mudah pesan dari Sumber Material untuk proyek Anda!"
+description: "Harga pasir 1 kubik berapa di tahun ini? Dapatkan update terbaru, tips memilih jenis pasir yang tepat, dan cara mudah pesan dari Sumber Material untuk proyek Anda!"
 featured_image: "/images/blog/harga-pasir-1-kubik-berapa.jpg"
 tags: ["harga pasir", "pasir 1 kubik", "beli pasir", "supplier pasir", "jasa urug"]
 keywords: "harga pasir 1 kubik berapa"

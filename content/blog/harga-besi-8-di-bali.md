@@ -1,7 +1,7 @@
 ---
 title: "Cara Menyusun Anggaran dari Harga Besi 8 di Bali"
 date: "2026-10-21"
-lastmod: "2026-10-31"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -30,12 +30,12 @@ Selain itu, kualitas besi juga sangat menentukan harga. Besi dengan mutu yang le
 
 Mitra Sumber Material, penting untuk mengetahui perbedaan antara besi polos dan besi ulir. Besi polos memiliki permukaan licin, sedangkan besi ulir memiliki alur spiral di permukaannya. Alur ini memberikan daya rekat yang lebih baik dengan beton, sehingga besi ulir lebih sering digunakan untuk struktur yang membutuhkan kekuatan tarik tinggi, seperti kolom dan balok.
 
-Secara umum, harga besi ulir lebih mahal daripada besi polos. Pada tahun 2026, harga besi polos diameter 8 mm di Bali berkisar antara Rp 7.000 – Rp 9.000 per meter. Sementara itu, besi ulir diameter 8 mm bisa mencapai Rp 9.000 – Rp 12.000 per meter. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Secara umum, harga besi ulir lebih mahal daripada besi polos. Pada tahun ini, harga besi polos diameter 8 mm di Bali berkisar antara Rp 7.000 – Rp 9.000 per meter. Sementara itu, besi ulir diameter 8 mm bisa mencapai Rp 9.000 – Rp 12.000 per meter. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Berikut tabel perbandingan singkatnya:
 
 <table class="table">
-  <caption>Perbandingan Harga Besi 8 di Bali (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Besi 8 di Bali (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Besi</th><th>Harga per Meter (Rp)</th></tr>
   </thead>

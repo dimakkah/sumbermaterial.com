@@ -1,7 +1,7 @@
 ---
 title: "Tempat Las Terdekat dan Cara Menjadwalkan Pengiriman"
 date: "2026-10-10"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -28,7 +28,7 @@ Memilih jasa las terdekat bukan berarti asal pilih yang terdekat saja. Ada beber
 
 ![Tukang las sedang bekerja di lokasi proyek](/images/blog/tempat-las-terdekat.jpg)
 
-### Estimasi Harga Jasa Las Terdekat di Jabodetabek (2026)
+### Estimasi Harga Jasa Las Terdekat di Jabodetabek (Tahun Ini)
 
 Harga jasa las bervariasi tergantung pada beberapa faktor, seperti jenis las, ketebalan material, kompleksitas desain, dan lokasi proyek. Secara umum, berikut adalah estimasi harga jasa las terdekat di wilayah Jabodetabek:
 

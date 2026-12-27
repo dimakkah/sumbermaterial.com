@@ -1,11 +1,11 @@
 ---
 title: "Mengapa Harga Batu Gajah per Kubik Perlu Dicek Ulang saat Memesan?"
 date: "2026-12-03"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu gajah per kubik terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material Jabodetabek! Mudah pesan, hitung kebutuhan, & kirim langsung ke lokasi proyek."
+description: "Harga batu gajah per kubik terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material Jabodetabek! Mudah pesan, hitung kebutuhan, & kirim langsung ke lokasi proyek."
 featured_image: "/images/blog/harga-batu-belah-per-kubik.jpg"
 tags: ["harga batu gajah", "batu gajah per kubik", "harga material bangunan", "supplier batu gajah", "jasa urug"]
 keywords: "harga batu gajah per kubik"
@@ -36,12 +36,12 @@ Di Sumber Material, Anda bisa mendapatkan berbagai jenis batu gajah sesuai kebut
 
 Kenapa harus pesan batu gajah di Sumber Material? Pertama, Kami menawarkan harga yang kompetitif dan transparan. Anda akan mendapatkan penawaran terbaik tanpa biaya tersembunyi. Kedua, Kami menjamin kualitas batu gajah yang Kami jual. Batu gajah yang Kami sediakan sudah melalui proses seleksi yang ketat. Ketiga, Kami memberikan pelayanan yang cepat dan responsif. Tim Kami siap membantu Anda menjawab pertanyaan dan memberikan solusi terbaik untuk kebutuhan proyek Anda. Keempat, Kami berlokasi strategis di Bogor, Jakarta, Bekasi, Karawang, Tangerang, dan Cikarang, sehingga pengiriman bisa lebih cepat dan efisien.
 
-### Estimasi Harga Batu Gajah Per Kubik (2026)
+### Estimasi Harga Batu Gajah Per Kubik (Tahun Ini)
 
-Untuk memberikan gambaran, berikut ini estimasi harga batu gajah per kubik di tahun 2026:
+Untuk memberikan gambaran, berikut ini estimasi harga batu gajah per kubik di tahun ini:
 
 <table class="table">
-  <caption>Estimasi Harga Batu Gajah Per Kubik (2026)</caption>
+  <caption>Estimasi Harga Batu Gajah Per Kubik (Tahun Ini)</caption>
   <thead>
     <tr><th>Ukuran Batu</th><th>Harga Per Kubik (Estimasi)</th><th>Keterangan</th></tr>
   </thead>

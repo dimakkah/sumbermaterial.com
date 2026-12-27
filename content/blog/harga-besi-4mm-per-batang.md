@@ -1,11 +1,11 @@
 ---
 title: "Harga Besi 4mm per Batang dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-09-27"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 4mm per batang terbaru 2026. Panduan lengkap memilih besi 4mm berkualitas, perbandingan harga, dan tips hindari barang KW."
+description: "Harga besi 4mm per batang terbaru tahun ini. Panduan lengkap memilih besi 4mm berkualitas, perbandingan harga, dan tips hindari barang KW."
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi 4mm", "besi 4mm per batang", "harga besi", "besi beton", "material bangunan"]
 keywords: "harga besi 4mm per batang"

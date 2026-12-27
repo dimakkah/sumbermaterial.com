@@ -1,7 +1,7 @@
 ---
 title: "Kesalahan yang Sering Terjadi pada Tukang Las Keliling Terdekat"
 date: "2026-10-09"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -42,12 +42,12 @@ Pertanyaan paling umum yang muncul adalah, “Berapa ya biaya jasa tukang las ke
 
 Kedua, jenis material yang dilas. Besi, stainless steel, aluminium, atau material lainnya memiliki tingkat kesulitan dan biaya yang berbeda-beda. Ketiga, lokasi geografis. Harga jasa tukang las di daerah perkotaan biasanya lebih tinggi dibandingkan di daerah pedesaan. Keempat, tingkat kesulitan pekerjaan. Semakin rumit desain atau kondisi material yang dilas, semakin tinggi biaya yang dikenakan.
 
-Sebagai gambaran, harga jasa tukang las keliling di wilayah Jabodetabek pada tahun 2026 berkisar antara Rp 150.000 hingga Rp 500.000 per jam, tergantung faktor-faktor di atas. Untuk pekerjaan yang lebih besar, seperti pembuatan pagar atau railing, biasanya dikenakan harga per meter. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga jasa tukang las keliling di wilayah Jabodetabek pada tahun ini berkisar antara Rp 150.000 hingga Rp 500.000 per jam, tergantung faktor-faktor di atas. Untuk pekerjaan yang lebih besar, seperti pembuatan pagar atau railing, biasanya dikenakan harga per meter. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 Berikut adalah contoh estimasi biaya per meter untuk beberapa jenis pekerjaan umum:
 
 <table class="table">
-  <caption>Estimasi Biaya Jasa Las Per Meter (2026)</caption>
+  <caption>Estimasi Biaya Jasa Las Per Meter (Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Pekerjaan</th><th>Material</th><th>Harga Per Meter (Estimasi)</th><th>Catatan</th></tr>
   </thead>

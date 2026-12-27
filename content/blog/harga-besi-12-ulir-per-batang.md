@@ -1,11 +1,11 @@
 ---
 title: "Cek Harga Besi 12 Ulir per Batang sebelum Menyusun Anggaran"
 date: "2026-11-06"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 12 ulir per batang terbaru 2026? Dapatkan estimasi harga, tips memilih kualitas terbaik, dan kemudahan pemesanan material konstruksi di Sumber Material."
+description: "Harga besi 12 ulir per batang terbaru tahun ini? Dapatkan estimasi harga, tips memilih kualitas terbaik, dan kemudahan pemesanan material konstruksi di Sumber Material."
 featured_image: "/images/blog/harga-besi-1-batang.jpg"
 tags: ["harga besi 12 ulir", "besi ulir", "jual besi 12", "harga besi bangunan", "material konstruksi"]
 keywords: "harga besi 12 ulir per batang"

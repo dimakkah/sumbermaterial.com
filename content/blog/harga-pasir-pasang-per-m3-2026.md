@@ -1,11 +1,11 @@
 ---
 title: "Harga Pasir Pasang per m3 dan Perhitungan Kebutuhan Proyek"
 date: "2026-11-26"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
-description: "Harga pasir pasang per m3 2026 berapa? Dapatkan update terbaru, tips memilih kualitas terbaik, dan cara mudah pesan ke Sumber Material untuk pengiriman Jabodetabek."
+description: "Harga pasir pasang per m3 tahun ini berapa? Dapatkan update terbaru, tips memilih kualitas terbaik, dan cara mudah pesan ke Sumber Material untuk pengiriman Jabodetabek."
 featured_image: "/images/blog/harga-pasir-pasang-per-m3-2026.jpg"
 tags: ["harga pasir pasang", "pasir pasang per m3", "jual pasir pasang", "harga pasir bangunan", "supplier pasir pasang"]
 keywords: "harga pasir pasang per m3 2026"

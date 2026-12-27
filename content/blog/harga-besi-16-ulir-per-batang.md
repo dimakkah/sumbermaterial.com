@@ -1,11 +1,11 @@
 ---
 title: "Tanyakan Ini sebelum Menyetujui Harga Besi 16 Ulir per Batang"
 date: "2026-12-07"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi 16 ulir per batang terbaru 2026. Dapatkan penawaran terbaik dari Sumber Material, supplier terpercaya di Jabodetabek. Cek juga tips hemat biaya!"
+description: "Harga besi 16 ulir per batang terbaru tahun ini. Dapatkan penawaran terbaik dari Sumber Material, supplier terpercaya di Jabodetabek. Cek juga tips hemat biaya!"
 featured_image: "/images/blog/harga-besi-perbatang.jpg"
 tags: ["harga besi 16", "besi ulir", "harga besi per batang", "supplier besi Jabodetabek", "material bangunan"]
 keywords: "harga besi 16 ulir per batang"

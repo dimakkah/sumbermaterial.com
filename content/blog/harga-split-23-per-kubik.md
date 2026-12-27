@@ -1,11 +1,11 @@
 ---
 title: "Harga Split 2/3 per Kubik dan Hal yang Perlu Dicek sebelum Memesan"
 date: "2026-10-07"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga split 2/3 per kubik terbaru 2026. Panduan lengkap memilih split berkualitas, cara hitung kebutuhan, & tips dapat harga terbaik dari supplier terpercaya."
+description: "Harga split 2/3 per kubik terbaru tahun ini. Panduan lengkap memilih split berkualitas, cara hitung kebutuhan, & tips dapat harga terbaik dari supplier terpercaya."
 featured_image: "/images/blog/harga-split-23-per-kubik.jpg"
 tags: ["harga split 2/3", "split 2/3 per kubik", "batu split", "material konstruksi", "harga material bangunan"]
 keywords: "harga split 2/3 per kubik"
@@ -32,9 +32,9 @@ Faktor penting lainnya adalah kualitas split itu sendiri. Split dengan kualitas 
 
 ![Tumpukan batu split 2/3 di area penambangan](/images/blog/harga-split-23-per-kubik.jpg)
 
-### Estimasi Harga Split 2/3 Per Kubik di Tahun 2026
+### Estimasi Harga Split 2/3 Per Kubik di Tahun Ini
 
-Untuk memberikan gambaran, berikut ini adalah estimasi harga split 2/3 per kubik di wilayah Jabodetabek pada tahun 2026 (per update artikel ini):
+Untuk memberikan gambaran, berikut ini adalah estimasi harga split 2/3 per kubik di wilayah Jabodetabek pada tahun ini (per update artikel ini):
 
 <table class="table">
   <caption>Estimasi Harga Split 2/3 Per Kubik (Jabodetabek)</caption>

@@ -1,7 +1,7 @@
 ---
 title: "Harga Bangunan per Meter di Bogor untuk Rumah Tinggal dan Ruko"
 date: "2026-09-18"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "service"
@@ -52,12 +52,12 @@ Mitra Sumber Material, ada beberapa tips yang bisa Anda terapkan untuk menghemat
 - **Rencanakan Anggaran dengan Cermat:** Buatlah anggaran yang realistis dan alokasikan dana untuk setiap tahap pembangunan.
 - **Manfaatkan Jasa Kontraktor Terpercaya:** Kontraktor yang berpengalaman akan membantu Anda mengelola anggaran dan memastikan proyek selesai tepat waktu dan sesuai kualitas.
 
-## Perbandingan Biaya Material Bangunan Umum di Bogor (Estimasi 2026)
+## Perbandingan Biaya Material Bangunan Umum di Bogor (Estimasi Tahun Ini)
 
 Sebagai gambaran tambahan, berikut tabel perbandingan harga material bangunan umum di Bogor (harga bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra):
 
 <table class="table">
-  <caption>Perbandingan Harga Material Bangunan (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Material Bangunan (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Material</th><th>Harga Satuan (Estimasi)</th><th>Satuan</th></tr>
   </thead>

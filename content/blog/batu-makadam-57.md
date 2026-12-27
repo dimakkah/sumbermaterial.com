@@ -1,7 +1,7 @@
 ---
 title: "Mengenal Batu Makadam 57 untuk Rumah dan Proyek Kecil"
 date: "2026-09-22"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
@@ -34,9 +34,9 @@ Mitra Sumber Material, batu makadam 57 ini serbaguna banget, lho! Penggunaannya 
 - **Pondasi Bangunan:** Meskipun tidak digunakan langsung sebagai pondasi utama, batu makadam 57 bisa menjadi bagian dari lapisan pondasi untuk bangunan ringan.
 - **Landscaping:** Beberapa orang juga menggunakan batu makadam 57 sebagai material dekoratif untuk taman atau area outdoor.
 
-## Estimasi Harga Batu Makadam 57 di Jabodetabek (2026)
+## Estimasi Harga Batu Makadam 57 di Jabodetabek (Tahun Ini)
 
-Sekarang, yang sering jadi pertanyaan: berapa sih harga batu makadam 57 ini? Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra. Secara umum, di tahun 2026, harga batu makadam 57 di Jabodetabek berkisar antara Rp 300.000 hingga Rp 450.000 per ton. Harga ini bisa bervariasi tergantung pada:
+Sekarang, yang sering jadi pertanyaan: berapa sih harga batu makadam 57 ini? Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra. Secara umum, di tahun ini, harga batu makadam 57 di Jabodetabek berkisar antara Rp 300.000 hingga Rp 450.000 per ton. Harga ini bisa bervariasi tergantung pada:
 
 - **Jarak Pengiriman:** Semakin jauh lokasi proyek Anda dari sumber material, semakin tinggi biaya pengiriman.
 - **Volume Pemesanan:** Biasanya, harga per ton akan lebih murah jika Anda memesan dalam jumlah besar.

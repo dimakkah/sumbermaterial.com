@@ -1,10 +1,11 @@
 ---
 title: "Panduan Singkat Membaca Harga Batu Bata per Kubik"
 date: "2026-12-17"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga batu bata per kubik terbaru 2026? Sumber Material menyediakan berbagai jenis batu bata berkualitas dengan harga kompetitif. Dapatkan penawaran terbaik sekarang!"
+description: "Harga batu bata per kubik terbaru tahun ini? Sumber Material menyediakan berbagai jenis batu bata berkualitas dengan harga kompetitif. Dapatkan penawaran terbaik sekarang!"
 featured_image: "/images/blog/harga-batu-belah-per-kubik.jpg"
 tags: ["harga batu bata", "batu bata per kubik", "jual batu bata", "harga bahan bangunan", "sumber material"]
 keywords: "harga batu bata per kubik"

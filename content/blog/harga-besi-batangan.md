@@ -1,11 +1,11 @@
 ---
 title: "Cara Menghindari Salah Hitung pada Harga Besi Batangan"
 date: "2026-09-17"
-lastmod: "2026-12-11"
+lastmod: "2026-12-27"
 categories:
  - "blog"
 type: "product"
-description: "Harga besi batangan terbaru 2026? Dapatkan info lengkap, jenis besi batangan, faktor harga, dan tips memilih yang berkualitas dari Sumber Material!"
+description: "Harga besi batangan terbaru tahun ini? Dapatkan info lengkap, jenis besi batangan, faktor harga, dan tips memilih yang berkualitas dari Sumber Material!"
 featured_image: "/images/blog/harga-besi-batangan.jpg"
 tags: ["harga besi batangan", "besi batangan", "jual besi batangan", "harga besi konstruksi", "besi SNI"]
 keywords: "harga besi batangan"
@@ -38,7 +38,7 @@ Harga besi batangan bisa sangat fluktuatif. Ada beberapa faktor yang mempengaruh
 - **Biaya Produksi:** Biaya energi, tenaga kerja, dan transportasi juga memengaruhi harga besi batangan.
 - **Ukuran dan Mutu:** Semakin besar diameter besi dan semakin tinggi mutu baja, semakin mahal harganya.
 
-Sebagai gambaran, harga besi batangan di pasaran saat ini (tahun 2026) berkisar antara Rp8.000 – Rp15.000 per kilogram, tergantung pada jenis, ukuran, dan mutu. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
+Sebagai gambaran, harga besi batangan di pasaran saat ini (tahun ini) berkisar antara Rp8.000 – Rp15.000 per kilogram, tergantung pada jenis, ukuran, dan mutu. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Mitra.
 
 ## Tips Memilih Besi Batangan yang Berkualitas
 
@@ -53,10 +53,10 @@ Memilih besi batangan yang berkualitas sangat penting untuk memastikan keamanan 
 
 ## Perbandingan Harga Besi Polos vs. Besi Beton
 
-Untuk memberikan gambaran yang lebih jelas, berikut adalah perbandingan harga antara besi polos dan besi beton (ulir) per kilogram (estimasi 2026):
+Untuk memberikan gambaran yang lebih jelas, berikut adalah perbandingan harga antara besi polos dan besi beton (ulir) per kilogram (estimasi tahun ini):
 
 <table class="table">
-  <caption>Perbandingan Harga Besi Polos vs. Besi Beton (Estimasi 2026)</caption>
+  <caption>Perbandingan Harga Besi Polos vs. Besi Beton (Estimasi Tahun Ini)</caption>
   <thead>
     <tr><th>Jenis Besi</th><th>Harga Per Kg (Estimasi)</th><th>Aplikasi Umum</th></tr>
   </thead>
