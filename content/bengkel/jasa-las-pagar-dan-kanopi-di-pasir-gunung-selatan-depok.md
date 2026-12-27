@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Pasir Gunung Selatan Depok"
 date: "2024-08-04"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bengkel"
 type: "service"

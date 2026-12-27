@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Cicantayan Sukabumi"
 date: "2024-02-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Babakan Pasar Bogor"
 date: "2024-08-03"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-besi"
 type: "product"

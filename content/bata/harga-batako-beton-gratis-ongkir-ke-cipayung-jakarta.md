@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako Beton Gratis Ongkir Ke Cipayung Jakarta"
 date: "2024-09-10"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bata"
 type: "product"

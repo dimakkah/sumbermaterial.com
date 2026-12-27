@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Warunggunung Rangkasbitung"
 date: "2024-07-26"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-besi"
 type: "product"

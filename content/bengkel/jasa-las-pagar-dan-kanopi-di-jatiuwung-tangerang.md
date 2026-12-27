@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Jatiuwung Tangerang"
 date: "2024-08-28"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bengkel"
 type: "service"

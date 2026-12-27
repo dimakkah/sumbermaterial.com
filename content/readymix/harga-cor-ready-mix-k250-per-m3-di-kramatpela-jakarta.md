@@ -1,7 +1,7 @@
 ---
 title: "Harga Cor Ready Mix K250 Per m3 Di Kramatpela Jakarta"
 date: "2024-08-25"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "readymix"
 type: "product"

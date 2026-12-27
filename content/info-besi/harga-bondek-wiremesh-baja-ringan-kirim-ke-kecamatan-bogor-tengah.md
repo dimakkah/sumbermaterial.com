@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Kecamatan Bogor Tengah"
 date: "2024-06-20"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-besi"
 type: "product"

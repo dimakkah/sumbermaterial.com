@@ -1,7 +1,7 @@
 ---
 title: "Harga Batako Beton Gratis Ongkir Ke Jatiluhur Purwakarta"
 date: "2024-09-03"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bata"
 type: "product"

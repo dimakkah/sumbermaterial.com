@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Ancol Jakarta"
 date: "2024-02-04"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bangunan"
 type: "service"

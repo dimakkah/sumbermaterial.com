@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Border Gratis Ongkir Ke Pedes Karawang"
 date: "2024-08-06"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "batu"
 type: "product"

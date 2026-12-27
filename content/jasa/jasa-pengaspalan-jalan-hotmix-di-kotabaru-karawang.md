@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pengaspalan Jalan Hotmix Di Kotabaru Karawang"
 date: "2022-11-18"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "hotmix"
 description: "Jasa Pengaspalan Jalan Hotmix Di Kotabaru Karawang. Kami merupakan jasa yang fokus dalam bidang pembangunan jalan hotmix juga lapangan aspal, parkiran, lanta..."

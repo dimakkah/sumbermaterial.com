@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Panaragan Bogor"
 date: "2022-06-26"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

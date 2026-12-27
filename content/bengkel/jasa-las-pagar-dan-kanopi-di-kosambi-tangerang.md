@@ -1,7 +1,7 @@
 ---
 title: "Jasa Las Pagar Dan Kanopi Di Kosambi Tangerang"
 date: "2022-12-21"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bengkel"
 type: "service"

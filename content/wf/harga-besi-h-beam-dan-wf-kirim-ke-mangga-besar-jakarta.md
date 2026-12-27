@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Mangga Besar Jakarta"
 date: "2024-09-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "wf"
 type: "product"

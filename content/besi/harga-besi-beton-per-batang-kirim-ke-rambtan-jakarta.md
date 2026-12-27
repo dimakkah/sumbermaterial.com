@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Rambtan Jakarta"
 date: "2024-08-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "besi"
 type: "product"

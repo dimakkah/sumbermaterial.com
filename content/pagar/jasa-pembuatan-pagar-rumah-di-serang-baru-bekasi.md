@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Serang Baru Bekasi"
 date: "2022-10-09"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pagar"
 type: "service"

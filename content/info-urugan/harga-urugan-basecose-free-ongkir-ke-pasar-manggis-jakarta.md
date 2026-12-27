@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Pasar Manggis Jakarta"
 date: "2024-08-28"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-urugan"
 type: "product"

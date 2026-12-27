@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Brangkal Free Ongkir Ke Kartini Jakarta"
 date: "2022-12-28"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-urugan"
 type: "product"

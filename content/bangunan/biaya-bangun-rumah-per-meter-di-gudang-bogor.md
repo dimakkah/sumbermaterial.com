@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Gudang Bogor"
 date: "2024-09-15"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bangunan"
 type: "service"

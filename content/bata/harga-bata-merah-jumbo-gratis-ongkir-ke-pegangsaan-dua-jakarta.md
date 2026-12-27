@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Jumbo Gratis Ongkir Ke Pegangsaan Dua Jakarta"
 date: "2024-07-07"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bata"
 type: "product"

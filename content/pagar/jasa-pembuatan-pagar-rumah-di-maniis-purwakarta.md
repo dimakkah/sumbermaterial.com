@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Maniis Purwakarta"
 date: "2022-07-05"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pagar"
 type: "service"

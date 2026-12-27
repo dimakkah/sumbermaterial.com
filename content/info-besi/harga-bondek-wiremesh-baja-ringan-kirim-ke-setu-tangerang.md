@@ -1,7 +1,7 @@
 ---
 title: "Harga Bondek Wiremesh Baja Ringan Kirim Ke Setu Tangerang"
 date: "2024-08-29"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-besi"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Kebon Pedes Bogor"
 date: "2022-06-14"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pagar"
 type: "service"

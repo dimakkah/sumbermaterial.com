@@ -1,7 +1,7 @@
 ---
 title: "Jual Pasir Pantai Laut Gratis Ongkir Ke Majalaya Karawang"
 date: "2024-05-18"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pasir"
 type: "product"

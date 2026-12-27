@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Kebon Kacang Jakarta"
 date: "2024-02-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bangunan"
 type: "service"

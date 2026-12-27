@@ -1,7 +1,7 @@
 ---
 title: "Harga Bata Merah Oven Gratis Ongkir Ke Maniis Purwakarta"
 date: "2024-09-29"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bata"
 type: "product"

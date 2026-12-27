@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Pondasi Gratis Ongkir Ke Gunung Batu Bogor"
 date: "2022-12-29"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "batu"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Biaya Bangun Rumah Per Meter Di Setu Bekasi"
 date: "2024-04-18"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "bangunan"
 type: "service"

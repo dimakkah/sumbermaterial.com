@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Split 2/3 Free Ongkir Ke Glodok Jakarta"
 date: "2024-02-24"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "batu"
 type: "product"

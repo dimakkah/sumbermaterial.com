@@ -1,7 +1,7 @@
 ---
 title: "Jual Batu Split 1/2 Free Ongkir Ke Pejagalan Jakarta"
 date: "2024-10-01"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "batu"
 type: "product"

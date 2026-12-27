@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Tarumajaya Bekasi"
 date: "2022-07-03"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pagar"
 type: "service"

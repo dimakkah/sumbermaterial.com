@@ -1,7 +1,7 @@
 ---
 title: "Harga Batu Split 2/3 Free Ongkir Ke Babakan Pasar Bogor"
 date: "2024-06-08"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "batu"
 type: "product"

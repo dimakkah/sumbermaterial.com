@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Pegangsaan Dua Jakarta"
 date: "2024-02-05"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "jasa"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Jasa Pembuatan Pagar Rumah Di Bekasi Utara"
 date: "2022-08-25"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pagar"
 type: "service"

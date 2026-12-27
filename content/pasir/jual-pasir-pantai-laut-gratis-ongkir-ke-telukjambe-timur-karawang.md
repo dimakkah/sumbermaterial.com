@@ -1,7 +1,7 @@
 ---
 title: "Jual Pasir Pantai Laut Gratis Ongkir Ke Telukjambe Timur Karawang"
 date: "2024-04-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "pasir"
 type: "product"

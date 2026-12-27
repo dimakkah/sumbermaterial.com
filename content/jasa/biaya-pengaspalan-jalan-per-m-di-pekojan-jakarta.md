@@ -1,7 +1,7 @@
 ---
 title: "Biaya Pengaspalan Jalan Per M Di Pekojan Jakarta"
 date: "2024-02-12"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "jasa"
 type: "service"

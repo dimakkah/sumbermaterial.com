@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Curug Depok"
 date: "2024-08-27"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "wf"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Serang Baru Bekasi"
 date: "2024-02-01"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

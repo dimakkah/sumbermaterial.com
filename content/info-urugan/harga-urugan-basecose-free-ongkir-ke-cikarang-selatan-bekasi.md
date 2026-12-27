@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Basecose Free Ongkir Ke Cikarang Selatan Bekasi"
 date: "2024-08-18"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-urugan"
 type: "product"

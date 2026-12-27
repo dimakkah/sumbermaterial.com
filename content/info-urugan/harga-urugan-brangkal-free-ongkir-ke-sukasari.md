@@ -1,7 +1,7 @@
 ---
 title: "Harga Urugan Brangkal Free Ongkir Ke Sukasari"
 date: "2024-09-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "info-urugan"
 type: "product"

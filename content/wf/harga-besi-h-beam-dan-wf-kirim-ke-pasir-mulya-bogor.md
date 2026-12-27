@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Pasir Mulya Bogor"
 date: "2024-08-05"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "wf"
 type: "product"

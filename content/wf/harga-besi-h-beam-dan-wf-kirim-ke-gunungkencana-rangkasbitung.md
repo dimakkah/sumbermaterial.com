@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi H Beam Dan WF Kirim Ke Gunungkencana Rangkasbitung"
 date: "2024-08-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "wf"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Sukawangi Bekasi"
 date: "2022-08-18"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

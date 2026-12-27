@@ -1,7 +1,7 @@
 ---
 title: "Harga Besi Beton Per Batang Kirim Ke Mulyaharja Bogor"
 date: "2024-05-12"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "besi"
 type: "product"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Karawaci Tangerang"
 date: "2022-02-17"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

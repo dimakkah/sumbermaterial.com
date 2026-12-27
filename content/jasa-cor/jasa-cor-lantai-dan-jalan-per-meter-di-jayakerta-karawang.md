@@ -1,7 +1,7 @@
 ---
 title: "Jasa Cor Lantai dan Jalan Per Meter Di Jayakerta Karawang"
 date: "2024-07-24"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "jasa-cor"
 type: "service"

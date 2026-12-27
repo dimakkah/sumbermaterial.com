@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Gunungkaler Tangerang"
 date: "2024-05-26"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

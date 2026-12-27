@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Mangga Dua Jakarta"
 date: "2022-04-26"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

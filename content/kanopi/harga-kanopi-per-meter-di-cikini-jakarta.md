@@ -1,7 +1,7 @@
 ---
 title: "Harga Kanopi Per Meter Di Cikini Jakarta"
 date: "2022-11-18"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "kanopi"
 type: "service"

@@ -1,7 +1,7 @@
 ---
 title: "Harga Beton Ready Mix Per m3 Kirim Ke Pangkalan Karawang"
 date: "2024-08-22"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "readymix"
 type: "product"
