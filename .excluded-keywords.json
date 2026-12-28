@@ -3827,5 +3827,40 @@
     "matchedTitle": "1 Bata Itu Berapa Meter Persegi? Ini Dasar yang Perlu Dipahami",
     "taggedAt": "2026-12-27T12:25:42.787Z",
     "algoVersion": 2
+  },
+  "1 bata berapa cm": {
+    "reason": "similar to existing article",
+    "matchedFile": "1-bata-berapa-harganya.md",
+    "matchedTitle": "1 Bata Berapa Harganya? Penjelasan yang Mudah Dipahami",
+    "taggedAt": "2026-12-28T15:13:54.191Z",
+    "algoVersion": 2
+  },
+  "1 bata tanah berapa meter persegi": {
+    "reason": "similar to existing article",
+    "matchedFile": "1-bata-itu-berapa-meter-persegi.md",
+    "matchedTitle": "1 Bata Itu Berapa Meter Persegi? Ini Dasar yang Perlu Dipahami",
+    "taggedAt": "2026-12-28T15:13:54.191Z",
+    "algoVersion": 2
+  },
+  "base a base b": {
+    "reason": "similar to existing article",
+    "matchedFile": "base-a-dan-base-b.md",
+    "matchedTitle": "Cara Memilih Base A dan Base B yang Sesuai Kebutuhan",
+    "taggedAt": "2026-12-28T15:13:54.196Z",
+    "algoVersion": 2
+  },
+  "harga pasir 1 rit di lampung": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-pasir-1-rit-lampung.md",
+    "matchedTitle": "Tanyakan Ini sebelum Menyetujui Harga Pasir 1 Rit Lampung",
+    "taggedAt": "2026-12-28T15:13:54.258Z",
+    "algoVersion": 2
+  },
+  "pangkalan pasir cibubur": {
+    "reason": "similar to existing article",
+    "matchedFile": "pangkalan-pasir-terdekat.md",
+    "matchedTitle": "Pangkalan Pasir Terdekat untuk Proyek Rumah dan Usaha",
+    "taggedAt": "2026-12-28T15:13:54.285Z",
+    "algoVersion": 2
   }
 }
