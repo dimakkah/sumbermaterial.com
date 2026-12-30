@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Batutulis Bogor"
 date: "2022-08-08"
-lastmod: "2026-12-27"
+lastmod: "2026-12-30"
 categories: 
   - "baja-ringan"
 type: "service"
@@ -58,7 +58,7 @@ Perhitungan luas datar ialah ( overstack + Panjang ) x ( lebar + overstack ) kar
 
 ### Memutuskan Luas miring
 
-Penentuan luas miring utk perhitungannya adalah Luas miring = Luas datar / Cosinus dg kemiringan atap. Perhitungannya 181.44/0.8666 menghasilkan 209.52 m2. Jadi untuk luas kemiringan pada rangka atap baja ringan ini merupakan 209.52 m2.
+Penentuan luas miring utk perhitungannya adalah Luas miring = Luas datar / Cosinus dg kemiringan atap. Perhitungannya 181.44/0.8666 menghasilkan 209.52 m2. Jadi untuk luas kemiringan pada rangka atap baja ringan ini merupakan 209.52 m2. Informasi untuk wilayah lain bisa dilihat pada halaman [atap baja ringan di Cilendek Barat](/baja-ringan/harga-pasang-atap-baja-ringan-di-cilendek-barat-bogor/).
 
 Dengan seperti itu anda bisa memutuskan jumlah dan volume baja ringan untuk pemesangan, namun kalau tampak susah untuk dilaksanakan.
 

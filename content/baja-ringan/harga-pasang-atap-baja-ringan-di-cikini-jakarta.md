@@ -1,7 +1,7 @@
 ---
 title: "Harga Pasang Atap Baja Ringan Di Cikini Jakarta"
 date: "2024-05-25"
-lastmod: "2026-12-27"
+lastmod: "2026-12-30"
 categories: 
   - "baja-ringan"
 type: "service"
@@ -66,7 +66,7 @@ Perhitungan luas datar adalah (overstack + Panjang) x (lebar + overstack). Misal
 
 ### Mempertimbangkan Luas miring
 
-Perhitungan luas miring adalah Luas miring = Luas datar / Cosinus dengan kemiringan atap. Dalam contoh ini, 181.44 / 0.8666 = 209.52 m2. Jadi, luas kemiringan pada rangka atap baja ringan ini adalah 209.52 m2.
+Perhitungan luas miring adalah Luas miring = Luas datar / Cosinus dengan kemiringan atap. Dalam contoh ini, 181.44 / 0.8666 = 209.52 m2. Jadi, luas kemiringan pada rangka atap baja ringan ini adalah 209.52 m2. Mitra yang berada di area berbeda juga bisa memesan, termasuk untuk [atap baja ringan di Cilandak](/baja-ringan/harga-pasang-atap-baja-ringan-di-cilandak-jakarta/).
 
 Dengan perhitungan ini, Anda dapat memperkirakan jumlah dan volume baja ringan yang dibutuhkan. Namun, jika terasa sulit, jangan ragu untuk menghubungi tim kami untuk bantuan.
 
