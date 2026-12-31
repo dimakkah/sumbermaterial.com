@@ -3883,5 +3883,26 @@
     "matchedTitle": "Harga Besi untuk Bangun Rumah dan Perhitungan Kebutuhan Proyek",
     "taggedAt": "2026-12-30T13:28:22.684Z",
     "algoVersion": 2
+  },
+  "8 bata berapa meter persegi": {
+    "reason": "similar to existing article",
+    "matchedFile": "1-bata-itu-berapa-meter-persegi.md",
+    "matchedTitle": "1 Bata Itu Berapa Meter Persegi? Ini Dasar yang Perlu Dipahami",
+    "taggedAt": "2026-12-31T13:43:40.492Z",
+    "algoVersion": 2
+  },
+  "harga hebel 1 kubik ukuran 7 cm isi berapa": {
+    "reason": "similar to existing article",
+    "matchedFile": "harga-hebel-7-cm-1-kubik-isi-berapa.md",
+    "matchedTitle": "Harga Hebel 7 cm 1 Kubik Isi Berapa? Berikut Rinciannya",
+    "taggedAt": "2026-12-31T13:43:40.541Z",
+    "algoVersion": 2
+  },
+  "jasa las per meter": {
+    "reason": "similar to existing article",
+    "matchedFile": "jasa-las-pagar-per-meter.md",
+    "matchedTitle": "Tahapan Kerja Jasa Las Pagar per Meter dari Awal sampai Selesai",
+    "taggedAt": "2026-12-31T13:43:40.550Z",
+    "algoVersion": 2
   }
 }
